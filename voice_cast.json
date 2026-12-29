@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "aqi",
+    "name": "阿七",
+    "voice_id": "rex",
+    "language": "zh",
+    "speed": 1.04,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "bailu",
+    "name": "白露",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiushu",
+    "name": "修叔",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.95,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "cenyin",
+    "name": "岑音",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.91,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaoman",
+    "name": "小满",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.06,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "projectionist",
+    "name": "老放映员",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.91,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lantern_granny",
+    "name": "卖灯的婆婆",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 0.91,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "station_agent",
+    "name": "站台值班员",
+    "voice_id": "rigel",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "narrator",
+    "name": "旁白",
+    "voice_id": "orion",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "streetguide",
+    "name": "街头导航",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.05,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "qingzi",
+    "name": "晴子",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "ajian",
+    "name": "阿坚",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.06,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yiming",
+    "name": "易鸣",
+    "voice_id": "kepler",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "qingmei",
+    "name": "青梅",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "qiujie",
+    "name": "秋姐",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 1.0,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "gaofei",
+    "name": "高飞",
+    "voice_id": "rigel",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lulin",
+    "name": "陆林",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "qiaoqiao",
+    "name": "乔乔",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "arui",
+    "name": "阿睿",
+    "voice_id": "sirius",
+    "language": "zh",
+    "speed": 1.06,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaofan",
+    "name": "晓帆",
+    "voice_id": "lumen",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "hanshu",
+    "name": "韩叔",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.92,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaoye",
+    "name": "小叶",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.09,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "dazhou",
+    "name": "大周",
+    "voice_id": "perseus",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yunshu",
+    "name": "云舒",
+    "voice_id": "aurora",
+    "language": "zh",
+    "speed": 0.95,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yuanqi",
+    "name": "元气",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.08,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaogu",
+    "name": "小顾",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "tangtang",
+    "name": "唐棠",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "jianqiao",
+    "name": "简桥",
+    "voice_id": "altair",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "tao",
+    "name": "陶师傅",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "sufen",
+    "name": "素芬",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "jusheng",
+    "name": "橘生",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.05,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lumo",
+    "name": "陆茉",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yunlan",
+    "name": "韵兰",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.92,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "quqi",
+    "name": "曲奇",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.09,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "renxian",
+    "name": "任弦",
+    "voice_id": "aurora",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaojiang",
+    "name": "小蒋",
+    "voice_id": "sirius",
+    "language": "zh",
+    "speed": 1.05,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "wangbo",
+    "name": "汪伯",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.9,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yulan",
+    "name": "俞蓝",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "tangjian",
+    "name": "唐俭",
+    "voice_id": "altair",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "kexin",
+    "name": "可心",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "ali",
+    "name": "阿荔",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lian",
+    "name": "黎安",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "jichuan",
+    "name": "季川",
+    "voice_id": "kepler",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "qiaozhen",
+    "name": "乔真",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 0.93,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "renjie",
+    "name": "任姐",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 0.95,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "liang",
+    "name": "梁师傅",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.91,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaoyao",
+    "name": "小姚",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "tailor",
+    "name": "小裁缝",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.0,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaotian",
+    "name": "小田",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.07,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "azhu",
+    "name": "阿珠",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.08,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "chunbo",
+    "name": "春伯",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yulanjie",
+    "name": "玉兰姐",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaojin",
+    "name": "小金",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.08,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaohe",
+    "name": "小贺",
+    "voice_id": "sirius",
+    "language": "zh",
+    "speed": 1.04,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "aqin",
+    "name": "阿琴",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "shengge",
+    "name": "笙哥",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "adong",
+    "name": "阿东",
+    "voice_id": "perseus",
+    "language": "zh",
+    "speed": 1.0,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaofu",
+    "name": "小福",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaoliu",
+    "name": "小六",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.09,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "alian",
+    "name": "阿莲",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "guiyi",
+    "name": "桂姨",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "laoyin",
+    "name": "老殷",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lanlan",
+    "name": "兰兰",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.04,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "zhu",
+    "name": "朱师傅",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.93,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer02",
+    "name": "弄口的馄饨摊",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer03",
+    "name": "租下阁楼的小周",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer04",
+    "name": "穿红鞋的阿婆",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer05",
+    "name": "美术班的班长",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer06",
+    "name": "早班轮渡的水手",
+    "voice_id": "perseus",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer07",
+    "name": "春伯的老同学",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer08",
+    "name": "小剧场的灯光师",
+    "voice_id": "kepler",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer09",
+    "name": "菜谱编辑小季",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer10",
+    "name": "夜班护士",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer12",
+    "name": "第一次登台的人",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer14",
+    "name": "隔壁理发店",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer15",
+    "name": "清晨遛弯的伯伯",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer16",
+    "name": "写字楼的保安",
+    "voice_id": "atlas",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer17",
+    "name": "广播站的实习生",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer18",
+    "name": "夜校裁缝班",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer19",
+    "name": "梧桐树下的琴童家长",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer20",
+    "name": "旧照相馆",
+    "voice_id": "altair",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer21",
+    "name": "后门的点心学徒",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer23",
+    "name": "木偶戏团",
+    "voice_id": "sirius",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer24",
+    "name": "外滩钟表匠",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer25",
+    "name": "江边的画家",
+    "voice_id": "aurora",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer26",
+    "name": "开轮渡的老葛",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer27",
+    "name": "城南小饭桌",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer29",
+    "name": "报亭的老吴",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer30",
+    "name": "弄堂口的象棋搭子",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer31",
+    "name": "修伞的爷叔",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer32",
+    "name": "轮渡码头值班室",
+    "voice_id": "rigel",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer34",
+    "name": "划船回来的阿莲妈",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer36",
+    "name": "临时搭伙的邻居",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer37",
+    "name": "广播剧场务",
+    "voice_id": "kepler",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer38",
+    "name": "小院里的桂姨妈",
+    "voice_id": "carina",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer39",
+    "name": "电台休息室",
+    "voice_id": "sirius",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer40",
+    "name": "凌晨收摊的面馆",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer41",
+    "name": "等长途汽车的姑娘",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer42",
+    "name": "街坊合唱队",
+    "voice_id": "lumen",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer43",
+    "name": "下夜班的电台编辑",
+    "voice_id": "sal",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer44",
+    "name": "第一天上灶的哥哥",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer45",
+    "name": "搬走前的老顾客",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer46",
+    "name": "菜场门口的志愿者",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer47",
+    "name": "报时燕的第一位乘客",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "buyer48",
+    "name": "十七路的老朋友",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "photo_man",
+    "name": "跟车摄影师小满",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "ramp_he",
+    "name": "机坪引导员小何",
+    "voice_id": "perseus",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "aling",
+    "name": "制灯人阿翎",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "aqing",
+    "name": "电台值班员阿青",
+    "voice_id": "sal",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "linlin",
+    "name": "游园检票员林林",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "chenshu",
+    "name": "早餐店陈叔",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "wanqing",
+    "name": "场记晚晴",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "zhou_driver",
+    "name": "夜班车周师傅",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "gu_maintenance",
+    "name": "检修员顾师傅",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lu_post",
+    "name": "邮局陆师傅",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "bag_he",
+    "name": "行李员小何",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "ferryman",
+    "name": "摆渡船长",
+    "voice_id": "atlas",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "wind_duty",
+    "name": "风场值班员",
+    "voice_id": "rigel",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "gu_keeper",
+    "name": "钟楼看守老顾",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.93,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "gu_aunt",
+    "name": "织工顾阿姨",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "juanjuan",
+    "name": "船屋老板娟娟",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "chen_ranger",
+    "name": "守林人陈哥",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaozhen",
+    "name": "观星员小枕",
+    "voice_id": "aurora",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "sister",
+    "name": "小妹",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.07,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "violin",
+    "name": "阿姐",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "qi_film",
+    "name": "片场小祁",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "laoyu",
+    "name": "钟楼老郁",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.93,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "boatwoman",
+    "name": "水乡船娘",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "listener07",
+    "name": "零七号听众",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaoling",
+    "name": "小凌",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "engineer_zhou",
+    "name": "周工",
+    "voice_id": "kepler",
+    "language": "zh",
+    "speed": 0.99,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "master_li",
+    "name": "黎师傅",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "tangguo",
+    "name": "唐果",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.05,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "yanjie",
+    "name": "颜姐",
+    "voice_id": "celeste",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "amiao",
+    "name": "阿淼",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xuyi",
+    "name": "许一",
+    "voice_id": "sirius",
+    "language": "zh",
+    "speed": 1.05,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "tianlan",
+    "name": "田蓝",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "lin_director",
+    "name": "林导",
+    "voice_id": "leo",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xiaoning",
+    "name": "地勤员小宁",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "ning_father",
+    "name": "值夜的爸爸",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.92,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "asheng",
+    "name": "擦窗工阿胜",
+    "voice_id": "helios",
+    "language": "zh",
+    "speed": 1.03,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "xueying",
+    "name": "面包师雪英",
+    "voice_id": "iris",
+    "language": "zh",
+    "speed": 1.0,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "gu_watch",
+    "name": "钟表匠老顾",
+    "voice_id": "lux",
+    "language": "zh",
+    "speed": 0.92,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "aqin_tuner",
+    "name": "调音师阿琴",
+    "voice_id": "liora",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "aunt_lan",
+    "name": "检票员兰姨",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "film_young",
+    "name": "小放映员",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "coach",
+    "name": "老教练",
+    "voice_id": "leo",
+    "language": "zh",
+    "speed": 0.96,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "navigator_zhou",
+    "name": "领航员小周",
+    "voice_id": "zenith",
+    "language": "zh",
+    "speed": 1.06,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "desk_mate",
+    "name": "夜校同桌",
+    "voice_id": "ara",
+    "language": "zh",
+    "speed": 0.97,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "ferry_tao",
+    "name": "渡口老陶",
+    "voice_id": "ursa",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "sheng_engine",
+    "name": "轮机班小盛",
+    "voice_id": "castor",
+    "language": "zh",
+    "speed": 1.04,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "meter",
+    "name": "抄表员",
+    "voice_id": "rigel",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "teacher",
+    "name": "夜校老师",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.94,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "audio_assistant",
+    "name": "录音助理",
+    "voice_id": "cosmo",
+    "language": "zh",
+    "speed": 1.02,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "id": "cloud_line",
+    "name": "云海线",
+    "voice_id": "sal",
+    "language": "zh",
+    "speed": 0.98,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  }
+]

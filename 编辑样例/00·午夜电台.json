@@ -1,0 +1,23 @@
+{
+  "format": "Shencheng07.Studio.1",
+  "title": "申城飞索",
+  "subtitle": "午夜电台",
+  "mark": "MIDNIGHT RADIO",
+  "ink": 0,
+  "minute": 1286,
+  "weather": 0,
+  "season": 0,
+  "scene": 0,
+  "inherit": false,
+  "lead": 0,
+  "car": 0,
+  "paint": -1,
+  "fund": 380,
+  "reach": 100,
+  "pull": 100,
+  "glide": 100,
+  "motor": 100,
+  "words": {},
+  "tickets": {},
+  "voices": {}
+}

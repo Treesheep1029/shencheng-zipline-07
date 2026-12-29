@@ -1,0 +1,175 @@
+/* The same tracks support single starts and the three class championships. */
+#layer.club{isolation:isolate;background:#0b1021;padding:0;touch-action:auto;display:grid;place-items:center;overflow:hidden;font-size:clamp(13px,min(1.39vw,1.973vh),20px)}
+.leagueBack{position:absolute;z-index:-1;inset:-35px;width:calc(100% + 70px);height:calc(100% + 70px);filter:blur(31px) saturate(1.4);opacity:.25;object-fit:cover}
+.roadClub{width:min(93vw,81em);display:grid;gap:.92em;max-height:calc(100% - 3em);margin:auto;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y;line-height:1.34;font-weight:660;color:#fbf7f0;letter-spacing:.012em}
+.meetHeader,.roadClub nav,.meetHeader>aside,.meetHeader>div,.roadClub nav button,.roadClub .crewSlot,.heats header,.standings header,.clubFoot,.clubFoot b,.clubHero strong,.lapRef,.raceWear,.raceWear small,.cupStage>small,.clubRules header,.resultCup,.resultCup b{display:flex;align-items:center}
+.meetHeader{gap:.96em;margin-bottom:.19em}
+.meetHeader>.round,.clubRules .round{width:2.77em;height:2.77em;font-size:1em;flex:none}
+.meetHeader>div{gap:1.07em}
+.meetHeader>div>b{font-size:1.66em;letter-spacing:.072em;font-weight:880}
+.meetHeader small,.meetHeader aside button,.roadClub nav b,.clubHero small,.crewSlot b,.startGrid i{font-family:var(--digits),var(--sans);font-weight:850;font-feature-settings:'tnum'}
+.meetHeader small{font-size:.78em;color:#c0bad0;letter-spacing:.14em}
+.meetHeader>aside{margin-left:auto;padding:.251em;gap:.16em;background:#101229cb;border:1px solid #e4f1ff29;border-radius:4.15em}
+.meetHeader aside button{border-radius:3em;padding:.56em 1.22em;font-size:.882em;color:#d3d4ed}
+.meetHeader aside button.pick{color:#1b1936;background:var(--ink)}
+.meetHeader aside button:not(.pick):hover{color:#fff;background:#ffffff21}
+.roadClub nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.48em}
+.roadClub nav button{box-sizing:border-box;background:#171b34e8;gap:.74em;justify-content:flex-start;border:1px solid #b4d2ee3a;border-radius:.5em;padding:.81em 1.1em;position:relative;overflow:hidden;color:#c0c6df}
+.roadClub nav button.pick{background:var(--ink);color:#121432;border-color:transparent}
+.roadClub nav button:not(.pick):hover,.roadClub nav button:focus-visible{border-color:var(--ink);color:var(--ink)}
+.roadClub nav button.pick:focus-visible{color:#201e3d}
+.roadClub nav b{font-size:1.28em;font-style:italic;color:var(--ink)}
+.roadClub nav .pick b{color:#0b1428;opacity:.58}
+.roadClub nav span{font-size:1.053em;font-weight:790;white-space:nowrap}
+.roadClub nav svg{margin-left:auto;opacity:.75;stroke-width:2.2}
+.startMain{display:grid;grid-template-columns:1.326fr 1fr;gap:1.08em}
+.startMain>div{display:flex;flex-direction:column;gap:.793em;min-width:0}
+.clubHero,.heats,.standings,.cupStage{border-radius:.86em;background:#171a34f3;border:1px solid #c7e4ff25;overflow:hidden}
+.clubHero{position:relative;display:flex;isolation:isolate;flex:1;min-height:12.36em;align-items:flex-end}
+.clubHero>img{position:absolute;z-index:-2;object-fit:cover;width:100%;height:100%;inset:0;object-position:50% 56%}
+.clubHero:before{position:absolute;inset:0;z-index:-1;content:"";background:linear-gradient(110deg,#0d0e26c8,transparent 61%),linear-gradient(0deg,#121428ce,transparent 47%)}
+.clubHero>div{padding:1.49em}
+.clubHero small{font-size:.91em;color:var(--ink);letter-spacing:.17em}
+.clubHero h1{font-size:2.48em;line-height:1.17;font-weight:950;font-style:italic;letter-spacing:.048em;margin:.167em 0 .416em;text-shadow:.04em .077em #151532}
+.clubHero strong{gap:.55em;font-size:.91em;color:#fffbe6}
+.heats header,.standings header{justify-content:space-between;gap:1em;padding:.89em 1.25em}
+.heats header b,.standings header b{font-size:1.1em;font-weight:770}
+.heats header small,.standings header small{color:var(--ink);font-size:.875em;display:flex;align-items:center;gap:.43em}
+.startGrid{display:grid;align-items:center;grid-template-columns:2.23em 1fr auto 1.2em;gap:.71em;width:100%;padding:.73em 1.25em;border-top:1px solid #ccdef71e;text-align:left;color:#fffce9}
+.startGrid i{color:#8e92a9;font-size:1.48em;text-align:center}
+.startGrid:hover{background:#e1e8ff11}
+.startGrid.pick{box-shadow:inset .26em 0 var(--ink);background:linear-gradient(90deg,#b9e0ef24,#ecf9ff06)}
+.startGrid.pick i,.startGrid.pick svg,.startGrid.pick strong{color:var(--ink)}
+.startGrid>div{display:grid;gap:.15em}
+.startGrid strong{font-size:1.04em}
+.startGrid small{color:#b2b8d6;font-size:.812em;font-weight:540}
+.startGrid>b{font-weight:670;font-size:.87em;color:#cac6df}
+.startGrid svg{font-size:1.14em}
+.cupStage{display:flex;flex-direction:column;padding:.83em 1.18em 1.06em;gap:.62em}
+.courseMini{display:flex;align-items:center;justify-content:space-between;padding:.43em .3em .4em 0;gap:.5em}
+.courseMini svg{width:51%;height:6.21em;display:block;background-image:linear-gradient(#edf5ff16 1px,transparent 1px),linear-gradient(90deg,#edf5ff16 1px,transparent 1px);background-size:1.182em 1.182em;border-radius:.43em;background-position:center}
+.courseMini div{text-align:right;display:grid;gap:.28em}
+.courseMini small{color:var(--ink);font-size:.81em}
+.courseMini strong{font-size:1.42em}
+.lapRef{justify-content:space-between;padding:.67em .8em;border-radius:.45em;background:#0c1025;color:#a8b5d2;gap:.31em;font-size:.845em}
+.lapRef b{color:#f6efd7;letter-spacing:.02em;font-size:1.1em;font-weight:770}
+.cupStage p,.clubFoot p,.clubRules p{font-weight:565;line-height:1.61;font-size:.92em;color:#c6cce3;padding:0;margin:0}
+.cupStage>small{gap:.525em;color:var(--ink);font-size:.85em}
+.standings{flex:1;display:flex;flex-direction:column}
+.roadClub .crewSlot{flex:1;gap:.82em;font-size:.92em;border-top:1px solid #e0e0ff1c;padding:.44em 1.52em;min-height:2.56em;white-space:nowrap}
+.crewSlot.me{background:#ffda5316}
+.crewSlot i{width:1.31em;text-align:center;color:#949cb8;font-style:normal;font-weight:700}
+.crewSlot b{background:var(--pilot);color:#13172c;font-size:1.02em;line-height:1.39;font-style:italic;transform:skewX(-8deg);width:2.24em;text-align:center;border-radius:.2em}
+.crewSlot>div{display:flex;gap:.36em;margin-left:auto}
+.crewSlot>div small{width:1.64em;border-radius:.256em;background:#e2e6ff0e;color:#a7aaca;text-align:center;padding:.16em 0;font-size:.83em}
+.crewSlot>div small.focus{box-shadow:0 0 0 1px #cdeaff8f}
+.crewSlot>div small.winner{color:#72ffe7;background:#72ffe716}
+.crewSlot em{width:2.1em;text-align:right;color:var(--pilot);font:850 italic 1.25em var(--digits)}
+.raceWear{margin:.61em 1.06em .93em;border-radius:.47em;justify-content:space-between;padding:.68em .92em;border:1px solid #9dc2ed28;background:linear-gradient(112deg,#323353,#4a4671)}
+.raceWear small{font-size:.816em;color:#c3c6e7;gap:.5em;margin-bottom:.24em}
+.raceWear b{font-size:1.046em;color:var(--ink)}
+.raceWear img{width:62%;display:block}
+.clubFoot{padding:.95em 1.12em;gap:1em;justify-content:space-between;background:#171a33f2;border:1px solid #ccd5ff30;border-radius:.83em}
+.clubFoot b{font-size:.86em;gap:.62em;color:var(--ink)}
+.clubFoot p{margin-top:.34em;font-size:.92em}
+.clubFoot .btn{min-width:14em;font-size:1em;padding:.99em 1.28em;min-height:3.3em;flex:none}
+.clubRules{position:absolute;inset:0;z-index:4;display:grid;place-items:center;background:#0a0e27c7;backdrop-filter:blur(9px);padding:1em}
+.clubRules>div{width:min(32em,92vw);max-height:83vh;overflow:auto;background:#181c38;color:#fff8dd;border-radius:.98em;padding:1.43em 1.86em 1.93em;box-shadow:0 .73em 6em #0b0c24c9;border:1px solid #e0efff26;touch-action:pan-y}
+.clubRules header{justify-content:space-between}
+.clubRules h2{font-size:1.58em;font-weight:840}
+.clubRules strong{display:block;margin-top:1.37em;color:var(--gold)}
+.clubRules p{margin-top:.57em;line-height:1.8}
+.clubRules .main{margin-top:1.64em;width:100%}
+.resultCup{flex-wrap:wrap;gap:.71em;justify-content:space-between;border:1px solid #ffdb762e;background:#ffdb690c;padding:.86em 1.06em;border-radius:.517em;margin:.89em auto 0;font-size:.886em}
+.resultCup b{color:var(--gold);gap:.56em}
+.resultCup span{color:#fdf7e0;font-weight:670}
+.resultCup small{flex-basis:100%;font-size:.96em;color:var(--sea);text-align:left}
+
+@media(max-height:706px) and (min-width:800px),(max-width:910px) and (min-width:678px){
+ #layer.club{font-size:clamp(11.5px,min(1.39vw,2vh),15px)}
+ .roadClub{max-height:calc(100% - 1.6em);gap:.68em}
+ .startGrid{padding:.55em 1em}
+ .meetHeader small{display:none}
+ .clubHero{min-height:11.84em}
+ .crewSlot>div{gap:.24em}
+ .roadClub .crewSlot{padding:.34em 1.2em;min-height:2.21em}
+ .cupStage{gap:.42em}
+ .raceWear{margin:.55em .85em .71em;padding:.47em .82em}
+ .clubFoot{padding:.67em .95em}
+ .courseMini svg{height:5.56em}
+ .heats header,.standings header{padding:.63em 1.06em}
+}
+@media(max-width:908px){
+ .roadClub nav button{gap:.48em;padding:.89em .86em}
+ .roadClub nav b{font-size:1.09em}
+ .startMain{grid-template-columns:1.18fr 1fr;gap:.8em}
+ .startGrid{padding:.58em .92em}
+ .meetHeader small{display:none}
+ .cupStage{padding:.58em .85em}
+ .courseMini strong{font-size:1.32em}
+ .roadClub .crewSlot{gap:.58em}
+ .clubFoot p{font-size:.81em}
+}
+@media(max-height:543px) and (min-width:678px){
+ .roadClub{width:95vw}
+ .startMain{grid-template-columns:1fr 1fr}
+ .roadClub nav button{padding:.57em .87em}
+ .clubFoot{position:sticky;bottom:0;background:#171a33;box-shadow:0 -12px 29px #0f112f67}
+}
+@media(max-width:677px){
+ #layer.club{font-size:clamp(12px,3.47vw,15px)}
+ .roadClub{gap:.73em;width:93vw;max-height:calc(100% - 1.46em);border-radius:.7em}
+ .meetHeader{gap:.63em}
+ .meetHeader>div>b{font-size:1.28em;letter-spacing:.012em}
+ .meetHeader aside button{padding:.56em .82em}
+ .meetHeader .round{width:2.57em;height:2.57em}
+ .roadClub nav button{flex-direction:column;align-items:flex-start;padding:.67em .39em .58em .63em;gap:.13em}
+ .roadClub nav b{font-size:.92em}
+ .roadClub nav svg{position:absolute;right:.6em;top:.57em;font-size:.86em}
+ .roadClub nav span{font-size:.94em}
+ .startMain{display:flex;flex-direction:column;gap:.65em}
+ .startMain>div{gap:.59em}
+ .clubHero{min-height:11.6em}
+ .clubHero>div{padding:1.13em}
+ .clubHero h1{font-size:1.95em}
+ .clubHero small{font-size:.76em}
+ .heats header,.standings header{padding:.73em .97em}
+ .startGrid{padding:.54em .81em}
+ .startGrid>div{display:flex;align-items:center;gap:.62em;flex-wrap:wrap}
+ .startGrid i{font-size:1.31em}
+ .startGrid small{font-size:.8em}
+ .clubFoot{position:sticky;bottom:0;z-index:2;padding:.64em;gap:0;background:#141833;box-shadow:0 -11px 20px #0f112f50}
+ .clubFoot div{display:none}
+ .clubFoot>.btn{flex:1;min-width:0}
+ .clubRules>div{padding:1.12em 1.41em 1.57em}
+ .cupStage{padding:.83em 1em}
+}
+@media(max-width:370px){
+ .roadClub nav{gap:.29em}
+ .roadClub nav button{padding:.57em .26em}
+ .roadClub nav span{font-size:.876em}
+ .meetHeader{gap:.36em}
+ .meetHeader>div>b{font-size:1.17em}
+ .meetHeader aside button{padding:.55em .72em}
+ .startGrid>div{display:grid;gap:.061em}
+}
+
+@media(min-width:909px) and (min-height:544px){
+ #layer.club{font-size:clamp(11.3px,min(1.34vw,1.79vh),20px)}
+ .roadClub{max-height:calc(100% - 1.93em);width:min(93vw,86.1em);gap:.8em}
+ .courseMini{padding:.09em 0}
+ .cupStage{gap:.5em;padding:.68em 1.05em .84em}
+ .roadClub .crewSlot{min-height:2.26em}
+ .raceWear{padding:.54em .86em}
+ .clubFoot{padding:.77em 1.04em}
+ .startGrid{padding-top:.56em;padding-bottom:.56em}
+ .clubHero{min-height:11.38em}
+}
+@media(min-width:678px){
+ .roadClub{grid-template-rows:auto auto minmax(0,1fr) auto}
+ .startMain{overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y}
+ .clubFoot{position:relative;z-index:1}
+}
+@media(max-width:677px){
+ .roadClub{padding-bottom:0}
+}

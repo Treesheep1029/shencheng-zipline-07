@@ -1,0 +1,55 @@
+.postFlight #hud :is(#interact,#radioCall,#splash,#area,#combo,#keys,#strings,#way,#destinations,#prizes){display:none!important}
+#sendKite{--ink:#8dfff3;position:absolute;bottom:calc(var(--homeInset) + 2.3em);left:50%;translate:-50% 0;display:flex;align-items:center;gap:1.02em;padding:.89em 1.44em .95em 1.04em;box-shadow:0 .5em 1.75em #100a2c3b;background:linear-gradient(98deg,#10132ef5,#15102cd9);border:1px solid #fff3;border-radius:.49em 1.64em .49em 1.64em;color:var(--paper);font-size:clamp(11px,min(1.31vw,1.63vh),17px);text-shadow:0 2px 4px #100e29a1;pointer-events:none;transition:background .14s;line-height:1.3}
+#sendKite.go{--ink:#ffdf61;background:linear-gradient(100deg,#3a1b32f9,#461e17dc);border-color:#ffdc65;box-shadow:0 0 1.23em #ffc73351}
+#sendKite.offcourse{--ink:#ff8d7f}
+#sealFace{width:5.1em;height:5.1em;position:relative;display:grid;place-items:center;background:radial-gradient(circle closest-side,#221832ae 49%,#ffda6b 50%,#ffda6b 51%,#112043 54% 89%,transparent 90%);border-radius:50%;border:1px solid var(--ink);color:var(--ink);overflow:hidden}
+#sealFace::before,#sealFace::after{content:'';position:absolute;top:calc(50% - .5px);left:2%;width:96%;height:1px;background:currentColor;opacity:.416}
+#sealFace::after{rotate:90deg}
+#sealCount{font:900 1.64em/1 var(--digits);position:relative;z-index:1}
+#sendKite:not(.stringing) #sealFace{background:linear-gradient(146deg,#ffffff17,#03d7cc0d);border-style:dashed}
+#sendKite:not(.stringing) #sealFace::before{width:65%;height:65%;inset:17.5%;transform:rotate(45deg);border:1px solid var(--ink);background:none;border-radius:33%}
+#sendKite:not(.stringing) #sealFace::after,#sendKite:not(.stringing) :is(#sealPin,#sealBar),#sendKite.stringing #sealCount{display:none}
+#sealPin{display:block;width:.82em;height:.82em;position:absolute;left:calc(50% + var(--x));top:calc(50% + var(--y));transform:translate(-50%,-50%) rotate(45deg);background:var(--ink);border:1px solid white;border-radius:27%;box-shadow:0 0 .68em var(--ink)}
+#sendKite .sealMain{flex:auto;min-width:15.5em}
+#sendKite header,#sendKite label{display:flex;align-items:center;gap:1em;white-space:nowrap}
+#sendKite header{justify-content:space-between}
+#sendKite header b{color:var(--ink);font-weight:850;font-size:.9em;letter-spacing:.18em}
+#sendKite header small{font-weight:700;font-size:.89em;font-variant-numeric:tabular-nums}
+#sealCmd{display:block;font-size:1.41em;font-weight:930;color:var(--ink);margin:.1em 0 .22em;line-height:1.13;white-space:nowrap}
+#sealTip{font-size:.96em;font-weight:620;opacity:.96}
+#sealBar{position:relative;height:.53em;background:#ffffff36;border-radius:.11em;margin:.45em 0 .61em}
+#sealBar::before{content:'';position:absolute;left:35.72%;right:44.69%;inset-block:-.09em;background:var(--gold);box-shadow:0 0 .64em #ffc93d6b}
+#sealBar i{position:absolute;height:100%;width:var(--beat);background:linear-gradient(90deg,#71d8ff9c,#85f7ff6b 73%,#fffa)}
+#sealBar s{position:absolute;left:var(--beat);top:50%;width:.47em;height:1.18em;border-radius:.28em;translate:-50% -50%;background:#ffffed;box-shadow:0 0 .24em #181537,0 0 .73em #fff8ae}
+#sendKite.dropping #sealFace{width:3.7em;height:3.7em}
+#sendKite.dropping #sealCount{font-size:1.41em}
+.postFlight.hand #phone :is(#pv,#pg,#pe,#pf,#pb,#pq,#pspace,#pw,#ps,#pshift){display:none!important}
+.postFlight.hand #phone #pbow{right:calc(var(--r) + 14px);bottom:calc(var(--b) + 43px);border:2px solid var(--sea);border-radius:50%;height:82px;width:82px;font-size:17px;font-weight:920;background:#111932cb;color:#98fff6}
+.postFlight.hand #phone #pbow.held{background:#7cfaee;color:#101d3e}
+.postFlight.hand #phone #pbow.gold{background:#ffdc55;color:#282043;border-color:#ffef9e}
+.postFlight.hand #phone #pc{right:calc(var(--r) + 114px);bottom:calc(var(--b) + 45px)}
+.postFlight.hand #phone #pr{bottom:calc(var(--b) + 9px)}
+.postFlight.hand #phone #pt{bottom:calc(var(--b) + 78px)}
+.postFlight.hand #hud #sealTip{font-size:.973em}
+.postFlight.hand #sendKite{bottom:calc(var(--homeInset) + 1.66em)}
+@media(max-height:545px),(max-width:850px){
+ #sendKite,.postFlight.hand #sendKite{font-size:10.6px;bottom:calc(var(--homeInset) + 1.63em);padding:.67em .98em .78em .92em}
+ #sendKite .sealMain{min-width:14em}
+ #sendKite.dropping #sealFace{display:none}
+}
+@media(max-width:640px) and (orientation:landscape){
+ .postFlight.hand #sendKite{font-size:10px;bottom:calc(var(--homeInset) + .9em)}
+ .postFlight.hand #sendKite:not(.stringing) #sealFace{display:none}
+ .postFlight.hand #phone #pc{bottom:calc(var(--b) + 6px);right:calc(var(--r) + 86px)}
+ .postFlight.hand #phone #pr,.postFlight.hand #phone #pt{left:calc(var(--gutter) + 115px)}
+}
+@media(max-aspect-ratio:1/1){
+ .postFlight #hud :is(#mapPod,#dialPod){display:none}
+ .postFlight.hand #hud{--u:min(.257vw,1.16px)}
+ .postFlight.hand #sendKite{bottom:calc(var(--homeInset) + min(53vw,238px));font-size:clamp(10.5px,2.89vw,14px)}
+ .postFlight.hand #phone #pr,.postFlight.hand #phone #pt{bottom:calc(var(--b) + 132 * var(--u))}
+ .postFlight.hand #phone #pt{left:calc(var(--r) + 12 * var(--u))}
+ .postFlight.hand #phone #pr{left:calc(var(--r) + 74 * var(--u))}
+ .postFlight.hand #phone #pbow{bottom:calc(var(--b) + 28 * var(--u));width:calc(85 * var(--u));height:calc(85 * var(--u))}
+ .postFlight.hand #phone #pc{right:calc(var(--r) + 121 * var(--u));bottom:calc(var(--b) + 19 * var(--u))}
+}

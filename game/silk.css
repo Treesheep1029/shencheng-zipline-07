@@ -1,0 +1,71 @@
+#cableStyle{display:flex;align-items:center;pointer-events:auto;color:#eef7ffce;gap:.38em;padding:.28em .51em;
+   border-radius:2em;background:#0e192cdf;font-size:.899em;line-height:1.36;font-weight:800;white-space:nowrap;
+   border:1px solid #edfdff42;margin-right:-.11em;margin-bottom:.32em;letter-spacing:.078em;touch-action:manipulation}
+#cableStyle b,#cableStyle i{font-style:normal;padding:.179em .465em;border-radius:2em}
+#cableStyle:hover{border-color:var(--gold)}
+#cableStyle .ic{font-size:1.11em}
+#cableStyle:not(.latched) b{color:#132238;background:#76f9e7}
+#cableStyle.latched i{color:#14203a;background:#ffd36a}
+@media (max-height:610px),(max-width:590px){
+ #cableStyle{font-size:10px;padding:.24em .325em;gap:.18em}
+}
+@media (max-height:510px) and (orientation:landscape){
+ .hand #cableStyle{margin:0}
+ .hand #hud #dialPod:has(#cableStyle:not([hidden])) #rideType{display:none}
+}
+
+#arcMeter{position:absolute;translate:-50% 0;pointer-events:none;width:clamp(96px,17vh,166px);
+ height:auto;filter:drop-shadow(0 1.4px 2px #10122c94)}
+@media (max-height:544px){#arcMeter{width:107px}}
+@media (max-width:560px){#arcMeter{width:116px}}
+
+#swiftCue{position:absolute;left:50%;translate:-50% 0;bottom:max(11%,66px);display:grid;justify-items:center;gap:.38em;
+   font-size:clamp(13px,1.824vh,21px);font-weight:900;pointer-events:none;color:#f8faff;z-index:3;
+   filter:drop-shadow(0 .29em .52em #12112557);white-space:nowrap}
+#swiftCue .swSteps{display:flex;align-items:center;gap:.37em;border-radius:1.32em;padding:.37em .81em;
+   color:var(--swColor);background:#111b38ed}
+.swSteps i{width:1.24em;height:.453em;border-radius:.18em;transform:skew(-21deg);background:#7c95ae7d}
+.swSteps i.gold{background:#ffd354;box-shadow:0 0 5px #fc9a28}
+.swSteps i.dim{background:#c7f8fc}
+.swSteps i.next{background:var(--swColor)}
+.swSteps b{font-size:.827em;line-height:1.24;letter-spacing:.12em}
+#swiftCue .swBar{display:flex;align-items:center;gap:.52em;padding:.51em 1.02em .51em .823em;
+   border-radius:1.71em;background:#101831ee;border:.101em solid #ceffff59;min-height:2.77em}
+.swBar span{color:var(--swColor);display:flex;font-size:1.27em}
+.swBar b{font-size:.89em;padding:.196em .51em;background:var(--swColor);color:#101432;border-radius:.42em;font-weight:950}
+.swBar strong{font-size:1.044em;font-weight:900;letter-spacing:.054em}
+#swiftCue.feather2 .swBar{background:linear-gradient(102deg,#ffbc30,#ffdf6c);color:#101831;border-color:#fff7ad}
+.feather2 .swBar :is(b,span){color:#1b213e}
+.feather2 .swBar b{background:#ffefa3}
+#swiftCue.feather3 .swBar{border-color:#ffb0aa}
+.atSwift.hand #phone :is(#pbow,#pg,#pe,#pq,#pc,#pw,#ps,#pshift),.atSwift:not(.swTrick) #pb,
+.atSwift.swTrim #joystick,body:not(.swTrim) #phone #pwingtrim{display:none!important}
+.atSwift.swTrim.hand #phone #pwingtrim{
+   left:calc(var(--gutter) + 19 * var(--u,1px));bottom:calc(var(--b) + 33 * var(--u,1px));
+   background:#132439c9;color:var(--sea);border:2px solid #78efec;
+   width:calc(86 * var(--u,1px));height:calc(86 * var(--u,1px));
+   font-size:clamp(12px,calc(16 * var(--u,1px)),18px);font-weight:900;letter-spacing:.03em
+}
+.atSwift.swTrim.hand #phone #pwingtrim.held{background:#8af9e9;color:#121835}
+.atSwift.hand #phone #pb{color:#ffebae;border-color:#ffda66}
+.atSwift.hand #phone #pb.held{color:#111837}
+.atSwift.hand #phone #pspace:not(.held){color:#d7ffff;background:#10213ce8}
+.atSwift.hand #phone #pspace.held{color:#162444;background:var(--sea)}
+
+.atSwift.swGold.hand #phone button#pspace{color:#171736;background:#ffdc39;border:3px solid #fff4a9;box-shadow:0 0 16px #ffbf35}
+.atSwift #phone #pspace{border-color:#adfff5;border-width:2px}
+.atSwift #combo{display:none!important}
+@media(min-width:951px) and (min-height:640px){ #swiftCue{bottom:max(10.45%,72px)} }
+@media(max-height:585px){ #swiftCue{font-size:12px;bottom:44px} }
+@media(orientation:portrait){#swiftCue{bottom:auto;top:18%;font-size:14px}.hand #swiftCue{top:16%}}
+@media(orientation:landscape) and (max-height:529px){
+ .hand #swiftCue{bottom:max(10px,var(--homeInset));top:auto;font-size:12.4px}
+ .swSteps i{width:.98em}
+ #swiftCue .swBar{padding:.296em .736em;min-height:2.473em}
+}
+@media(max-height:422px) and (max-width:729px) and (orientation:landscape){
+ .hand #swiftCue{bottom:max(8px,var(--homeInset));font-size:11px}
+ .hand #swiftCue .swSteps{order:1}
+}
+
+#arcTrace{width:100%;height:100%;pointer-events:none;position:absolute;inset:0;stroke-linecap:round;opacity:.776;fill:none}

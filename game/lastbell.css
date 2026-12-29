@@ -1,0 +1,50 @@
+#layer.lastbell{
+ display:block;background:none;backdrop-filter:none;z-index:7;--trim:clamp(43px,7.651vh,110px);
+ font-size:clamp(14px,min(1.361vw,2.165vh),32px);color:#fff8e2;--gleam:#ffce91
+}
+.bellShade,.bellCinema,.bellEncore{position:absolute;inset:0}
+.bellShade{background:#261929;pointer-events:none}
+.bellCinema{background:linear-gradient(#171527 0 var(--trim),transparent var(--trim) calc(100% - var(--trim)),#171527 calc(100% - var(--trim)) 100%)}
+.bellIdentity,.bellCtl,.bellRoll{position:absolute;display:flex;align-items:center;height:var(--trim);gap:1.05em}
+.bellIdentity{top:0;left:3.4vw;color:var(--gleam);font-weight:760;letter-spacing:.12em}
+.bellIdentity .ic{font-size:1.316em}
+.bellIdentity b{color:#ffe4b9;font-weight:500;letter-spacing:.294em;border-left:1px solid #ffc48163;padding-left:1.394em}
+.bellCtl{top:0;right:3.4vw;gap:.34em}
+#layer.lastbell button,.bellReward{display:flex;align-items:center;justify-content:center;gap:.479em}
+.bellCtl button{height:min(100%,2.96em);padding:.39em .973em;border-radius:2em;font-weight:660}
+.bellCtl .bellSmall{width:2.98em}
+.bellCtl button:hover,.bellEncore footer button:hover{color:#321e31;background:#ffe0a4}
+.bellRoll{left:0;right:0;bottom:0;justify-content:center}
+.bellRoll p{font-size:calc(1.174em * var(--caption,1));letter-spacing:.163em;margin:0;text-align:center;font-weight:630;line-height:1.39}
+.bellRoll i{position:absolute;bottom:0;left:0;width:100%;height:.172em;background:#ffb588;transform-origin:left center}
+.bellPin{position:absolute;right:3.4vw;bottom:calc(var(--trim) + 1.082em);color:#fff8df;letter-spacing:.19em;font-size:1.14em;padding:.401em .539em .457em .672em;background:#a92b3aaa;border:double .16em #ffd29a;border-radius:.48em;box-shadow:0 .22em .97em #230d2f40;writing-mode:vertical-rl;font-weight:820}
+.bellPin:empty{display:none}
+.bellEncore{display:flex;align-items:center;padding:4vw 6.25vw;background:linear-gradient(90deg,#161323ef,#261026a4 25%,transparent 65%)}
+.bellEncore article{position:relative;color:#ffefd1;font-size:clamp(12px,min(1.38vw,2.254vh),32px);text-shadow:0 .153em .489em #11091da1}
+.bellCoin{font-size:2.25em;width:2em;height:2em;color:#ffdd9d;border:double .101em #ffdd9d;border-radius:50%;display:grid;place-items:center;margin:0 0 .59em;background:#b5364b}
+.bellEncore small{display:block;font-weight:760;color:var(--gleam);letter-spacing:.225em}
+.bellEncore h1{font:bold 3.23em/1.343 STSong,"Songti SC",serif;margin:.268em 0;letter-spacing:.108em}
+.bellEncore p{font-size:1.051em;line-height:1.973;letter-spacing:.027em;font-weight:570}
+.bellReward{background:linear-gradient(90deg,#6a233e9c,#762d41a8);border:1px solid #ffd39e83;border-radius:.94em;padding:.937em 1.281em;justify-content:flex-start;gap:1.086em;margin:1.7em 0}
+.bellReward>.ic{font-size:2.07em;color:var(--gleam)}
+.bellReward b{font-size:1.317em;letter-spacing:.11em}
+.bellReward strong{margin-left:auto;font:850 1.151em var(--digits);color:var(--gleam)}
+.bellEncore footer{display:flex;gap:.76em}
+.bellEncore footer button{font-weight:735;border-radius:2.21em;background:#321231a6;border:1px solid #ffc48177;min-height:3.36em;padding:.56em 1.453em}
+.bellEncore footer .primary{background:#b1203b;color:#fff0cb}
+@media(max-aspect-ratio:9/10){
+ .bellEncore{justify-content:center;align-items:flex-end;padding-bottom:10vh;background:linear-gradient(0deg,#18112afb 15%,#10092194 43%,transparent 86%)}
+ .bellEncore article{font-size:clamp(11px,3.43vw,27px)}
+ .bellEncore footer{gap:.493em}.bellEncore footer button{padding:.66em 1.048em}
+ .bellIdentity{gap:.58em}.bellIdentity b{display:none}
+ .bellRoll p{font-size:clamp(12px,3.388vw,22px);letter-spacing:.071em}
+}
+@media(max-height:525px){
+ #layer.lastbell{--trim:37px}
+ .bellCoin{display:none}
+ .bellEncore h1{font-size:2.624em}
+ .bellReward{margin:.871em 0}
+ .bellEncore article{font-size:clamp(11px,3.171vh,15px)}
+ .bellEncore p{line-height:1.728}
+ .bellRoll p{font-size:1em}
+}

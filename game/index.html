@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#111632">
+<title>申城飞索 07 · 午夜电台</title>
+<meta name="application-name" content="申城飞索 07">
+<meta name="version" content="8.2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23121637%22%2F%3E%3Cpath%20fill%3D%22%231cfadf%22%20d%3D%22M7%2022L15%2013H31L33%2020L25%2046L19%2051H7L3%2044ZM14%2028L10%2043H17L23%2021H16Z%22%20fill-rule%3D%22evenodd%22%2F%3E%3Cpath%20fill%3D%22%23ff4b66%22%20d%3D%22M39%2016L63%2016L60%2025L41%2055L29%2055L48%2026H35Z%22%2F%3E%3Cpath%20fill%3D%22%23ffeb93%22%20d%3D%22M37%2011H61L59%2020L38%2051H27L47%2021H34Z%22%2F%3E%3C%2Fsvg%3E">
+<!--
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+-->
+</head>
+<body>
+<svg id="icons" width="0" height="0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+<canvas id="world" aria-label="申城飞索 · 三维游戏画面"></canvas>
+<div id="loading"><section><strong>申城飞索 <i>07</i></strong><i></i><p>正在接入午夜电台</p></section></div>
+<div id="menu" hidden>
+  <div class="scene-shade"></div>
+  <header class="frequency"><i></i><b>SHANGHAI</b><span>·</span> FM <strong>107.7</strong><span id="stationBars"></span></header>
+  <main class="entry">
+    <div id="brand" aria-label="申城飞索 07 午夜电台">
+      <div class="brand-halo"></div>
+      <div class="title-line">
+        <span>申城飞索</span><svg class="seven" viewBox="0 0 153 110" aria-label="07"><defs><linearGradient id="gold" x1="0" y1="0" x2=".05" y2="1"><stop offset=".05" stop-color="#fff9b7"/><stop offset=".46" stop-color="#ffdb62"/><stop offset="1" stop-color="#ff7436"/></linearGradient></defs><path fill="url(#gold)" stroke="#231c3f" stroke-width="2.6" fill-rule="evenodd" d="M6 19 Q6 3 23 3H59Q77 3 77 20V88Q77 106 59 106H23Q6 106 6 89ZM33 27V82H50V27Z M81 3H150V24L106 106H76L120 27H81Z"/></svg>
+      </div>
+      <div class="tag-mark"><b>午夜电台</b><span>MIDNIGHT RADIO</span><em></em></div>
+    </div>
+    <div class="title-choices">
+      <button id="story" data-act="story" class="primary"><span id="startText">开始故事</span><span id="chapterHome">CH. 01</span><svg viewBox="0 0 32 20"><path d="M1 10H29M20 1L30 10 20 19"/></svg></button>
+      <nav class="modes">
+        <button id="fly" data-act="fly"><svg class="ic"><use href="#i-wing"/></svg>飞索漫游</button>
+        <button id="drive" data-act="drive"><svg class="ic"><use href="#i-car"/></svg>自由驾驶</button>
+      </nav>
+      <nav class="modes moreModes">
+        <button id="challenges" data-act="events"><svg class="ic"><use href="#i-flag"/></svg>城市挑战<span id="activityHome"></span></button>
+        <button id="journeys" data-act="journeys"><svg class="ic"><use href="#i-compass"/></svg>江南漫游</button>
+      </nav>
+      <nav class="modes lastModes">
+        <button id="cityShows" data-act="program"><svg class="ic"><use href="#i-radio"/></svg><b>全城玩法</b></button>
+        <button id="firstDay" data-act="school"><svg class="ic"><use href="#i-wing"/></svg>飞索课</button>
+      </nav>
+    </div>
+  </main>
+  <footer class="title-footer">
+    <button data-act="help" id="help"><svg class="ic"><use href="#i-book"/></svg>操作指南</button>
+    <button data-act="settings"><svg class="ic"><use href="#i-gear"/></svg>设置与存档</button>
+    <button data-act="after" class="afterEntry"><svg class="ic"><use href="#i-checkin"/></svg>夜班手记</button>
+    <button id="backWorld" data-act="resume" hidden><svg class="ic"><use href="#i-pin"/></svg>上次位置</button>
+  </footer>
+  <aside class="stamp"><b>外滩</b><i></i><span>THE BUND</span></aside>
+</div>
+<div id="hud" hidden>
+  <i id="aimDot07" aria-hidden="true" hidden></i>
+  <section id="sun01" hidden>
+   <header><b id="sunCountry"></b><ol><li></li><li></li><li></li></ol></header>
+   <h3 id="sunGoal"></h3><p id="sunNote"></p>
+   <i id="sunLine"></i>
+  </section>
+  <aside id="lane01" hidden>
+   <header><b id="laneName"></b><small id="laneDist"></small></header>
+   <section><i></i><i></i><i></i></section>
+   <div id="laneHit"></div>
+  </aside>
+  <section id="tideTrial" hidden>
+   <header><b id="tdCountry"></b><ol><li></li><li></li><li></li></ol></header>
+   <h3 id="tdName"></h3><p id="tdNote"></p>
+  </section>
+  <aside id="tideDial" hidden>
+   <header><b id="tdNameR"></b><small id="tdAir"></small><strong id="tdDist"></strong></header>
+   <section><i></i><em></em></section>
+  </aside>
+  <section id="v08Post" hidden></section>
+  <section id="basketHud" hidden></section>
+  <section id="minuteHud" hidden></section>
+  <section id="petalHud" hidden></section>
+  <section id="cutHud" hidden></section>
+  <section id="lsHud" hidden></section>
+  <section id="goalBox">
+    <div class="goalTop"><span id="part"></span><b id="state"></b><i></i></div>
+    <h2 id="task"></h2>
+    <div id="info"></div>
+    <div id="ticks"></div>
+    <div id="ghostDiff" hidden><span></span><b></b></div>
+  </section>
+  <section id="lanternHud" hidden><strong id="arcWarning" hidden></strong>
+    <div id="tugPanel">
+       <header><span id="lineName"></span><b id="pullHint"></b><em id="lanternChain"></em></header>
+       <div id="reelTrack"><span></span><i></i><s></s><b></b></div>
+    </div>
+  </section>
+  <div id="watch" hidden></div>
+  <section id="navigator07" hidden>
+    <i id="bendIcon"></i><div><b id="bendWord"></b><small id="bendLimit"></small></div>
+  </section>
+  <div id="entrantTags" hidden></div>
+  <aside id="wallet"><span id="tally"></span><span id="cash"></span></aside>
+  <div id="lockCurve" hidden><b></b><span></span><i><u></u></i></div>
+  <div id="rollPin" hidden><div></div><b></b><i></i></div>
+  <div id="pursuit" hidden></div>
+  <div id="scanMarks"></div>
+  <div id="way" hidden><div class="pointer"><i></i></div><strong id="meters"></strong></div>
+  <div id="destinations"></div>
+  <div id="prizes" hidden></div>
+  <aside id="coilLaunch" hidden>
+    <strong id="coilDepart"></strong><span id="coilHint"></span><small id="coilPilot"></small>
+  </aside>
+  <aside id="coil" hidden>
+    <div class="coilMeter">
+      <div id="coilFace"><s id="coilPhases"></s><i></i><b id="coilNeedle"></b></div>
+      <span id="coilArc"></span>
+    </div>
+    <div><header><b id="coilSite"></b><small id="coilLength"></small></header>
+    <strong id="coilSignal"></strong><label id="coilDetail"></label></div>
+  </aside>
+  <section id="bellDial" hidden>
+    <div class="bellStar"><span id="brSlot"></span><small id="brUnit">风铃</small></div>
+    <div class="bellMove">
+       <header><b id="brAction"></b><small id="brFlower"></small></header>
+       <div class="brGroove"><span></span><em></em><i></i></div>
+       <div class="brTips"><span id="brTip"></span><small id="brBonus"></small></div>
+    </div>
+  </section>
+  <section id="sendKite" hidden>
+     <div id="sealFace"><b id="sealCount"></b><i id="sealPin"></i></div>
+     <div class="sealMain">
+       <header><b id="sealName"></b><small id="sealStatus"></small></header>
+       <strong id="sealCmd"></strong>
+       <div id="sealBar"><i></i><s></s></div>
+       <label id="sealTip"></label>
+     </div>
+  </section>
+  <section id="strings" hidden>
+    <div><span id="bstate"></span><label id="angle"></label></div>
+    <i><s></s><b></b></i><p id="bowsub"></p>
+  </section>
+  <div id="combo" hidden><b id="chain"></b><strong id="comboCount"></strong><label id="comboName"></label><i></i></div>
+  <section id="mapPod">
+    <div id="routeInfo" hidden></div>
+    <button id="radar" data-act="map" title="展开地图 M"><canvas id="mini" width="378" height="378"></canvas></button>
+    <div id="district"><span></span><b></b></div>
+  </section>
+  <section id="dialPod">
+    <div id="slipCell" hidden><header><strong id="slipWord"></strong><b id="slipHint"></b></header><i></i></div>
+    <button id="cableStyle" data-act="cableStyle" hidden aria-label="切换连荡与长索"></button>
+    <div id="rideType"></div>
+    <div class="dial-line"><strong id="speed"></strong><label id="unit">KM/H</label></div>
+    <div class="dashLine"><i id="barsA"></i><i id="barsB"></i></div>
+    <div class="metername"><span></span><b></b></div>
+    <button data-act="radio" id="nowPlaying"></button>
+  </section>
+  <div id="notice" hidden></div>
+  <button id="windTrace" hidden data-act="trace"><i></i><span id="lineDistance"></span><b>结束</b></button>
+  <aside id="sqLive" hidden><button id="sqClock"></button><button id="sqKeep" aria-label="街拍画报"></button><span id="sqGuide"></span></aside>
+  <button id="interact" hidden></button>
+  <div id="keys"></div>
+  <section id="railHud" hidden><div class="railCard"><div id="railStrip"><i></i><i></i><i></i></div><strong id="railNext"></strong><span id="railMetres"></span></div><div id="railHit"></div></section>
+  <div id="radioCall" hidden><span></span></div>
+  <div id="area" hidden><b></b><span></span></div>
+  <div id="splash" hidden><div></div><small></small><b></b></div>
+</div>
+<div id="phone" hidden></div>
+<div id="tools" hidden>
+ <button id="editorEntry" data-act="editor07" title="创作台　Shift + K" aria-label="创作台"><svg class="ic"><use href="#i-pen"/></svg><span>创作台</span></button>
+ <button id="crewShift" data-act="crew" aria-label="夜班搭档" title="夜班搭档"><div class="portrait f0"></div><span>搭档</span></button>
+ <button id="crewNow" data-act="changehost" aria-label="切换搭档" title="切换搭档" hidden><div class="portrait f1"></div></button>
+ <button id="sound" data-act="mute" aria-label="切换声音" title="切换声音 N" class="round"><svg class="ic"><use href="#i-audio"/></svg></button>
+ <button id="full" data-act="full" title="全屏" aria-label="切换全屏" class="round"><svg class="ic"><use href="#i-full"/></svg></button>
+ <button id="camera" data-act="photo" hidden aria-label="相机" title="相机 P" class="round"><svg class="ic"><use href="#i-camera"/></svg></button>
+ <button id="viewMap" data-act="map" hidden aria-label="地图" title="地图 M" class="round"><svg class="ic"><use href="#i-map"/></svg></button>
+ <button id="pause" data-act="pause" hidden aria-label="暂停" title="暂停 Esc" class="round"><svg class="ic"><use href="#i-pause"/></svg></button>
+</div>
+<div id="layer" hidden></div>
+<div id="popup" hidden></div>
+<div id="message" hidden role="status"></div>
+<div id="fps" hidden></div>
+<input id="loadFile" type="file" accept=".json,application/json" hidden>
+</body>
+</html>

@@ -1,0 +1,93 @@
+#sideBell{--bell:#f9f3df;position:absolute;display:grid;place-content:center;width:34px;height:34px;border:2px solid var(--bell);border-radius:50%;color:var(--bell);transform:translate(-50%,-50%);filter:drop-shadow(0 1px 3px #071328)}
+#sideBell i{position:absolute;inset:-6px;border:1.9px solid var(--bell);border-radius:50%;box-shadow:0 0 9px #44cdde87}
+#sideBell b,#sideBell span{position:absolute;left:50%;color:#0a283e;background:var(--bell);transform:translateX(-50%);font-size:12px;text-shadow:none;font-weight:900;padding:2px 6px;white-space:nowrap;border-radius:3px}
+#sideBell span{top:calc(100% + 28px);font-size:13px}
+#sideBell b{bottom:calc(100% + 28px)}
+#sideBell.bellQ1{--bell:#ffad71}
+#sideBell.bellQ2{--bell:#73ffec}
+#sideBell.bellQ3{--bell:#ffde62;box-shadow:0 0 16px #ffd334cc}
+#hud.posting07 #area,#hud.posting07 #prizes,#hud.posting07 #radioCall{display:none}
+#layer.wharf{background:linear-gradient(116deg,#091936ed,#0c2e3ceb);color:#fff8e9}
+.pwDesk{--t:#ffd482;--c:#68f5df;--font:clamp(12px,min(1.25vw,1.88vh),21px);--gap:clamp(10px,2.13vh,30px);--serif:"Songti SC","STSong","SimSun",serif;font-size:var(--font);position:absolute;inset:max(var(--top),3.4vh) max(var(--gutter),5vw) max(3.6vh,env(safe-area-inset-bottom));margin:auto;max-width:1710px;display:flex;flex-direction:column;gap:var(--gap);min-height:0}
+.pwLogo,.pwHead,.pwActions,.pwActions button,.pwLine,.pwDownload,.pwPhoto p,.pwPhoto label{display:flex;align-items:center;gap:.72em}
+.pwLogo span{font-size:1.8em;color:var(--t)}
+.pwLogo h1{font:900 2.217em/1.24 var(--serif);letter-spacing:.127em}
+.pwLogo b{margin-left:auto;color:var(--t);font-size:1.066em}
+.pwLogo small{font-size:.894em;letter-spacing:.122em;color:#b0dfda;margin-left:.72em}
+.pwLogo button{background:#1120309e;margin-left:.891em}
+.pwLogo button:hover{background:var(--t);color:#072533}
+.pwStage{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:3.08%;flex:1;min-height:0}
+.pwTicket{background:#fbefd6;color:#12354a;padding:.76em;display:flex;flex-direction:column;min-height:0;box-shadow:0 3px 12px #00132166}
+.pwPhoto{position:relative;isolation:isolate;flex:1;overflow:hidden;min-height:0;background:#476673}
+.pwPhoto img,.pwPhoto:after{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;z-index:-2}
+.pwPhoto:after{content:"";z-index:-1;background:linear-gradient(0deg,#061539da,transparent 31%)}
+.pwPhoto p,.pwPhoto label{position:absolute;line-height:1.26;color:#fff4d8;font-weight:800}
+.pwPhoto label{top:1.146em;left:1.289em;font-size:.919em;background:#132f43ea;padding:.538em .836em;gap:.07em;border-left:3px solid var(--c)}
+.pwPhoto p{bottom:.887em;left:1.096em;right:1em;font-size:1.291em;letter-spacing:.054em}
+.pwPhoto time{margin-left:auto;font-size:.84em;letter-spacing:.084em}
+.pwSheet{padding:1.16em 1.13em .873em;position:relative;border-bottom:2px solid #a1714944;min-height:0;max-height:60%;overflow:auto}
+.pwLine{justify-content:space-between;color:#ac4d28;font-size:.965em;letter-spacing:.037em;min-height:2em;font-weight:800}
+.pwLine small{font:inherit}
+.pwDownload{font-size:1em;border:1px solid #2655685e;color:#204255;padding:.34em .658em;border-radius:.24em;line-height:1.1;font-weight:800;position:relative;z-index:1}
+.pwDownload:hover{background:#10334a;color:#ffedbe}
+.pwSheet h2{font:900 2.23em/1.33 var(--serif);letter-spacing:.047em;margin:.029em 0 .186em}
+.pwSheet>b{font-size:.97em;letter-spacing:.083em;color:#237673}
+.pwSheet>p{font-size:1.104em;font-family:var(--serif);line-height:1.782;letter-spacing:.036em;font-weight:600;text-wrap:pretty;margin-top:.768em;border-top:1px dashed #31505266;padding-top:.657em}
+.pwSheet mark{position:absolute;display:grid;place-items:center;top:3.45em;right:2.209em;width:3.632em;height:3.632em;border:2px solid;color:var(--seal);background:none;border-radius:50%;outline:1px solid;outline-offset:-5px;transform:rotate(-18deg);font:900 1.128em var(--serif)}
+.pwSails{display:flex;flex-direction:column;gap:1.061em;min-height:0}
+.pwHead{gap:1em;line-height:1.5}
+.pwHead b{font:900 1.475em var(--serif)}
+.pwHead span{color:#b9d5df;font-size:.921em}
+.pwHead strong{margin-left:auto;color:var(--c)}
+.pwSails nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,1fr);gap:.611em;flex:1;min-height:0}
+.pfSail{display:flex;align-items:center;gap:.741em;min-height:0;white-space:normal;text-align:left;background:#192c45c7;border:1px solid #c3fff32b;padding:.47em .747em;color:#fffaeb;border-radius:4px}
+.pfSail span{font:900 1.323em/1.1 var(--digits);color:var(--t)}
+.pfSail small{font-size:.857em;font-weight:600;color:#aed2d3}
+.pfSail b{display:block;letter-spacing:.016em;font-size:1.017em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:.313em}
+.pfSail div{min-width:0}
+.pfSail em{margin-left:auto;font-weight:800;color:#a9bdd0;font-size:.872em;white-space:nowrap}
+.pfSail.ps1 em{color:#ffad8f}
+.pfSail.ps2 em{color:#83ffef}
+.pfSail.ps3 em{color:#ffda79}
+.pfSail.live,.pfSail:hover{background:#13635f;border-color:#79e5d6}
+.pfSail.live{box-shadow:inset 3px 0 #6bfff3}
+.pwTip{min-height:2.7em;color:#c8e7ec;font-size:.968em;display:flex;align-items:center}
+.pwActions button{flex:1;justify-content:center;padding:0 1em;border:1px solid #edffff62;color:#eeffff;font-weight:800;height:3.56em;font-size:1.106em;border-radius:.23em;gap:.561em}
+.pwActions .primary{background:var(--t);border-color:var(--t);color:#132235;flex:1.32}
+.pwActions .pwAgain{flex:.61}
+.pwActions button:hover{background:#baffe6;color:#0b2330}
+@media(min-aspect-ratio:2/1),(max-height:612px){
+ .pwDesk{inset:max(10px,env(safe-area-inset-top)) max(17px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(17px,env(safe-area-inset-left));--font:clamp(10px,2.679vh,15px);--gap:1.78vh}
+ .pwLogo h1{font-size:1.766em}.pwLogo button{width:2.721em;height:2.721em}
+ .pwSails{gap:.72em}.pwSails nav{gap:.451em}
+ .pwHead{display:none}.pwTip{min-height:1.4em}
+ .pwStage{gap:2%;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+ .pwSheet{padding:.47em .832em .451em;max-height:62%}
+ .pwSheet h2{font-size:1.623em;display:inline;margin-right:.673em}
+ .pwSheet>b{font-size:.973em}
+ .pwSheet>p{line-height:1.548;font-size:1.073em;margin-top:.411em;padding-top:.413em}
+ .pwPhoto label,.pwSheet mark{display:none}
+ .pwActions button{height:3.16em}
+}
+@media(max-width:1053px){.pfSail{padding:.442em .568em;gap:.437em}.pfSail em{font-size:.746em}}
+@media(max-width:790px){.pfSail em{display:none}.pfSail:not(.ps0) span{text-decoration:underline;text-underline-offset:4px}.pfSail.ps3 span{color:#ffdb67}.pfSail.ps2 span{color:#91eae6}.pfSail.ps1 span{color:#f8ae95}.pwActions button{padding:0 .72em}}
+@media(max-aspect-ratio:55/52) and (min-height:480px){
+ .pwDesk{inset:max(12px,env(safe-area-inset-top)) max(14px,4vw) max(14px,env(safe-area-inset-bottom));--font:clamp(12px,min(3.432vw,1.773vh),19px);--gap:1.348vh}
+ .pwLogo h1{font-size:1.674em;letter-spacing:.091em}.pwLogo small{display:none}.pwLogo button{width:2.679em;height:2.679em;margin:0}
+ .pwLogo span{font-size:1.491em}.pwLogo b{font-size:.898em}.pwStage{display:flex;flex-direction:column;gap:var(--gap)}
+ .pwTicket{flex:1;padding:.556em}.pwPhoto p{font-size:1.147em}.pwPhoto label{font-size:.846em}
+ .pwSheet{padding:.614em .64em .567em;max-height:61%}.pwSheet h2{font-size:1.721em;margin:.186em 0 .129em}
+ .pwSheet>p{font-size:1.096em;line-height:1.642;margin-top:.53em;padding-top:.527em}
+ .pwSheet mark{right:1.48em;font-size:.921em;top:3.82em}.pwLine{font-size:.866em}
+ .pwHead,.pwTip{display:none}
+ .pwSails{flex:none;gap:var(--gap)}
+ .pwSails nav{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);gap:.452em}
+ .pfSail div{display:none}
+ .pfSail{justify-content:center;height:3em;text-align:center}.pfSail span{font-size:1.084em}.pfSail em{display:block;font-size:.741em;margin-left:.351em}
+ .pfSail.ps0 span,.pfSail:not(.ps0) span{text-decoration:none;color:var(--t)}
+ .pwActions button{height:3.274em}
+}
+@media(max-height:339px){.pwTip{display:none}.pwPhoto p{font-size:1.081em}.pwSheet>p{font-size:1.013em}.pfSail small{display:none}.pfSail div b{margin:0}.pwActions button{padding:0 .601em}.pwSheet>b{display:none}}
+@media(max-width:358px){.pwSheet mark{display:none}.pwActions button{height:2.831em}.pfSail em{display:none}.pfSail{height:2.62em}}
+
+.pwActions .primary:after{display:none}.pwActions .primary>svg{margin:0}

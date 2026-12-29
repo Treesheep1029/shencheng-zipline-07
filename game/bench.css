@@ -1,0 +1,100 @@
+.benchTitle,.benchBtns,.partsGrid,.pcbCard,.wireDone,.fuseDesk>footer,.partRack,.mcu,.bayCamera{display:flex;align-items:center}
+.fuseDesk{width:min(38em,93vw);max-height:91dvh;overflow:auto;touch-action:pan-y}
+.fuseDesk>header h2{margin:.2em 0 0}
+.briefPCB{color:#c7cede;line-height:1.73;font-weight:590;font-size:.947em;margin:1.22em 0}
+.fuseDesk>footer{justify-content:space-between;gap:.89em;margin-top:1.15em}
+.fuseDesk>footer>span{color:#c8cfe0;font-size:.9em}
+.partsGrid{gap:.71em;flex-direction:column}
+.pcbCard{width:100%;gap:1.061em;text-align:left;padding:.74em 1.147em .74em .84em;background:linear-gradient(102deg,#fff1,#ffffff04);border:1px solid #fff3;border-radius:.57em}
+.pcbCard.selected,.pcbCard:hover{border-color:var(--h);background:#2a3452}
+.chipbox{display:grid;place-items:center;border:1px solid var(--h);color:var(--h);border-radius:.39em;width:3.29em;height:3.29em}
+.chipbox .ic{width:1.7em;height:1.7em}
+.pcbCard>div{flex:1}
+.pcbCard h3{font-size:1.08em;font-weight:800}
+.pcbCard p{color:var(--h);margin-top:.19em;font-size:.87em;font-weight:720}
+.wireDone{gap:1.47em;padding:.88em 0;border-bottom:1px solid #ffffff26}
+.wireDone b{font:880 3em var(--digits);color:var(--gold)}
+.wireDone i{font-size:.49em}
+.wireDone span{font-size:1em;font-weight:760}
+.wiring{position:relative;--gridSize:min(64dvh,45vw,610px);display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2.14em;background:linear-gradient(120deg,#202745f9,#11192bf9);border:1px solid #ffffff40;border-radius:1em;width:min(92vw,calc(var(--gridSize) + 30em));padding:2.12em;box-shadow:0 26px 62px #03061588;max-height:94dvh;overflow:auto;touch-action:pan-y}
+.benchArea{padding:.465em;background:linear-gradient(125deg,#42526a,#1e273b);border-radius:.643em;border:1px solid #f8fffa38;box-shadow:inset 0 2px 1px #a7d1ee75,0 12px 27px #070a1655}
+.boardBase{width:var(--gridSize);height:var(--gridSize);padding:1.4%;box-shadow:inset 0 6px 6px #0006;background:#0b101b;border-radius:.37em}
+.pcb{width:100%;height:100%;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:3px;align-items:stretch}
+.contactPad{position:relative;min-height:0;min-width:0;width:100%;height:100%;background:linear-gradient(140deg,#253752,#1b263c);box-shadow:inset 0 0 0 1px #ffffff19;border-radius:6px;display:grid;place-items:center;padding:0;touch-action:manipulation;--signal:#677799;--wire:#8f9bbe}
+.contactPad.bolted{background:repeating-linear-gradient(-45deg,#152137,#152137 6px,#101829 6px,#101829 11px)}
+.contactPad.live{--signal:#4de6ce;--wire:#adfff7;background:linear-gradient(139deg,#184657,#1c3149)}
+.contactPad.active,.contactPad:hover{box-shadow:inset 0 0 0 2px #ffdd8d;z-index:1}
+.contactPad.source{--signal:#ffad30;--wire:#ffe383;background:radial-gradient(#635028,#403334)}
+.contactPad.repair{--signal:#e8abfc;--wire:#fbc1ff;box-shadow:inset 0 0 0 2px #f1a3f9}
+.contactPad>em{position:absolute;top:6%;left:6%;color:#faf6dda8;font-size:clamp(9px,min(1vw,1.84vh),16px)}
+.contactPad .linesPCB{position:absolute;inset:0;width:100%;height:100%;transition:transform .139s ease-out;overflow:visible;pointer-events:none}
+.linesPCB path{fill:none;stroke:var(--signal)}
+.linesPCB .insulator{stroke-width:18;stroke:#090f1c}
+.linesPCB .electrode{stroke-width:9}
+.linesPCB .current{stroke:var(--wire);stroke-width:2.66}
+.live .linesPCB .current{stroke-dasharray:5 8;animation:tracePCB 1.171s linear infinite;animation-delay:var(--travel)}
+@keyframes tracePCB{to{stroke-dashoffset:-52}}
+.linesPCB .knot,.linesPCB .center{fill:#101625;stroke:var(--signal);stroke-width:4.4}
+.linesPCB .center{stroke-width:3.83}
+.linesPCB .terminal,.linesPCB .nub{fill:var(--wire)}
+.linesPCB .cut{fill:#ff8756}
+.linesPCB .volt,.linesPCB .bulb{fill:var(--wire)}
+.live .linesPCB .bulb{fill:#fffce0;filter:drop-shadow(0 0 6px #61ffde)}
+.allOn .contactPad{filter:brightness(1.3)}
+.wiring aside{width:100%;min-width:0}
+.benchTitle{justify-content:space-between}
+.benchTitle small{color:var(--stripe);letter-spacing:.09em;font-size:.829em;font-weight:800}
+.benchTitle h2{font-size:1.944em;margin-top:.147em}
+.mcu{background:#080f20;padding:.928em 1.01em;border:1px solid #81abc432;border-radius:.481em;margin:1.569em 0;justify-content:space-between}
+.mcu small{display:block;font-size:.824em;color:#bec7d4;margin-bottom:.273em}
+.mcu b{font:830 1.51em var(--digits);letter-spacing:.025em;color:var(--stripe)}
+.statusPCB{font-size:.954em;line-height:1.68;color:#f0f2fa}
+#benchHint{display:block;font-size:.946em;color:var(--stripe);font-weight:720;margin:.752em 0 1.534em;min-height:3.356em}
+.benchBtns{gap:.774em}
+.benchBtns .main{flex:1}
+.benchBtns .btn{gap:.41em;padding:.814em 1.029em}
+.bayCamera{position:absolute;right:var(--nightEdge);top:var(--nightTop);gap:.734em}
+.bayCamera .btn{min-height:2.724em;gap:.73em;font-size:.91em}
+.vehicleCard{margin:0;width:min(93vw,57em)}
+.vehicleCard .btn{gap:.467em}
+.vehicleCard>button{flex-shrink:0}
+@media(max-width:780px),(max-height:515px){
+ .wiring{padding:1em;gap:1.21em;--gridSize:min(74dvh,46vw);width:min(95vw,calc(var(--gridSize) + 28em))}
+ .mcu{margin:.81em 0;padding:.64em .87em}
+ .benchTitle h2{font-size:1.44em}
+ .mcu b{font-size:1.26em}
+ .statusPCB{font-size:.911em}
+ #benchHint{min-height:1.598em;line-height:1.54;margin:.482em 0 .718em}
+ .benchBtns{gap:.543em}
+ .benchBtns .btn{font-size:.955em}
+}
+@media(max-width:675px) and (orientation:portrait){
+ .wiring{display:flex;flex-direction:column;align-items:center;gap:1.08em;width:94vw;--gridSize:min(80vw,46dvh)}
+ .wiring aside{flex:0 0 auto}
+ .mcu{margin:.767em 0}
+ .briefPCB{font-size:.915em}
+ .fuseDesk>footer .btn{padding:.82em .98em}
+ .fuseDesk>footer>span{font-size:.778em}
+ .nightGo{grid-column:1/-1;padding:.06em 1em}
+ .bigFace .portrait.f2{background-position:0 100%}
+ .bigFace .portrait.f3{background-position:100% 100%}
+ .vehicleCard{justify-content:center}
+ .vehicleCard>div p{font-size:.898em;line-height:1.57}
+}
+@media(max-height:340px){.wiring{font-size:11px}.benchTitle .ibtn{height:26px;width:26px}}
+@media(prefers-reduced-motion:reduce){.live .linesPCB .current{animation:none}.contactPad .linesPCB{transition:none}}
+
+.bigFace{container-type:size}
+@supports (width:1cqw){
+ .bigFace .portrait{background-size:max(200%,200cqh) auto}
+ .bigFace .portrait.f0,.bigFace .portrait.f1{background-position-y:calc(33% + max(33cqw,33cqh))}
+ .bigFace .portrait.f2,.bigFace .portrait.f3{background-position-y:calc(33% - max(67cqw,67cqh))}
+ .bigFace .portrait.f0,.bigFace .portrait.f2{background-position-x:calc(50% + max(50cqw,50cqh))}
+ .bigFace .portrait.f1,.bigFace .portrait.f3{background-position-x:calc(50% - max(50cqw,50cqh))}
+}
+@media(max-height:420px){.bayCamera{gap:.337em}.vehicleCard{padding:.676em 1.05em;gap:.9em}.vehicleCard p{font-size:.851em}}
+
+@supports(width:1cqw){
+ .bigFace .portrait.f2{background-size:max(221%,241cqh) auto;background-position:calc(50% + max(55.25cqw,60.25cqh)) calc(33% - max(74cqw,81cqh))}
+}
+

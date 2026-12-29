@@ -1,0 +1,69 @@
+#sun01,#lane01{--phase:#61fff4;position:absolute;background:linear-gradient(110deg,#0a1027f7 15%,#192949ef);text-shadow:none;color:#fcf9f5}
+#sun01{top:var(--top);left:var(--gutter);width:clamp(256px,23.9vw,364px);padding:.94em 1.12em 1.153em;border-left:.27em solid #68efdf;clip-path:polygon(0 0,100% 0,100% calc(100% - .87em),calc(100% - .87em) 100%,0 100%)}
+#sun01 header,#lane01 header{display:flex;align-items:center;gap:.47em;line-height:1.343}
+#sun01 header b{font-size:.913em;font-weight:850;color:var(--phase)}
+#sun01 ol{display:flex;list-style:none;gap:.264em;transform:skew(-19deg);padding:0;margin:0 0 0 auto}
+#sun01 li{width:.918em;height:.617em;background:#495977}
+#sun01 li[data-level="1"]{background:#75efe0}
+#sun01 li[data-level="2"]{background:#ffd46d}
+#sun01 h3{font-size:1.395em;line-height:1.341;margin:.257em 0 .192em;font-weight:900}
+#sun01 p{margin:0;line-height:1.537;font-size:.943em;color:#dedffe}
+#sun01[data-rank="2"] h3{color:#ffdb67}
+#sun01>i{position:absolute;bottom:0;left:0;height:.235em;background:linear-gradient(90deg,#5dfff3,#ff6a9d)}
+#lane01{font-size:clamp(13px,1.088vw,21px);top:calc(var(--top) + .16em);width:17.6em;left:50%;transform:translateX(-50%);border:1px solid #7bc9ff71;border-radius:.63em;padding:.513em .91em .51em;box-shadow:0 .394em 1.31em #0f132545}
+#lane01.sunDay{--phase:#ff809b;background:linear-gradient(114deg,#260d29f2,#3d1834f6);border-color:#ff809baa}
+#laneName{font-size:1.161em;color:var(--phase)}
+#laneDist{font-weight:800;margin-left:auto;font-size:.927em}
+#lane01 section{display:grid;grid-template-columns:repeat(3,1fr);gap:.402em;margin:.412em 0 .301em;transform:skew(-8deg)}
+#lane01 section i{background:#1b1d3f;border:1px solid #bbdefa23;color:#bbbee9;font-weight:850;font-style:normal;text-align:center;line-height:1.957;position:relative}
+#lane01 section i.evHere:after{content:"";position:absolute;bottom:-.239em;left:13%;right:13%;height:.242em;box-shadow:0 0 .65em var(--phase);background:var(--phase)}
+#lane01 section i.evDay{background:#f95386;color:#201130;border-color:#ffb6c7}
+#lane01 section i.evNight{background:#60f6ee;color:#10142d;border-color:#c1fef6}
+#laneHit{font-weight:800;color:#fffabb;text-align:center;line-height:1.704;font-size:.956em}
+#laneHit.evOff{color:#ff9eb5}
+#lane01.sunEnd section{display:none}
+#lane01.sunEnd{border-color:#ffda72}
+#sun01:not([hidden])~:is(#goalBox,#area,#splash,#watch,#way,#routeInfo,#sqLive,#combo,#radioCall,#interact){display:none!important}
+.evRun #phone :is(#pshift,#pb,#pc){display:none!important}
+.evRun #phone #pq,.evRun #phone #pe{bottom:calc(var(--b) + 38px);height:56px;width:56px;right:calc(var(--r) + 5px);font-size:14px}
+.evRun #phone #pq{right:calc(var(--r) + 147px)}
+.evRun #phone #pspace{right:calc(var(--r) + 68px);bottom:calc(var(--b) + 29px);height:72px;width:72px;background:#0b2048e6;border:2px solid #acf2ff;color:#f4fbff}
+.evRun #phone #pspace.held,.evRun #phone #pe.held,.evRun #phone #pq.held{background:#ffdd65;color:#172548}
+@media(max-width:985px),(max-height:556px){
+ #sun01{font-size:12px;width:213px;padding:.697em .89em .803em}
+ #lane01{font-size:11.74px;width:16.017em}
+ #lane01 section{margin:.311em 0 .22em}
+ #lane01 section i{line-height:1.714}
+ .hand #sun01:not([hidden])~:is(#mapPod,#dialPod){display:none!important}
+}
+@media(max-width:674px) and (orientation:landscape){
+ #lane01{font-size:10.71px;left:54%}
+ #sun01{width:183px;font-size:11px}
+ #sun01 ol{display:none}
+}
+@media(max-width:711px) and (orientation:portrait){
+ #sun01{font-size:clamp(12.2px,3.371vw,14px);width:min(73vw,260px)}
+ #lane01{top:calc(var(--top) + min(31vw,119px));font-size:clamp(12px,3.403vw,15px)}
+}
+
+.evRun #phone #pf,.evRun #phone #pw,.evRun #phone #ps{width:48px;height:48px;bottom:calc(var(--b) + 113px);right:calc(var(--r) + 9px)}
+.evRun #phone #pw{right:calc(var(--r) + 78px)}
+.evRun #phone #ps{right:calc(var(--r) + 147px)}
+.evRun.lefty #phone #pq{right:calc(var(--r) + 5px)}
+.evRun.lefty #phone #pe{right:calc(var(--r) + 147px)}
+@media(max-width:450px){
+ .evRun #phone #pq,.evRun #phone #pe{width:49px;height:49px}
+ .evRun:not(.lefty) #phone #pq,.evRun.lefty #phone #pe{right:calc(var(--r) + 130px)}
+ .evRun #phone #pspace{width:62px;height:62px;right:calc(var(--r) + 61px);bottom:calc(var(--b) + 30px)}
+ .evRun #phone #pf,.evRun #phone #pw,.evRun #phone #ps{bottom:calc(var(--b) + 101px);width:46px;height:46px}
+ .evRun #phone #pw{right:calc(var(--r) + 69px)}
+ .evRun #phone #ps{right:calc(var(--r) + 131px)}
+ .evRun #phone #pv{left:var(--gutter);bottom:calc(var(--b) + 184px)}
+}
+@media(max-width:354px){
+ .evRun #phone{--r:4px}
+ .evRun #phone #pspace{width:53px;height:53px;right:calc(var(--r) + 59px);bottom:calc(var(--b) + 34px)}
+ .evRun:not(.lefty) #phone #pq,.evRun.lefty #phone #pe{right:calc(var(--r) + 116px)}
+ .evRun #phone #ps{right:calc(var(--r) + 120px)}
+ .evRun #phone #pw{right:calc(var(--r) + 65px)}
+}

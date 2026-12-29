@@ -1,0 +1,122 @@
+.inOpera #hud>:not(#operaScreen,#notice){display:none!important}
+.inOpera #notice{top:calc(var(--top) + 5.8em)}
+#operaScreen{--frame:linear-gradient(108deg,#110d25ed 0%,#1d112adc 61%,#190d2500 100%);--call:#ffe387;--chin:max(26px,5.11vh,env(safe-area-inset-bottom));--seal:#fa5437;position:absolute;inset:0;font-size:clamp(13px,1.06vw,18px);pointer-events:none;text-shadow:0 1px 3px #240722a3}
+#stageBlink{position:absolute;inset:0;background:radial-gradient(ellipse at center,#fe351300 46%,#ff290696 112%);opacity:var(--hit)}
+.calm #stageBlink,.calm .paperScore{display:none}
+#operaScreen .operaName{position:absolute;top:var(--top);left:var(--gutter);display:flex;gap:.79em;align-items:center;padding:.65em 2.7em .68em .82em;background:var(--frame)}
+#operaScreen .operaName>i{display:grid;place-items:center;min-width:1.8em;aspect-ratio:.93;background:#c92e24;color:#ffe9b1;border:2px solid #ffe5ba;font:950 1.18em/1 var(--block);outline:2px solid #d2392d;transform:rotate(-4deg)}
+#operaScreen .operaName small{display:block;color:#ffcf8b;font-weight:740;font-size:.79em;letter-spacing:.11em}
+#operaScreen .operaName b{font-size:1.32em;letter-spacing:.02em}
+#operaScreen .operaName p{font-size:.891em;line-height:1.34;letter-spacing:.034em;color:#e0d4e3}
+.operaLife{position:absolute;display:flex;gap:.885em;align-items:center;bottom:var(--chin);left:var(--gutter);background:var(--frame);padding:.68em 1em .71em .825em}
+#shSigil{margin:0 .142em;font:900 1.52em/1 STSong,serif;display:grid;place-items:center;position:relative;height:1.83em;width:1.83em;color:var(--crest)}
+#shSigil:before,#shSigil:after{content:'';position:absolute;border:1px solid var(--crest);width:80%;height:80%;transform:rotate(45deg)}
+#shSigil:after{width:99%;height:99%;opacity:.64;transform:rotate(27deg)}
+.operaLife article{display:grid;gap:.31em;min-width:min(20vw,20em)}
+.operaLife article>div{display:grid;grid-template-columns:auto 1fr 2.99em;gap:.501em;align-items:center;font-size:.874em;letter-spacing:.043em;font-weight:740}
+.operaLife b{font:850 1.121em/1 var(--digits)}
+.operaMeter{display:block;background:#eee0fe38;height:.613em;transform:skewX(-21deg);--tone:var(--call);position:relative}
+.operaMeter:before{content:'';position:absolute;inset:0 auto 0 0;width:var(--value);background:var(--tone);box-shadow:0 0 .68em -1.5px var(--tone);transition:width .089s}
+#shHp{--tone:#7cf5e2}
+.danger #shHp{--tone:#ff5b48}
+#shFan{--tone:#ffaf52;height:.491em}
+.burst #shFan{--tone:#ffea99}
+#shTop{position:absolute;top:var(--top);left:50%;translate:-50% 0;width:min(36vw,34em);padding:.3em 1.4em .72em;background:linear-gradient(90deg,#150d2000,#130b20e5 12%,#130b20d7 88%,#150d2000)}
+#shTop article{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin-bottom:.343em}
+#shLabel,#shUp{color:#ffbd97;font-size:.86em;font-weight:750}
+#shPart{font-size:1.283em;letter-spacing:.229em;color:#fff2d4}
+#shUp{text-align:right}
+#shVital{--tone:#ff644a;mask:repeating-linear-gradient(90deg,#000 0 calc(10% - 2px),transparent calc(10% - 2px) 10%)}
+#shLight{position:absolute;left:var(--gutter);top:calc(var(--top) + 6.854em);background:var(--frame);font-size:.92em;font-weight:800;color:#ffdb80;padding:.453em 2.4em .453em 1em;border-left:.26em solid currentColor}
+#shLight.alarm{background:#b61e20e8;color:#fffbd5;padding-right:1em}
+.operaScore{position:absolute;right:var(--gutter);top:calc(var(--top) + 3.54em);text-align:right;display:grid;justify-items:end;text-shadow:.127em .128em #201329,0 2px 6px #0e0728bd;transform:skewX(-9deg)}
+#shPoints{font:1000 2.446em/.948 var(--block);letter-spacing:-.056em}
+#shTier{font-size:.892em;color:var(--call);font-weight:900;letter-spacing:.143em}
+#shCombo{margin:.57em 0 .265em;color:var(--call);font-weight:850}
+#shCombo strong{font:900 1.85em/1 var(--block);letter-spacing:-.047em;vertical-align:-.04em}
+#shMove{font-size:.971em;font-weight:890;background:linear-gradient(100deg,#18132e00,#170d29d6 60%);padding:.21em .412em .165em 1.37em;color:#9cfff6;border-right:.228em solid}
+#shKeys{position:absolute;left:35%;right:var(--gutter);bottom:var(--chin);display:flex;justify-content:flex-end;gap:.47em;flex-wrap:wrap;font-size:.955em}
+#shKeys .pair{background:#160e26d4;padding:.377em .686em;border-radius:4px;display:flex;align-items:center;gap:.46em;white-space:nowrap;font-weight:670}
+#shKeys kbd{font-size:1em;font-weight:850;color:#fdf2bf;font-family:var(--digits);background:transparent;border:none;box-shadow:none}
+#shIntro,#shWarn,#shTip{position:absolute;left:50%;translate:-50% 0;text-align:center;display:grid;justify-items:center;align-items:center;z-index:2}
+#shIntro{bottom:calc(var(--chin) + 6.87em);max-width:min(88vw,46em);width:max-content;padding:.88em 3.18em 1em;line-height:1.41;background:linear-gradient(100deg,#11102e00,#1b102cdf 9%,#271634ed 91%,#14132a00)}
+#shIntro strong{color:#ffe690;letter-spacing:.068em;font-size:1.229em}
+#shIntro small{font-size:1.029em;margin-top:.221em;font-weight:560}
+#shTip,#shWarn{bottom:calc(var(--chin) + 5.31em);font-size:1.04em;font-weight:750;letter-spacing:.076em;background:linear-gradient(90deg,#20172a00,#1b112ad9 9%,#160f25dc 91%,#100d2100);color:#fffbd2;padding:.47em 2.395em .51em;max-width:min(74vw,40em);width:max-content}
+#shWarn{font-size:1.206em;background:#b02623e6;border-top:2px solid #ff8d72;transform:skewX(-9deg);box-shadow:0 .21em 1.31em #4311255c}
+#shWarn.now{background:#ff562fe6;border-color:white;box-shadow:0 0 2.25em -.117em #f42121b8}
+#shWarn.clear{background:#42e0e9de;color:#160f2a}
+#shTip.finalWord{top:28%;bottom:auto;font-size:2.37em;color:#ffe186;letter-spacing:.21em;padding:.268em 1.26em}
+.puppetSign,.paperScore{position:absolute;top:0;left:0;white-space:nowrap}
+.puppetSign{background:#160f21cf;font-size:.789em;line-height:1.18;min-width:4.979em;display:grid;text-align:center;font-weight:760;gap:.12em}
+.puppetSign span{padding:.195em .524em .041em}
+.puppetSign i{height:3px;--tone:var(--tint);transform:none}
+.puppetSign.aimed span{color:var(--tint)}
+.puppetSign.warning{background:#261327ec;outline:1px solid var(--tint)}
+.puppetSign.outer{background:#b72c20ed;color:#fff;min-width:4.31em}
+.puppetSign.outer span{color:#fffbea}
+.paperScore{color:#fff3cb;font:900 italic 1.464em/1 var(--block);text-shadow:1px 2px #160e2d,0 0 .063em #26112a}
+.paperScore.heavy{font-size:2.183em;color:#ffcf3e}
+.paperScore.block{font-size:.92em;color:#9bf5ff}
+#shAppear{display:none}
+#operaScreen.reveal{background:linear-gradient(#100c20 0 9%,transparent 9% 91%,#100c20 91%)}
+#operaScreen.reveal>:not(#shAppear){display:none!important}
+#operaScreen.reveal #shAppear{display:grid;position:absolute;left:7%;bottom:16%;padding:.53em 4.45em .71em 1.41em;letter-spacing:.33em;background:var(--frame);border-left:5px solid var(--seal);transform:skewX(-8deg)}
+#shAppear small{font-weight:770;color:var(--call);font-size:1.167em}
+#shAppear strong{font-size:2.95em}
+.inOpera.hand #shKeys,.inOpera.hand #phone :is(#pw,#ps,#pbow){display:none!important}
+.inOpera.hand #phone :is(#pb,#pspace){width:68px;height:68px}
+.inOpera.hand #phone #pb{right:calc(var(--r) + 49px);bottom:calc(var(--b) + 48px);background:#ffd66f;color:#180d25;border-color:#fff7d5;font-size:17px}
+.inOpera.hand #phone #pspace{right:calc(var(--r) + 130px);bottom:calc(var(--b) + 122px);background:#18102acc;color:#fff8e2;font-size:14px}
+.inOpera.hand #phone :is(#pq,#pe,#pc,#pf,#pshift,#pspace){width:51px;height:51px}
+.inOpera.hand #phone #pq{right:calc(var(--r) + 129px);bottom:calc(var(--b) + 7px);border-color:#7efaff}
+.inOpera.hand #phone #pc{right:calc(var(--r) + 65px);bottom:calc(var(--b) - 5px)}
+.inOpera.hand #phone #pf{right:var(--r);bottom:calc(var(--b) + 113px);border-color:#ffc276}
+.inOpera.hand #phone #pshift{right:calc(var(--r) + 128px);bottom:calc(var(--b) + 65px);border-color:#ff795b}
+.inOpera.hand #phone .shiny{background:#79f6de!important;color:#15142b!important}
+.inOpera.hand #phone .warn{background:#f64831!important;color:white}
+.inOpera.hand #phone .held{transform:scale(.939);box-shadow:0 0 13px #ffffa4}
+.hand.inOpera .operaLife{bottom:auto;top:calc(var(--top) + 5.98em)}
+.hand.inOpera #shLight{top:calc(var(--top) + 11.481em)}
+.hand.inOpera #shIntro,.hand.inOpera #shTip,.hand.inOpera #shWarn{bottom:calc(var(--chin) + 1.08em);max-width:46vw}
+.hand.inOpera #shTip.finalWord{bottom:auto;top:28%}
+@media (max-width:1010px),(max-height:592px){
+ #operaScreen{font-size:11px;--chin:max(11px,2.35vh)}
+ #operaScreen .operaName{font-size:1em}
+ #shKeys{gap:.28em;left:33%}
+ #shKeys .pair{padding:.28em .48em}
+ .inOpera.hand .operaLife{min-width:19.62em}
+ .operaLife article{min-width:13.6em}
+ .inOpera.hand #shIntro{max-width:42vw;padding:.65em 1.9em .7em}
+ .inOpera.hand #shTip,.inOpera.hand #shWarn{max-width:41vw;padding:.46em 1.67em}
+ .inOpera.hand #shWarn{bottom:auto;top:calc(var(--top) + 6.42em)}
+ .inOpera #notice{top:32%}
+ .puppetSign{font-size:.843em}
+}
+@media (max-width:750px) and (orientation:landscape){
+ .inOpera.hand #shIntro,.inOpera.hand #shTip{max-width:37vw;padding:.49em 1.21em}
+ .inOpera #shTop{width:30vw;font-size:.89em}
+ .inOpera #shKeys .pair:nth-child(5),.inOpera #shKeys .pair:nth-child(6){display:none}
+ .operaScore{font-size:.91em}
+}
+@media (orientation:portrait) and (max-width:800px){
+ .inOpera #operaScreen{font-size:12px}
+ .inOpera #shTop{top:calc(var(--top) + 11.81em);width:82vw;left:46%}
+ .inOpera .operaLife{top:calc(var(--top) + 5.969em);bottom:auto}
+ .inOpera .operaLife article{min-width:14.73em}
+ .inOpera #shLight,.inOpera.hand #shLight{top:calc(var(--top) + 16.61em);font-size:.89em}
+ .inOpera .operaScore{top:calc(var(--top) + 7em);font-size:10px}
+ .inOpera #shIntro,.inOpera #shTip,.inOpera #shWarn,.inOpera.hand #shIntro,.inOpera.hand #shTip,.inOpera.hand #shWarn{max-width:93vw;bottom:calc(var(--chin) + 1em);top:auto}
+ .inOpera #shKeys{display:none}
+ .inOpera.hand #shIntro,.inOpera.hand #shTip,.inOpera.hand #shWarn{bottom:calc(var(--b,12px) + 196 * min(.257vw,1.11px));padding:.68em 1.71em}
+ .inOpera.hand #shTip.finalWord{bottom:auto;top:32%}
+ .inOpera.hand #phone #pb{right:calc(var(--r) + 44 * var(--u));bottom:calc(var(--b) + 54 * var(--u));width:calc(69 * var(--u));height:calc(69 * var(--u));font-size:calc(16 * var(--u))}
+ .inOpera.hand #phone #pspace{right:calc(var(--r) + 116 * var(--u));bottom:calc(var(--b) + 135 * var(--u))}
+ .inOpera.hand #phone #pf{right:var(--r);bottom:calc(var(--b) + 110 * var(--u))}
+ .inOpera.hand #phone #pshift{right:calc(var(--r) + 126 * var(--u));bottom:calc(var(--b) + 74 * var(--u))}
+ .inOpera.hand #phone #pq{right:calc(var(--r) + 122 * var(--u));bottom:calc(var(--b) + 8 * var(--u))}
+ .inOpera.hand #phone #pc{right:calc(var(--r) + 64 * var(--u));bottom:var(--b)}
+ .inOpera.hand #phone :is(#pq,#pe,#pc,#pf,#pshift,#pspace){width:calc(48 * var(--u));height:calc(48 * var(--u));font-size:calc(13 * var(--u))}
+ .inOpera #notice{top:27%}
+ .puppetSign{font-size:.773em}
+}

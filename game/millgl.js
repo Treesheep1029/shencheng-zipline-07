@@ -1,0 +1,158 @@
+// Storeys and window bays are interpolated on each wall. Both the brick arch
+// and the cast-iron transom use the same signed distance to the sill opening.
+export const millwall=`
+   vec3 p=wPoint;
+   vec3 n=inverseTransformDirection(normal,viewMatrix);
+   bool east=abs(n.x)>.42;
+   vec2 facade=vPave;
+   vec2 cell=floor(facade),t=fract(facade);
+   float side=east?p.z:p.x;
+   float distanceEye=length(p-cameraPosition);
+   float detail=1.-smoothstep(113.,288.,distanceEye);
+   float site=floor((east?p.x:p.z)*2.);
+   float lamp=hash(cell+site);
+   float x=abs(t.x-.5);
+   vec2 dd=vec2(t.x-.5,t.y-.504);
+   float radial=length(dd*vec2(.926,1.));
+   bool cap=t.y>.504;
+   float edge=max(.166-t.y,cap?radial-.312:x-.337);
+   float alias=clamp(.63*max(fwidth(facade.x),fwidth(facade.y)),.001,.146);
+   float pane=1.-smoothstep(-.004,alias,edge);
+   float rim=smoothstep(.053,.072+alias,edge);
+   vec3 wall=outgoingLight;
+   vec2 grid=vec2(side*2.77,p.y*6.3);
+   grid.x+=.48*mod(floor(grid.y),2.);
+   float course=hash(floor(grid));
+   vec2 line=min(fract(grid),1.-fract(grid));
+   float crack=1.-smoothstep(.025,.067,min(line.x,.49*line.y));
+   float scuff=snoise(vec2(side*1.46,p.y*.127));
+   float brick=1.-smoothstep(.22,1.26,fwidth(grid.x)+fwidth(grid.y));
+   float seam=1.-smoothstep(.004,.01+alias,abs(t.y-.943));
+   float coping=1.-smoothstep(.014,.027+alias,abs(t.y-.916));
+   float shade=.731+.075*smoothstep(.04,.16,t.y)+.091*smoothstep(.03,.19,.5-x);
+   float soot=.21*(1.-smoothstep(.11,.238,abs(x-.21)))*step(t.y,.16)*scuff;
+   wall*=shade*(.837+.196*scuff+.172*course*brick+.19*snoise(p.xz*.04+p.y*.033)-soot);
+   wall+=brick*crack*mix(vec3(.113,.082,.065),vec3(.012,.014,.024),fNight);
+   vec3 arch=mix(wall*1.32,vec3(.54,.381,.265)*(.731-.49*fNight),.58);
+   float stria=sin(41.*atan(dd.y,dd.x));
+   float blocks=cap?stria:sin(t.y*74.);
+   vec3 surround=arch*(.77+.29*smoothstep(-.96,-.61,blocks));
+   wall=mix(surround,wall,rim);
+   wall*=.98-.37*seam+.31*coping;
+   float doorFrame=1.-smoothstep(.015,.024+alias,abs(edge-.013));
+   if(edge<.15){
+      vec3 view=normalize(cameraPosition-p);
+      vec3 r=reflect(-view,n);
+      vec2 inRoom=vec2(east?-view.z:view.x,view.y)/max(.279,abs(dot(view,n)));
+      vec2 interior=dd-inRoom*.187;
+      float beam=.313+.22*step(.758,hash(cell+site+.7));
+      float warm=smoothstep(beam-.06,beam+.07,lamp+.31*fNight);
+      float blind=.23*(1.-smoothstep(.054,.71,fract(interior.y*13.2)));
+      float bar=step(.721,fract(interior.x*4.+lamp));
+      float sill=step(interior.y,-.036-.27*hash(floor(vec2(interior.x*12.,cell.y))));
+      vec3 glass=mix(vec3(.025,.053,.104),vec3(.183,.338,.413),smoothstep(-.218,.536,r.y))*(.747-.527*fNight);
+      vec3 light=mix(vec3(1.12,.393,.131),vec3(1.087,.746,.353),hash(cell*2.+site));
+      light*=.688+.386*t.y-detail*(.32*bar+.113*blind+.43*sill);
+      light*=.51+.55*fNight+.117*fSunset;
+      vec3 refl=mix(fHorizon,fMid,smoothstep(.01,.64,r.y));
+      glass=mix(glass,light,warm);
+      glass+=refl*(.157+.168*(1.-abs(dot(view,n))))+.133*fSunset*step(.45,r.y);
+      glass+=.013*hash(floor(t*28.1));
+      float frameA=min(abs(x-.168),x);
+      float frameB=min(abs(t.y-.352),min(abs(t.y-.661),abs(t.y-.502)));
+      float fan=abs(fract(atan(dd.y,dd.x)*1.91+.5)-.5)*radial*.53;
+      float trace=t.y>.506?min(fan,min(abs(radial-.147),abs(t.y-.504))):min(frameA,frameB);
+      float band=(1.-smoothstep(.008,.013+alias*.53,trace))*detail;
+      float grille=(1.-smoothstep(-.029-alias,-.017+alias,edge))*(1.-.947*band);
+      glass=mix(vec3(.023,.032,.059)*(.9-.36*fNight),glass,grille);
+      wall=mix(wall,glass,pane);
+   }
+   outgoingLight=wall*(1.-.62*doorFrame*detail)+lanternGlow(p)*.186;
+`;
+export const thread=`
+  vec3 p=wPoint;
+  vec2 uv=vPave;
+  float flick=1.-smoothstep(.0,.132,abs(fract(uv.x*5.-fTime*.557)-.5));
+  float band=sin(6.28318*(uv.x*9.-fTime*.347));
+  float peak=pow(.5+.5*cos(uv.x*6.28318-fTime*2.),5.);
+  float edge=smoothstep(.414,.499,abs(uv.y-.5));
+  float ribs=smoothstep(.61,.76,sin(uv.y*93.+uv.x*75.));
+  vec3 filament=mix(vec3(1.63,.143,.067),vec3(1.197,.495,.106),peak);
+  vec3 cool=mix(vec3(.068,.585,1.224),vec3(.051,1.17,1.43),flick);
+  vec3 color=mix(filament,cool,.5+.5*sin(uv.x*6.28318-fTime*.4));
+  vec3 accent=mix(vec3(1.779,.86,.41),vec3(.79,1.736,1.947),peak);
+  outgoingLight=color*(.558+band*.143+flick*.336+edge*.46+ribs*.089+fNight*.243);
+  outgoingLight+=accent*(.74*flick+.438*peak+.185*edge);
+`;
+// Longitudinal markings are painted in road coordinates. They stay fixed
+// when passing over the very same plan point one turn higher or lower.
+export const overpass=`
+    vec3 p=wPoint;
+    float sz=vPave.y,dx=vPave.x,x=abs(dx);
+    float fade=smoothstep(.038,.381,fwidth(sz)+fwidth(dx));
+    float a=clamp(fwidth(dx)*.587,.012,.593);
+    vec2 uv=vec2(dx,sz);
+    float soot=snoise(uv*vec2(1.2,.307));
+    float grain=hash(floor(uv*51.42));
+    float direct=length(reflectedLight.directDiffuse)/max(.012,length(diffuseColor.rgb));
+    float exposure=smoothstep(.021,.552,direct);
+    vec3 n=inverseTransformDirection(normal,viewMatrix);
+    vec3 view=normalize(p-cameraPosition);
+    vec3 mirror=reflect(view,n);
+    float rim=1.-abs(dot(n,view));
+    float key=pow(max(.0,dot(mirror,fDisk)),28.);
+    float pool=smoothstep(.283,.713,snoise(uv*.374)+.264*soot);
+    float zebra=step(.5,fract((sz+.076*dx)*.47));
+    float drain=1.-smoothstep(.037,.096+a,abs(x-7.056));
+    float kerb=smoothstep(6.164-a,6.164+a,x);
+    float side=1.-smoothstep(.098,.117+a,abs(x-5.962));
+    float dashes=1.-smoothstep(.084,.111+a,abs(x-.183));
+    float breaks=step(.298,fract(sz*.1034));
+    float tire=1.-smoothstep(.065,.46,abs(abs(x-3.02)-.784+.077*(soot-.5)));
+    float skids=1.-smoothstep(.004,.102,abs(abs(x-3.028)-.818+.077*(soot-.5)));
+    vec3 concrete=outgoingLight*(.854+.283*soot+.18*(grain-.524)*(1.-fade)-.267*tire-.13*skids-.18*pool*fDamp);
+    concrete*=1.-.42*smoothstep(5.91,7.433,x);
+    vec3 skylight=mix(fHorizon,fMid,smoothstep(-.08,.74,mirror.y));
+    vec3 reflection=mix(skylight,vec3(.342,.436,.612),fNight*.247);
+    float damp=pool*fDamp*(.53+.43*rim);
+    float shine=.035+.509*damp+.051*rim;
+    vec3 metal=mix(concrete,reflection,shine);
+    metal+=fGlow*key*(.115+.77*damp);
+    vec3 orange=vec3(1.231,.216,.057),cool=vec3(.042,.881,1.453);
+    float ratio=smoothstep(478.,721.,sz);
+    vec3 edge=mix(orange,cool,ratio),inside=mix(cool,orange,ratio);
+    vec3 tint=dx>0.?edge:inside;
+    vec3 trim=mix(vec3(.824,.852,.856),vec3(.26,.307,.41),fNight)*(.36+.64*exposure);
+    vec3 warm=mix(vec3(.932,.591,.133),vec3(.367,.274,.187),fNight);
+    if(fSeason>2.5){
+       float snow=(.153+.284*soot+.205*grain)*(1.-tire*.884);
+       metal=mix(metal,mix(vec3(.64,.73,.984),vec3(.146,.219,.354),fNight),snow);
+    }
+    float red=.764*zebra+.074;
+    vec3 skirt=mix(trim,tint*(.54+.17*fNight),red);
+    metal=mix(metal,skirt*.691,kerb);
+    metal=mix(metal,trim,side*(1.-.227*grain));
+    metal=mix(metal,warm,dashes*(1.-.577*fade)*(.673+.289*breaks));
+    metal*=1.-.43*drain;
+    float chase=.5+.5*cos(sz*.291-2.821*fTime*sign(dx));
+    metal+=tint*(.056+.069*chase+.117*fNight)*smoothstep(4.638,7.187,x);
+    metal+=tint*pow(chase,11.)*.293*smoothstep(4.988,6.84,x);
+    float aim=abs(sz-91.85);
+    aim=min(aim,abs(sz-373.3));aim=min(aim,abs(sz-610.678));
+    aim=min(aim,abs(sz-846.543));aim=min(aim,abs(sz-1134.132));
+    if(aim<6.512){
+       float arrow=abs(fract((sz*sign(dx)+abs(x-3.113)*.84)*.36-.346*fTime)-.5);
+       float mark=(1.-smoothstep(.127,.211,arrow))*smoothstep(.329,1.184,x)*(1.-smoothstep(4.939,5.96,x));
+       float glow=.842+.56*cos(fTime*3.19+sz);
+       float local=1.-smoothstep(4.89,6.477,aim);
+       metal+=local*(vec3(.036,.27,.267)+vec3(.072,1.015,1.35)*(.829+.441*glow)*mark);
+    }
+    vec2 q=p.xz-fHead.xy;
+    vec2 car=fHead.zw;
+    float fx=dot(q,car),fy=dot(q,vec2(-car.y,car.x));
+    float beams=smoothstep(.815,3.22,fx)*(1.-smoothstep(5.,18.4,fx))*(1.-smoothstep(.59,1.32+max(0.,fx)*.313,abs(fy)));
+    float tails=smoothstep(1.2,2.8,-fx)*(1.-smoothstep(2.9,6.5,-fx))*(1.-smoothstep(.4,1.55,abs(abs(fy)-.69)));
+    metal+=(.053+fNight)*vec3(.252,.347,.433)*beams+vec3(.23,.009,.016)*tails;
+    outgoingLight=metal;
+`;
+

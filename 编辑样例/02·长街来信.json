@@ -1,0 +1,32 @@
+{
+  "format": "Shencheng07.Studio.1",
+  "title": "长街来信",
+  "subtitle": "外滩第七响",
+  "mark": "THE SEVENTH BELL",
+  "ink": 5,
+  "minute": 1094,
+  "weather": 6,
+  "season": 2,
+  "scene": 2,
+  "inherit": true,
+  "lead": 0,
+  "car": 10,
+  "paint": 1,
+  "fund": 380,
+  "reach": 112,
+  "pull": 108,
+  "glide": 107,
+  "motor": 100,
+  "words": {},
+  "tickets": {
+    "4": {
+      "title": "钟里的唱片",
+      "story": "阿琴，今天我退休了，钟钥匙也交了。拆工具箱时才想起来，四十年前的第一天上工，你在钟楼底下放过一首歌。晚上也开着窗吧，我想给你听件东西。"
+    },
+    "5": {
+      "title": "第一面",
+      "story": "那天的唱片还在。不过，我刚把唱针抬了起来。你敲出的那七下带着江水的回声，怎么听都比我收藏的那一面好。明天起，也来我这儿听钟吧。"
+    }
+  },
+  "voices": {}
+}

@@ -1,0 +1,23 @@
+{
+  "format": "Shencheng07.Studio.1",
+  "title": "星轮快线",
+  "subtitle": "飞驰入夏",
+  "mark": "LAST ORBIT",
+  "ink": 4,
+  "minute": 1112,
+  "weather": 0,
+  "season": 1,
+  "scene": 4,
+  "inherit": true,
+  "lead": 1,
+  "car": 6,
+  "paint": 1,
+  "fund": 380,
+  "reach": 119,
+  "pull": 124,
+  "glide": 113,
+  "motor": 120,
+  "words": {},
+  "tickets": {},
+  "voices": {}
+}

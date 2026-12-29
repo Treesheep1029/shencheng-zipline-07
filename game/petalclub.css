@@ -1,0 +1,422 @@
+/* The rooftop racing desk is modelled on a book of pressed flowers. */
+#layer.petal{
+ --pfInk:#113e44;--pfSea:#0f5555;--pfRusset:#bc4338;--pfTan:#7e694c;--pfRose:#ff8295;--pfLight:#fff3d7;--pfMat:#fcf3de;
+ --pfSong:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+ --pfFont:clamp(11px,min(1.35vw,2vh),27px);
+ font-size:var(--pfFont);color:var(--pfInk);background-color:#083439;
+ background-image:linear-gradient(120deg,#132a3847,#0f343787 65%,#06282fe6),repeating-linear-gradient(124deg,#114b4900 0 6px,#1973752e 6px 7px);
+ padding:max(2.75vh,env(safe-area-inset-top)) max(2.86vw,env(safe-area-inset-right)) max(2.15vh,env(safe-area-inset-bottom)) max(2.86vw,env(safe-area-inset-left));
+ backdrop-filter:none;display:flex;align-items:center;justify-content:center;overflow:auto;touch-action:pan-y
+}
+.petal button,.pfHead nav,.pfName,.pfTotal,.pfControls,.pfRow,.pfHead,.pfFeet,.pfSub,.pfHeadline,.pfChange,.pfLabel div,.pfSeasons,.pfFeet div,.pfSub span,.pfPaper header,.pfPaper footer,.pfPaper nav,.pfStats,.pfPostInfo>div:first-child,.pfScript>div,.pfPaper header>div,.pfTally{display:flex;align-items:center}
+.petal button{gap:.48em;justify-content:center;font-weight:767;letter-spacing:.035em;border-radius:.35em;touch-action:manipulation;line-height:1.33}
+.petal button:focus-visible{outline:2.5px solid #fc785d!important;outline-offset:-3px!important}
+.petal .ic{flex:0 0 auto}
+.pfShell{height:100%;max-height:56em;width:min(100%,88em);display:flex;flex-direction:column;gap:.897em}
+.pfHead,.pfFeet{color:var(--pfLight);flex-shrink:0}
+.pfHead{height:4.36em;gap:1.61em;padding-inline:.56em .37em}
+.pfName{gap:.87em;flex:1}
+.pfSeal{width:3.1em;height:3.1em;display:grid;place-items:center;background:#e75348;color:#fff0cc;outline:1px solid currentColor;outline-offset:-.255em;border-radius:50%;transform:rotate(-9deg)}
+.pfSeal .ic{width:2em;height:2em;stroke-width:1.45}
+.pfName h1{font:900 2.58em/1 var(--pfSong);letter-spacing:.083em}
+.pfNameTag{display:grid;gap:.097em;border-left:1px solid #cfdbc955;padding-left:1.02em}
+.pfNameTag b{font-size:.982em;letter-spacing:.13em}
+.pfNameTag small{font-size:.76em;letter-spacing:.1em;color:#bad6ce}
+.pfTotal{gap:.52em;font:850 1.13em var(--digits)}
+.pfTotal .ic{width:1.04em;height:1.04em;color:#ffe1ad}
+.pfTotal .ic:last-of-type{margin-left:.61em;color:#ffc356}
+.pfHead nav{gap:.559em}
+.pfHead button,.pfFlip{min-height:2.694em;padding:.13em .964em;background:#0d4648;border:1px solid #93c6b668}
+.pfHead .pfBook{background:var(--pfMat);color:var(--pfInk);border-color:transparent}
+.pfStatNum{color:var(--pfRusset);font:900 1.053em var(--digits);margin-left:.185em;letter-spacing:0}
+.pfStatNum i{font-size:.863em;color:#87545a}
+.petal .pgIcon07{width:2.755em;min-height:2.68em;padding:.17em}
+.pfHead button:hover,.pfFlip.on,.pfFlip:hover{color:#162a30;background:var(--pfSeason);border-color:transparent}
+.pfMain{display:grid;grid-template-columns:minmax(0,32.5%) minmax(0,1fr);gap:.89em;width:100%;flex:1;min-height:0}
+.pfTree,.pfCover{min-height:0;overflow:hidden;border-radius:.687em;box-shadow:.15em .354em 1.5em #0420204d;display:flex;flex-direction:column;background:var(--pfMat)}
+.pfTree{position:relative;background:#efe3c8}
+.pfSeasons{gap:.098em;flex-shrink:0;background:#c3b89f}
+.pfSeasons button{flex:1;border-radius:0;gap:.55em;height:4.1em;background:#e8d9bd;color:#866e54;border-bottom:.2em solid #d6c6a7}
+.pfSeasons b{font:900 1.526em/1 var(--pfSong)}
+.pfSeasons small{font:775 .763em var(--digits)}
+.pfSeasons button:hover{color:var(--pfInk);background:#fff6de}
+.pfSeasons button.on{background:var(--pfLight);border-bottom-color:var(--pfRusset);color:var(--pfRusset)}
+.pfList{flex:1;min-height:0;overflow:auto;padding:.666em .716em;background-color:#f9ecd2;display:grid;grid-template-rows:repeat(6,minmax(4.3em,1fr));gap:.286em;scrollbar-width:thin;touch-action:pan-y}
+.petal .pfItem{padding:.6em .84em .6em .719em;min-width:0;display:grid;grid-template-columns:1.484em 3.421em 1fr auto;text-align:left;gap:.68em;position:relative}
+.pfItem:not(.on):after{content:"";position:absolute;bottom:-.16em;left:.675em;right:.675em;opacity:.376;border-bottom:1px dashed #988968}
+.pfItem:last-child:after{display:none}
+.pfItem>b{font:823 .846em/1 var(--digits);color:#aa825f}
+.pfItem>div,.pfItem aside{display:grid;gap:.35em;align-content:center;min-width:0}
+.pfItem>div strong{font-size:1.092em;letter-spacing:.009em;overflow:hidden;text-overflow:ellipsis}
+.pfItem small,.pfItem i{font-size:.835em;color:#77725d;display:flex;gap:.235em;align-items:center}
+.pfItem small{font-weight:670;letter-spacing:.029em}
+.pfItem aside{justify-items:end}
+.pfItem aside small:empty{display:none}
+.pfFlower{width:100%;aspect-ratio:1;object-fit:contain;pointer-events:none;transform:rotate(-9deg);transition:transform .32s ease-out}
+.pfItem:hover{background:#fffcf0}
+.pfItem:hover img,.pfSpot:hover img{transform:rotate(10deg) scale(1.08)}
+.pfItem.on{background:var(--pfInk);color:var(--pfLight);box-shadow:0 .24em .662em #4e4d4033}
+.pfItem.on>b,.pfItem.on i,.pfItem.on small{color:#b6dcd0}
+.pfItem.on img{transform:rotate(12deg) scale(1.139)}
+.pfItem .pfMedal{color:#a35d40;letter-spacing:0}
+.pfItem .pfM2{color:#44738c}
+.pfItem .pfM3{color:#ae6100}
+.pfItem.on .pfMedal{color:#fed489}
+.pfMedal .ic{fill:currentColor;width:1em;height:1em}
+.pfCover{background:var(--pfMat)}
+.pfPicture{flex:1;position:relative;isolation:isolate;min-height:0;background:#a7d8ee;overflow:hidden}
+.pfPoster{position:absolute;inset:0;background-size:cover;background-position:52% 29%}
+.pfLabel{position:absolute;left:1.21em;top:1.2em;background:#092a38d6;color:#fffae9;border-radius:.28em;box-shadow:0 .12em .779em #122d413b;pointer-events:none}
+.pfLabel div{padding:.573em .85em;gap:.92em}
+.pfLabel small{font-weight:792;font-size:.95em;letter-spacing:.062em;color:var(--pfSeason)}
+.pfLabel span{font:716 .96em var(--digits);display:flex;align-items:center;gap:.36em}
+.pfLabel span svg{height:1.09em}
+.pfChange{position:absolute;right:1.04em;bottom:1.014em;gap:.44em}
+.pfFlip{background:#102633db;color:#fff7dc;border-color:#fffdedac;font-size:.959em;box-shadow:0 .076em .486em #0e183352}
+.pfFlip .ic{width:1.157em}
+.pfChart{background:#102034}
+.pfMap{width:100%;height:calc(100% - 3.32em);display:block}
+.pfChart .pfChange{right:0;bottom:0;height:3.32em;width:100%;justify-content:center;background:#11343e}
+.pfChart .pfFlip{font-size:.872em;box-shadow:none;min-height:2.49em;border-color:#79c0b655}
+.pfCaption{padding:1.215em 1.93em 0}
+.pfSub,.pfHeadline{justify-content:space-between;gap:.87em}
+.pfSub{font-size:.913em;font-weight:766;color:#785a46;letter-spacing:.045em}
+.pfSub span{gap:.403em}
+.pfSub .ic{width:1.129em;color:var(--pfRusset)}
+.pfHeadline{margin-top:.39em}
+.pfHeadline h2{font:910 2.061em/1.306 var(--pfSong);letter-spacing:.033em}
+.pfRow{gap:.261em;flex-wrap:wrap;justify-content:flex-end;font-family:var(--digits)}
+.pfRow span{display:grid;place-items:center;width:1.48em;height:1.48em;font-size:.933em;border-radius:50%;color:white;background:#146361;font-weight:940;position:relative}
+.pfRow .pfModel{background:#42648f}
+.pfRow .pfModeb{background:#cc5e36}
+.pfRow .pfModeo{background:#e0d4b0;color:#14595b}
+.pfPink:after{content:"";position:absolute;width:.363em;height:.363em;right:-.026em;top:-.04em;transform:rotate(45deg);background:#ff517c;outline:.08em solid #fff0da}
+.pfCaption p{margin-top:.34em;line-height:1.63;font-weight:627;font-size:1.021em;color:#3a5556;text-wrap:pretty;min-height:3.26em}
+.pfControls{padding:1.125em 1.87em 1.617em;gap:.616em}
+.pfControls button,.pfSmall,.pfWings .pfRide,.pfLight{min-height:3.092em;border:1.5px solid #65867c74;padding:.26em 1.11em;gap:.41em}
+.petal .pfRide,.pfSmall.pfFast{background:#c84036;color:#ffffe7;border-color:#c43632}
+.petal .pfRide{padding-inline:1.46em;box-shadow:0 .229em 0 #8c2424;font-size:1.074em}
+.petal .pfRide span{font:789 .771em var(--digits);padding:.035em .47em;border-radius:.27em;border:1px solid #ffeed480;margin-left:.34em;letter-spacing:0}
+.petal .pfRide svg{fill:currentColor;width:1.045em}
+.pfRecord{margin-left:auto;display:grid;gap:.22em;justify-items:end;font-weight:693;color:var(--pfRusset)}
+.pfRecord b{font-size:.951em}
+.pfRecord small{font-size:.864em;font-weight:730;color:#547367}
+.pfControls button:hover,.pfSmall:hover,.pfLight:hover,.pfPaper .pgIcon07:hover,.pfCard0 button:hover,.pfCard1 button:hover{background:var(--pfSea);color:var(--pfMat);border-color:transparent}
+.petal .pfRide:hover{box-shadow:0 .226em 0 #082c35}
+.pfFeet{font-size:.907em;justify-content:space-between;letter-spacing:.03em;font-weight:700;line-height:1.4;color:#b4d2c4;padding:.23em .62em .33em}
+.pfFeet div{gap:.57em;color:#f1e9c8}
+.hand .pfRide span{display:none}
+.pfModal{position:fixed;inset:0;z-index:4;display:grid;place-items:center;padding:4vh 2.98vw;background:#06171fd9;backdrop-filter:blur(7px);animation:fade .162s ease-out;touch-action:pan-y}
+.pfPaper{width:min(100%,78em);max-height:100%;background-color:#fff4db;background-image:linear-gradient(145deg,#fffaf0,#faebcf);padding:1.41em 2.19em 1.63em;outline:1.3px solid #a18358;outline-offset:-.61em;box-shadow:0 1.6em 6em #0005;display:flex;flex-direction:column;min-height:0;max-width:100%;height:min(100%,42em);position:relative;animation:slide .241s ease-out}
+.pfPaper:before,.pfPaper:after{content:"";position:absolute;left:1em;right:1em;height:.27em;pointer-events:none;background:repeating-linear-gradient(121deg,var(--pfRusset) 0 .64em,transparent .64em .958em,var(--pfInk) .958em 1.607em,transparent 1.607em 1.91em)}
+.pfPaper:before{top:.89em}.pfPaper:after{bottom:.89em}
+.pfPaper header{gap:1em;border-bottom:1.7px solid var(--pfInk);padding:.29em 0 .74em}
+.pfPaper header h2{font:900 1.71em/1.2 var(--pfSong);letter-spacing:.086em}
+.pfPaper header>div{margin-left:auto;gap:.51em}
+.pfPaper header>div,.pfPaper header>span{font:865 1.061em var(--digits);color:var(--pfRusset);letter-spacing:.048em}
+.pfPaper header button,.pfPaper footer .pgIcon07,.pfSmall,.pfLight{border:1.19px solid #58716b91;border-radius:.27em}
+.pfPaper nav{gap:.69em}
+.pfPaper footer{border-top:1px solid #a1835859;justify-content:space-between;gap:.69em;padding-top:1em;flex-shrink:0}
+.pfSmall,.pfLight{min-height:2.71em;line-height:1;font-size:1em}
+.pfSmall.unlocked{background:var(--pfInk);color:var(--pfLight)}
+.pfPaper .pfSmall.pfFast{padding-inline:1.75em}
+.pfPost{display:grid;grid-template-columns:44.5% 1fr;min-height:0;flex:1;padding:1.31em 0}
+.pfPostInfo{min-height:0;padding-right:1.922em;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.818em}
+.pfPostInfo>div:first-child{gap:.928em;height:5.556em}
+.pfPostInfo .pfFlower{height:100%;width:auto}
+.pfPostInfo small{display:block;font-size:.786em;letter-spacing:.11em;font-weight:777;color:var(--pfRusset)}
+.pfPostInfo b,.pfNote h2,.pfFarewell h2,.pfWings h2{font:900 2.083em/1.27 var(--pfSong);letter-spacing:.045em}
+.pfMailMap{width:100%;max-height:17em;min-height:6em;object-fit:contain;border-radius:.37em;display:block}
+.pfPostInfo .pfRow{justify-content:center}
+.pfStats{gap:.84em;justify-content:space-around;flex-wrap:wrap;line-height:1.3;color:#79583d;font-weight:650;font-size:.81em}
+.pfStats span,.pfTally span{display:grid;text-align:center;gap:.11em}
+.pfStats b,.pfTally b{color:var(--pfSea);font:900 1.291em var(--digits);letter-spacing:.003em}
+.pfStats .pfLight{border-color:var(--pfSea);color:var(--pfSea);padding:.32em .65em}
+.pfStats .pfLight:hover{color:var(--pfLight)}
+.pfNote{overflow:auto;min-height:0;border-left:1px dashed #8e725892;padding:.43em .65em .6em 2.26em;scrollbar-width:thin;touch-action:pan-y;overscroll-behavior:contain}
+.pfNote>div>small,.pfWings small{color:var(--pfRusset);font-weight:782;letter-spacing:.082em}
+.pfNote h2{margin:.3em 0 .218em}
+.pfNote p,.pfFarewell p{font:633 1.115em/1.66 var(--pfSong);letter-spacing:.046em}
+.pfNote>div>p{font:591 1em/1.562 var(--sans);letter-spacing:.026em;color:#48635e;padding-bottom:.72em}
+.pfScript{padding:.58em .26em .599em 0;border-top:1px dashed #856e5b69}
+.pfScript>div{color:var(--pfRusset);gap:.53em;font-weight:779;margin-bottom:.235em}
+.pfScript .ic{width:1.107em}
+.pfScript small{margin-left:auto;color:#735b41}
+.pfAway p{color:#716858;font-size:.98em}
+.pfAway>div{color:#887665}
+.pfTicket{position:relative;display:grid;grid-template-columns:1fr auto;justify-content:space-between;align-items:center;gap:.62em;margin:3em 1em .5em .75em;padding:1.381em 1.614em 1.586em;color:#145b53;background:repeating-linear-gradient(134deg,#c3d5b43d 0 2px,transparent 2px 5px),#f0e2b9;border-inline:.229em dotted #8c7a54;outline:1.9px double #145b53;outline-offset:-.48em;transform:rotate(-3.26deg);box-shadow:.14em .24em .488em #391b1332}
+.pfTicket b{font:900 1.24em/1.28 var(--pfSong);letter-spacing:.193em}
+.pfTicket strong{font:900 1.42em/1.34 var(--pfSong);padding-top:.616em;grid-column:1/-1;border-top:1px dashed currentColor}
+.pfTicket span{font:850 .993em var(--digits)}
+.pfTicket em{position:absolute;right:5%;bottom:8%;transform:rotate(11deg);padding:.21em .462em;color:#b6382b;border:.23em double currentColor;opacity:.873;font-weight:870}
+.pfGrid{--pfCols:6;display:grid;grid-template-columns:repeat(var(--pfCols),minmax(0,1fr));grid-template-rows:repeat(4,minmax(5.09em,1fr));overflow:auto;min-height:0;flex:1;gap:.617em;padding:1.047em 0;scrollbar-width:thin;touch-action:pan-y}
+.petal .pfSpot{text-align:left;gap:.66em;border:1px solid #96764f6e;padding:.515em .52em;justify-content:space-evenly}
+.petal .pfSpot:not(.arrived) .pfFlower{opacity:.586;filter:saturate(.31)}
+.petal .pfSpot .pfFlower{width:41.4%;max-width:4.775em}
+.pfSpot>div{display:grid;gap:.17em;align-content:center}
+.pfSpot b{font:900 1.211em/1.266 var(--pfSong)}
+.pfSpot span,.pfSpot small{font:688 .825em/1.362 var(--digits);color:#786143}
+.pfSpot small{color:#a03831}
+.pfSpot.arrived{background:#fff8e6}
+.pfSpot:hover,.pfSpot.on{background:#1c514e;color:var(--pfLight)}
+.pfSpot:hover span,.pfSpot.on span,.pfSpot:hover small,.pfSpot.on small{color:#ffd7b3}
+.pfGifts,.pfFarewell{display:flex;flex-direction:column;align-items:stretch;min-height:0;flex:1;padding:1.276em 0}
+.pfGifts{gap:1.6em;overflow:auto;touch-action:pan-y}
+.pfSheetgifts{width:min(100%,60em);height:auto}
+.pfTally{justify-content:space-evenly;align-items:center;color:var(--pfTan);font-weight:715}
+.pfWings{display:grid;grid-template-columns:1fr 1fr;gap:1em;align-items:stretch}
+.pfWings article{position:relative;isolation:isolate;display:flex;flex-direction:column;padding:2em;gap:1.62em;overflow:hidden;border-radius:.45em;justify-content:space-between;background:#f7d4bf}
+.pfWings .pfCard1{background:#bce5d4}
+.pfWings .pfFlower{position:absolute;z-index:-1;width:49%;height:auto;top:-21%;right:-21%;opacity:.5;transform:rotate(30deg)}
+.pfWings h2{margin:.382em 0 .22em}
+.pfWings p{font-size:.967em;font-weight:640;line-height:1.6;min-height:3.2em}
+.pfRibbon{height:.58em;border-radius:.24em;background:#70584730;overflow:hidden}
+.pfRibbon i{height:100%;display:block;background:var(--pfSea)}
+.pfLocked{text-align:center;font-weight:772;line-height:3.25em}
+.pfLocked .ic{margin-right:.49em}
+.pfLast{flex:1;background-position:center 48%;background-size:cover;border-radius:.4em;border-bottom:.43em solid var(--pfRusset)}
+.pfFarewell article{display:flex;align-items:center;gap:2.13em;padding:1.12em 1.33em .32em}
+.pfFarewell h2{flex:0 0 auto}
+.pfFarewell p{line-height:1.5}
+@media(min-aspect-ratio:19/10){
+ .pfShell{max-width:89em}
+ .pfTree{min-width:22.08em}
+}
+@media(max-aspect-ratio:6/5), (max-height:639px) {
+ .pfMain{grid-template-columns:minmax(0,34.7%) minmax(0,1fr)}
+ .pfHeadline h2{font-size:1.674em}
+ .pfRow{gap:.204em}.pfCaption .pfRow{font-size:.849em}
+ .pfCaption{padding:.88em 1.32em 0}
+ .pfControls{padding:1em 1.32em 1.14em;gap:.42em}
+ .pfControls button{padding:.24em .91em;font-size:.968em}
+ .pfControls .pfRide{font-size:1.033em}
+ .pfItem>div strong{font-size:1em}
+ .pfPoster{background-position:57% 43%}
+ .pfName h1{font-size:2.28em}
+ .pfStats{gap:.52em}
+ .pfCaption .pfRow{max-width:50%}
+ .pfRecord{font-size:.882em}
+}
+@media(max-height:552px) and (orientation:landscape){
+ #layer.petal{--pfFont:clamp(10px,min(1.61vw,2.98vh),14.1px);padding:max(1.57vh,env(safe-area-inset-top)) max(1.6vw,env(safe-area-inset-right)) max(1.69vh,env(safe-area-inset-bottom)) max(1.6vw,env(safe-area-inset-left))}
+ .pfHead{height:3.02em;gap:.94em}.pfHead .pfSeal{width:2.62em;height:2.62em}
+ .pfMain{gap:.6em;grid-template-columns:minmax(0,33.6%) minmax(0,1fr)}
+ .pfName h1{font-size:2.02em}.pfNameTag{font-size:.859em}
+ .pfShell{gap:.523em}
+ .pfSeasons button{height:3.03em}
+ .pfSeasons button b{font-size:1.29em}
+ .pfList{padding:.255em .49em;grid-template-rows:repeat(6,minmax(3.514em,1fr));gap:.14em}
+ .petal .pfItem{grid-template-columns:1.285em 2.854em 1fr auto;padding:.147em .485em;gap:.437em}
+ .pfItem>div,.pfItem aside{gap:.14em}
+ .pfItem small,.pfItem i{font-size:.789em}
+ .pfFeet{display:none}
+ .pfCaption{padding:.63em 1.228em 0}
+ .pfCaption p{line-height:1.48;min-height:2.96em;letter-spacing:.011em;color:#253f41;font-size:1em;margin-top:.233em}
+ .pfHeadline{margin-top:.214em}
+ .pfHeadline h2{font-size:1.545em}
+ .pfCaption .pfRow{justify-content:flex-end}
+ .pfRow span{width:1.38em;height:1.38em}
+ .pfControls{padding:.51em 1.196em .79em;gap:.521em}
+ .pfControls button{min-height:2.872em}
+ .pfLabel{top:.74em;left:.78em;font-size:.926em}
+ .pfChange{right:.751em;bottom:.691em}
+ .pfChart .pfChange{height:3em}
+ .pfMap{height:calc(100% - 3em)}
+ .pfModal{padding:1.68vh 2.25vw}
+ .pfPaper{padding:1.33em 1.93em 1.426em;height:100%}
+ .pfPaper header{padding:.09em 0 .365em}
+ .pfPaper header h2{font-size:1.526em}
+ .pfPaper footer{padding-top:.46em}
+ .pfPost,.pfFarewell,.pfGifts{padding:.711em 0}
+ .pfPostInfo{padding-right:1.13em;gap:.4em}
+ .pfPostInfo>div:first-child{height:3.33em;font-size:.902em}
+ .pfPostInfo>div:first-child b{font-size:1.53em}
+ .pfPostInfo .pfRow{display:none}
+ .pfPostInfo .pfMailMap{max-height:12.33em}
+ .pfNote{padding-left:1.32em}
+ .pfNote h2,.pfFarewell h2,.pfWings h2{font-size:1.62em}
+ .pfNote p,.pfFarewell p{font-size:1.098em}
+ .pfGrid{grid-template-rows:repeat(4,minmax(4.317em,1fr));gap:.36em;padding:.587em 0}
+ .petal .pfSpot{gap:.26em;padding:.3em}
+ .pfSpot b{font-size:1em}
+ .pfSpot>div{gap:.051em}
+ .pfGifts{gap:.831em}
+ .pfWings article{gap:.88em;padding:1.1em}
+}
+@media(max-width:704px) and (orientation:landscape){
+ .pfTotal,.pfControls .pfRecord,.pfCaption .pfRow{display:none}
+ .pfNameTag{display:none}
+ .pfMain{grid-template-columns:minmax(0,36%) minmax(0,1fr)}
+ .pfPostInfo>div:first-child{display:none}
+ .pfGrid{--pfCols:4}
+}
+@media(orientation:portrait), (max-width:549px) {
+ #layer.petal{--pfFont:clamp(11px,min(3.226vw,1.619vh),22px);padding:max(1.38vh,env(safe-area-inset-top)) 3.27vw max(1.48vh,env(safe-area-inset-bottom))}
+ .pfShell{max-height:none;gap:.81em}
+ .pfHead{height:3.587em;padding:0 .11em;gap:.737em}
+ .pfHead nav{gap:.433em}
+ .pfHead button{font-size:1.039em;padding:.33em .673em;gap:.298em;min-height:2.644em}
+ .pfHead .pgIcon07{min-height:2.73em;width:2.586em}
+ .pfName{gap:.48em}
+ .pfName .pfSeal{width:2.46em;height:2.46em}
+ .pfName .pfSeal .ic{width:1.658em;height:1.658em}
+ .pfName h1{font-size:1.935em;letter-spacing:.054em;white-space:nowrap}
+ .pfTotal,.pfStatNum,.pfNameTag,.pfFeet{display:none}
+ .pfMain{display:flex;flex-direction:column-reverse;min-height:0;gap:.719em}
+ .pfCover{flex:1.176;min-height:23em}
+ .pfTree{flex:1}
+ .pfCaption{padding:.929em 1.298em 0}
+ .pfPoster{background-position:52% 25%}
+ .pfLabel{font-size:.866em;left:.736em;top:.777em}
+ .pfLabel div{padding:.55em .686em}
+ .pfLabel span{display:none}
+ .pfChange{bottom:.754em;right:.689em}
+ .pfFlip{font-size:1em}
+ .pfSub{font-size:.956em}
+ .pfHeadline{margin-top:.36em}
+ .pfHeadline h2{font-size:1.677em}
+ .pfCaption .pfRow{display:none}
+ .pfCaption p{font-size:1.053em;line-height:1.504;min-height:3em}
+ .pfControls{padding:.951em 1.24em 1.15em;gap:.565em}
+ .pfControls button{font-size:1.057em;min-height:2.9em;padding:.24em .841em}
+ .pfControls .pfRide{font-size:1.102em;flex:1}
+ .pfControls .pfRide span,.pfRecord,.pfControls .pfMailRead{display:none}
+ .pfSeasons button{height:3.335em}
+ .pfSeasons button b{font-size:1.497em}
+ .pfSeasons button small{font-size:.875em}
+ .pfList{padding:.39em .595em;gap:.193em;grid-template-rows:repeat(6,minmax(3.41em,1fr))}
+ .petal .pfItem{grid-template-columns:1.43em 3.03em minmax(0,1fr) auto;gap:.71em;padding:.161em .738em;font-size:1.042em}
+ .pfItem>div,.pfItem aside{gap:.127em}
+ .pfItem>div strong{font-size:1.035em}
+ .pfItem small,.pfItem i{font-size:.799em}
+ .pfModal{padding:max(1.76vh,env(safe-area-inset-top)) 2.06vw max(1.78vh,env(safe-area-inset-bottom))}
+ .pfPaper{padding:1.563em 1.683em 1.63em;height:auto;max-height:100%}
+ .pfPaper header{gap:.68em;flex-shrink:0}
+ .pfPaper header>div,.pfPaper header>span{font-size:.931em}
+ .pfSheetmail,.pfSheettoc{height:100%}
+ .pfPaper footer{flex-wrap:wrap;justify-content:space-between;gap:.691em;padding-top:.715em}
+ .pfPaper footer nav{gap:.557em}
+ .pfPaper footer nav:last-child:not(:empty){margin-left:auto}
+ .pfPaper footer .pfSmall{padding-inline:.897em;min-height:2.892em}
+ .pfPaper footer .pgIcon07{min-height:2.892em}
+ .pfPost{display:block;overflow:auto;touch-action:pan-y;scrollbar-width:thin;padding:.981em .317em .715em 0}
+ .pfPostInfo{display:grid;grid-template-columns:1fr 61%;column-gap:.78em;row-gap:.567em;align-items:center;padding:0 0 .91em}
+ .pfPostInfo>div:first-child{height:auto;gap:.429em;flex-direction:column;text-align:center}
+ .pfPostInfo>div:first-child b{font-size:1.65em}
+ .pfPostInfo .pfFlower{width:4.884em;height:auto}
+ .pfPostInfo .pfRow{display:none}
+ .pfMailMap{max-height:13em;min-height:0}
+ .pfStats{grid-column:1/-1;font-size:.94em;gap:.352em}
+ .pfStats .pfLight{min-height:3em}
+ .pfStats b{font-size:1.097em}
+ .pfNote{padding:1.28em 0 0;border:0;border-top:1px dashed #78553177;overflow:visible;font-size:1.035em}
+ .pfScript{padding:1em 0}
+ .pfGrid{--pfCols:3;grid-template-rows:repeat(8,minmax(5.39em,1fr));gap:.326em;padding:.684em 0}
+ .petal .pfSpot{padding:.384em .175em;gap:.146em}
+ .pfSpot b{font-size:1.045em}
+ .pfSpot span{font-size:.793em}
+ .pfSheetfinal{height:min(83vh,46.12em)}
+ .pfLast{background-position:52% 50%;background-size:cover}
+ .pfFarewell article{display:block;padding:1.021em .159em .126em}
+ .pfFarewell p{line-height:1.717;margin-top:.661em}
+ .pfWings{grid-template-columns:1fr;gap:1.033em}
+ .pfWings article{padding:1.566em;gap:.82em}
+ .pfWings p{min-height:1.617em}
+ .pfWings .pfFlower{width:45%;top:-31%;right:-16%}
+ .pfWings .pfCard1 .pfFlower{opacity:.26}
+}
+@media(orientation:portrait) and (max-aspect-ratio:1/2), (orientation:portrait) and (min-height:1000px){
+ .pfList{gap:.239em}
+}
+@media(orientation:portrait) and (min-aspect-ratio:2/3){
+ .pfList{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(4.16em,1fr))}
+ .petal .pfItem{gap:.45em;padding-inline:.44em}
+ .pfMain{display:grid;grid-template-rows:minmax(0,1fr) 20.91em;grid-template-columns:1fr}
+ .pfTree{grid-row:2}.pfCover{grid-row:1}
+ .pfCaption .pfRow{display:flex;font-size:.779em}
+ .pfHead{font-size:1.09em}
+ .pfTotal{display:flex}
+ .pfGrid{--pfCols:4;grid-template-rows:repeat(6,minmax(5.04em,1fr))}
+ .pfPostInfo{grid-template-columns:1fr 49%}
+ .pfPostInfo .pfFlower{width:7.6em}
+}
+@media(max-width:375px) and (orientation:portrait){
+ .pfHead nav{gap:.32em}
+ .pfHead .pfGiftTop{font-size:0;width:32px;height:32px}.pfGiftTop .ic{font-size:13px}
+ .pfHead .pfSeal{display:none}
+ .pfCaption p{font-size:1.011em}
+ .pfCaption{padding-top:.68em}
+ .pfControls{padding:.67em 1.25em .923em}
+}
+@media(max-width:549px) and (max-height:549px){
+ .pfMain{display:flex;flex-direction:column}
+ .pfCover{min-height:19em;order:1}.pfTree{order:2}
+ .pfShell{min-height:42em}.pfList{grid-template-columns:1fr;grid-template-rows:repeat(6,3.782em)}
+ #layer.petal{align-items:flex-start}
+}
+.pfBill{font-size:clamp(13px,min(1.57vw,2.016vh),23px);color:#113e44;max-height:93vh;width:min(95vw,50em);border-radius:.63em;overflow:auto;background:#fff4db;box-shadow:0 .74em 3.42em #0005;scrollbar-width:thin;touch-action:pan-y;animation:slide .23s ease-out}
+.pfBillHead,.pfMeasure,.pfStrip,.pfAdvice,.pfVisit,.pfTakeHome,.pfResultActions{display:flex;align-items:center;gap:.672em}
+.pfBillHead{padding:1.52em 2.26em;position:relative;overflow:hidden;color:#fff1cd;background:linear-gradient(110deg,#15514d,#0a3140);gap:1.323em}
+.pfBillHead img{width:5.981em;transform:rotate(11deg);flex:0 0 auto;filter:drop-shadow(.09em .16em .23em #0004)}
+.pfBillHead small{color:#8be4cd;font-size:.937em;font-weight:727;letter-spacing:.04em}
+.pfBillHead h1{font:900 2.14em/1.33 "Songti SC","STSong",serif;letter-spacing:.079em}
+.pfBillHead p{font-size:.892em;font-weight:714;opacity:.917}
+.pfBillHead strong{font:900 2.337em/1.12 var(--digits);color:#ffda76;margin-left:auto;text-align:right;flex-shrink:0}
+.pfBillHead strong small{font-size:.431em;display:block;color:inherit;letter-spacing:.02em}
+.pfBillBody{padding:.18em 2.277em 0}
+.pfMeasure{padding:1.31em 0;border-bottom:1px dashed #87372847;justify-content:space-between}
+.pfMeasure div{text-align:center}
+.pfMeasure b{font:887 1.4em/1.284 var(--digits);display:block}
+.pfMeasure small,.pfAdvice{font-weight:699;font-size:.928em;color:#705539}
+.pfStrip{padding-top:1.72em;gap:.429em}
+.pfBeat{flex:0 1 2.78em;min-width:0;font:900 1em var(--digits);color:#655a49;position:relative}
+.pfBeat i{width:100%;aspect-ratio:1;display:grid;place-items:center;color:#fff4db;font-size:1.227em;line-height:1;border-radius:50%;background:#c5443a}
+.pfBeat span{font-size:.789em}
+.pfBeat.orange i{background:#ffc052;color:#511400}
+.pfBeat.green i{background:#126e69}
+.pfBeat.extra:after{content:"";position:absolute;right:.17em;top:0;background:#f14878;outline:.097em solid #fff0dd;width:.55em;height:.55em;transform:rotate(45deg)}
+.pfBeat:hover i{background:#192a37;color:white;transform:translateY(-.126em)}
+.pfAdvice{justify-content:space-between;padding:.74em 0 1.33em;line-height:1.5}
+.pfAdvice span{white-space:nowrap;color:#1a6766;font-size:.918em}
+.pfVisit{border:1px solid #d3b27a;text-align:left;white-space:normal;width:100%;border-radius:.35em;padding:1em 1.29em;gap:1.058em;position:relative;background:#f6e4c4}
+.pfVisit>div{flex-shrink:0;font-size:1.919em;background:#fffbebad;padding:.413em;border-radius:50%;line-height:1;color:#bf423a;display:grid;place-items:center}
+.pfVisit>svg{margin-left:auto;flex-shrink:0}
+.pfVisit small{color:#a3392c;letter-spacing:.051em;font-weight:770}
+.pfVisit h3{font-size:1.197em;margin:.177em 0}
+.pfVisit p{color:#424f4b;font-weight:592;line-height:1.46;font-size:.986em}
+.pfVisit:hover{background:#ffe5a8;border-color:#ca842f}
+.pfTakeHome{margin-top:.375em;min-height:3.2em;justify-content:space-between;font-size:.956em;color:#ae3930;font-weight:736}
+.pfTakeHome p{line-height:1.372}
+.pfTakeHome b{color:#115653;white-space:nowrap}
+.pfResultActions{padding:1.1em 2.272em 1.67em;background:#f3e7ca;gap:.57em}
+.pfResultActions .btn{color:#15534f;margin:0;border:1px solid #16575473;background:transparent;flex:1;justify-content:center;min-height:3.14em;padding:.39em .84em;gap:.9em;font-size:.988em}
+.pfResultActions .btn .ic{display:none}
+.pfResultActions .btn.main{color:#fffbe7;background:#cb453a;border-color:#cb453a;flex:2.166}
+.pfResultActions .btn.main .ic{display:block}
+.pfResultActions .btn:hover{background:#174749;color:#fff0dd;border-color:#174749}
+@media (max-height:565px) and (orientation:landscape){
+ .pfBill{font-size:clamp(11px,min(3.04vh,1.535vw),14px);width:min(97vw,56.72em);max-height:96vh}
+ .pfBillHead{padding:.746em 1.782em}.pfBillHead img{width:4.592em}.pfBillHead h1{font-size:1.58em}
+ .pfMeasure{padding:.465em 0}.pfStrip{padding-top:.74em}.pfBeat{font-size:.897em}
+ .pfAdvice{padding:.38em 0 .58em}.pfVisit{padding:.43em .87em}.pfVisit h3{margin:.06em 0}
+ .pfVisit p{line-height:1.332}.pfTakeHome{min-height:2.34em;margin-top:.21em}
+ .pfResultActions{padding:.783em 2.272em}
+}
+@media (max-width:655px) and (orientation:portrait), (max-width:530px){
+ .pfBill{font-size:clamp(11.75px,3.418vw,17px)}
+ .pfBillHead{gap:.96em;padding:1.325em 1.102em}.pfBillHead img{width:4.053em}.pfBillHead h1{font-size:1.75em}
+ .pfBillHead small{font-size:.82em}.pfBillHead strong{font-size:1.823em}.pfBillHead p{font-size:.833em}
+ .pfBillBody{padding:0 1.083em}
+ .pfMeasure{gap:.65em}.pfMeasure b{font-size:1.114em}.pfMeasure small{font-size:.802em}
+ .pfStrip{flex-wrap:wrap;row-gap:.51em;padding-top:1.14em}
+ .pfBeat{flex-basis:calc((100% - 3.2em)/8)}
+ .pfAdvice{flex-wrap:wrap;gap:.2em}
+ .pfVisit{gap:.421em;padding:.78em .91em}.pfVisit>div{display:none}
+ .pfTakeHome{flex-wrap:wrap;gap:.39em;padding:.6em 0 .98em}
+ .pfTakeHome b{margin-left:auto}
+ .pfResultActions{flex-wrap:wrap;padding:1.03em}.pfResultActions .btn{flex:1}
+ .pfResultActions .btn.main{flex:1 0 100%}
+}
+@media(hover:none){.pfSpot:hover:not(.on){background:#fff3d7;color:var(--pfInk)}.pfSpot:not(.on):hover span,.pfSpot:not(.on):hover small{color:#765740}}
+.pfBeat{text-align:center}
+.pfTakeHome span{white-space:nowrap}

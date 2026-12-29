@@ -1,0 +1,128 @@
+#layer.airdesk{isolation:isolate;display:block;overflow:hidden;touch-action:auto;background:radial-gradient(ellipse at 15% 30%,#135363,transparent 67%),radial-gradient(ellipse at 83% 93%,#3e224a,transparent 58%),#0c1330;font-size:clamp(12px,min(1.215vw,1.94vh),21px);padding:0}
+#layer.airdesk:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(#d3fff633 .81px,transparent 1px);background-size:1.16em 1.16em}
+#layer.airdesk:after{content:'';position:absolute;inset:-20% 37% 16% -24%;z-index:-1;transform:rotate(22deg);border:1px solid #b3cff71e;background:linear-gradient(123deg,#fff1,transparent 58%);border-radius:54% 32%;box-shadow:0 0 0 7em #abe8ff03,0 0 0 7.1em #b1efff0a,0 0 0 14em #abe8ff04,0 0 0 14.1em #b1efff08;pointer-events:none}
+.postalBase{width:100%;height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;display:grid;scrollbar-width:thin;align-items:center;justify-content:center;padding:1.12em .9em;padding-top:max(env(safe-area-inset-top),1.32em);padding-bottom:max(env(safe-area-inset-bottom),1.32em)}
+.postOffice{display:grid;grid-template-columns:minmax(0,1.46fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;gap:1.05em 1.56em;width:min(92vw,78.5em);color:#fff8e9;line-height:1.41;font-weight:660}
+.postOffice :is(h1,h2,p,figure){margin:0}
+.postOffice :is(button,img){touch-action:manipulation}
+.postOffice>header,.airTitle,.airStamps,.postOffice>nav,.postOffice .chap,.airLabel,.airArrow,.airNote .airSender,.airSheet>footer,.airTap,.airTap strong,.airBrief header,.airBrief header>*,.birdReward,.birdReward em,.pigeonFeet{display:flex;align-items:center}
+.postOffice>header,.postOffice>nav,.pigeonFeet{grid-column:1/-1}
+.postOffice>header{gap:1.64em}
+.airTitle{gap:1em}
+.airTitle>i{width:2.67em;aspect-ratio:1;display:grid;place-items:center;rotate:-8deg;border-radius:.23em;border:2px dashed #fff9de;background:#e95349;box-shadow:0 0 0 .23em #e95349;color:ivory;font-size:1.17em}
+.airTitle>i .ic{font-size:1.28em}
+.airTitle h1{font-size:2em;letter-spacing:.077em;line-height:1.14;font-weight:930}
+.airTitle small{font-size:.76em;letter-spacing:.22em;color:#ffeba2}
+.airStamps{margin-left:auto;gap:.42em}
+.airStamps span{margin-right:.65em;font-size:.92em;color:#f6edcd;white-space:nowrap}
+.airStamp{display:grid;place-items:center;background:#12142c99;color:#cfdaeb;border:1px dashed #fff5;border-radius:.42em;width:2.72em;height:2.72em;font-weight:770;font-size:.93em;font-family:var(--digits)}
+.airStamp:hover,.airStamp:focus-visible,.airStamp.here{color:var(--gold);border:2px solid var(--gold)}
+.airStamp.checked{background:#ffedd2;color:#8c3836;border-style:dashed;border-color:#ffa68c}
+.airStamp.checked.here{box-shadow:0 0 0 2px var(--gold)}
+.postOffice .round{font-size:1.06em;width:2.57em;height:2.57em;flex-shrink:0}
+.postOffice>nav{gap:.6em;background:#0a0d228a;padding:.31em;border-radius:.62em}
+.postOffice .chap{justify-content:center;gap:.96em;flex:1 1 0;background:transparent;color:#d2d9ef;font-size:1em;font-weight:800;padding:.64em .33em;border-radius:.41em;border:1px solid transparent}
+.postOffice .chap b{font:850 italic 1.15em/1 var(--digits);color:var(--paperColor)}
+.postOffice .chap.active{background:var(--paperColor);color:#181429}
+.postOffice .chap:hover,.postOffice .chap:focus-visible{border-color:var(--paperColor)}
+.postOffice .chap.active b{color:inherit}
+.airSheet{background:#fff1d6;color:#231c38;position:relative;display:flex;flex-direction:column;align-self:stretch;gap:.83em;padding:1.22em 1.19em 1.23em;box-shadow:0 .46em 2.86em #100e2077;border-radius:.482em;overflow:hidden;min-width:0}
+.airSheet:before,.airSheet:after{content:'';position:absolute;inset:0 0 auto;height:.463em;background:repeating-linear-gradient(128deg,#b9383b 0 .92em,transparent .94em 1.6em,#204f82 1.62em 2.54em,transparent 2.56em 3.24em)}
+.airSheet:after{top:auto;bottom:0}
+.airFront{position:relative;border-radius:.24em;overflow:hidden;min-height:15.8em;flex:1;box-shadow:inset 0 0 0 1px #3d293137;touch-action:pan-y}
+.airFront img,.airFront:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.airFront:after{content:'';background:linear-gradient(0,#130d2dcd,transparent 32%),linear-gradient(146deg,#31113451,transparent 45%)}
+.airMark,.airArrow,.airLabel{position:absolute;z-index:1;color:#fff8e9}
+.airMark{left:1.23em;top:1.22em;font-size:.92em;background:#15152bc7;border-radius:.33em;letter-spacing:.046em;padding:.42em .9em}
+.airArrow{right:1.05em;bottom:1em;gap:.67em}
+.airLabel{bottom:.979em;left:1.15em;align-items:flex-start;flex-direction:column;text-shadow:0 .074em .38em #17102c88}
+.airLabel span{color:var(--gold);font-size:.81em;padding:.28em .59em .36em;border-radius:.31em;background:#191332ba}
+.airLabel h2{font-weight:950;font-size:1.87em;line-height:1.29}
+.airNote{padding:0 .38em;font-weight:640;min-height:5.15em;font-size:1.04em;line-height:1.69;background:repeating-linear-gradient(transparent 0 calc(1.69em - 1px),#7962472b calc(1.69em - 1px) 1.69em)}
+.airNote .airSender{justify-content:flex-end;gap:.59em;color:#ae3c34;font-weight:790;line-height:1.69}
+.airSheet>footer{gap:.68em;margin-top:auto}
+.airSheet .btn{font-size:1.01em;padding:.79em 1.08em .82em;flex:1;gap:.33em}
+.airSheet .btn.main{background:#c53d3b;color:white}
+.airSheet .btn.main:hover{background:#a82f37}
+.airSheet .paperBtn{color:#1d2341;background:#1c2e4013;justify-content:center}
+.airSheet .paperBtn:hover{background:#2036542b}
+.airSheet .watchMail{background:#28304c;color:#fff9ea}
+.airTray{display:flex;flex-direction:column;gap:.97em;min-width:0}
+.letterStack{display:grid;gap:.59em}
+.airTap{gap:.97em;position:relative;background:#111430ad;border:1px solid #fff2;border-radius:.53em;text-align:left;font-size:1em;font-weight:690;padding:.513em .93em .513em .52em;color:#fff5e5;width:100%;min-width:0}
+.airTap>img{width:7em;height:4.29em;object-fit:cover;border-radius:.248em;flex-shrink:0}
+.airTap i{position:absolute;top:.66em;left:.61em;border-radius:.261em;font:850 italic .83em/1 var(--digits);background:#171437d4;padding:.335em .498em}
+.airTap>div{flex:1;min-width:0;display:grid;gap:.27em}
+.airTap b{font-size:1.095em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.airTap small{color:#b7c3df;font-size:.86em;font-weight:590}
+.airTap strong{gap:.37em;font:790 .944em var(--digits);color:#ffd265}
+.airTap.picked,.airTap:hover,.airTap:focus-visible{border-color:var(--paperColor);background:#283652dc}
+.airTap.picked b,.airTap.picked>.ic{color:var(--paperColor)}
+.airTap.picked i{background:var(--paperColor);color:#181429}
+.airBrief,.birdReward{padding:1.03em 1.2em 1.13em;background:#12172eb8;border:1px solid #fff2;border-radius:.56em}
+.airBrief{flex:1}
+.airBrief header{justify-content:space-between;color:var(--paperColor);font-weight:750;gap:.82em}
+.airBrief header>*{gap:.54em}
+.airBrief header span{font-size:.927em;color:#ffe188}
+.airBrief>strong{display:block;margin:.68em 0 .27em}
+.airBrief p{font-size:.924em;line-height:1.62;color:#bdc9e8}
+.birdReward{gap:1.02em;padding-top:.74em;padding-bottom:.77em}
+.birdReward>i{display:grid;place-items:center;font-size:1.46em;padding:.41em;color:var(--paperColor);border-radius:1.22em;border:1px dashed var(--paperColor)}
+.birdReward>div{display:grid;flex:1}
+.birdReward small{font-size:.829em;color:#adbedf}
+.birdReward b{font-size:1.13em}
+.birdReward em{font-weight:800;font-size:.941em;gap:.4em;white-space:nowrap;color:#b4c1e2}
+.birdReward .btn{padding:.69em .88em;background:var(--paperColor);color:#1e1a37;font-size:.91em}
+.pigeonFeet{gap:.8em;justify-content:center;color:#d8d8ed;font-size:.881em}
+@media(min-aspect-ratio:17/9) and (max-height:600px){
+ #layer.airdesk{font-size:clamp(9.5px,min(1.35vw,2.32vh),14px)}
+ .postOffice{width:min(92vw,88em);gap:.73em 1.33em;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}
+ .airTray{gap:.58em}
+ .airFront{min-height:13em}
+ .postalBase{padding-top:.63em;padding-bottom:.74em}
+ .airTap>img{height:3.28em}
+ .airBrief{padding:.69em 1em}
+ .birdReward{padding:.5em 1em}
+ .birdReward>i{font-size:1.18em}
+ .airNote{line-height:1.54;min-height:4.24em}
+ .airStamps{gap:.49em}
+ .airTap>div{gap:.07em}
+ .pigeonFeet{display:none}
+ .airBrief>strong{margin:.33em 0 .23em}
+ .airBrief p{line-height:1.28}
+ .postOffice .chap{padding-block:.38em}
+ .airTitle h1{font-size:1.67em}
+ .airTitle>i{font-size:.91em}
+}
+@media(max-width:725px) and (min-aspect-ratio:1/1){
+ #layer.airdesk{font-size:10px}
+ .postOffice{width:min(93vw,75em)}
+ .airStamps span{display:none}
+ .airTap>img{width:5em}.airTap{gap:.62em}
+}
+@media(max-aspect-ratio:1/1),(max-width:530px){
+ #layer.airdesk{font-size:clamp(11px,2.94vw,17px)}
+ .postOffice{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;width:min(92vw,40em);gap:1em}
+ .postOffice>header{flex-wrap:wrap;gap:.85em}
+ .airStamps{order:3;width:100%;gap:.38em;justify-content:space-between}
+ .airStamps span{display:none}
+ .airStamp{width:auto;height:2.22em;flex:1;font-size:.947em}
+ .postOffice>header>.round{margin-left:auto;font-size:1.23em}
+ .postOffice .chap{gap:.15em;display:grid;padding:.31em .14em;font-size:.95em}
+ .postOffice .chap .ic{display:none}
+ .postOffice>nav{gap:.22em}
+ .postOffice .chap b{font-size:.85em}
+ .airSheet{padding:1em .77em 1.11em;gap:.72em}
+ .airFront{min-height:15.8em;aspect-ratio:1.78;flex:none}
+ .airNote{font-size:1.04em}
+ .airLabel{left:.84em}
+ .airLabel h2{font-size:1.55em}
+ .airArrow{right:.7em;bottom:.81em}
+ .airSheet .btn{padding:.91em .63em;white-space:nowrap}
+ .postalBase{align-items:start}
+ .airTray{display:grid;grid-template-columns:1fr;gap:.82em}
+ .airBrief{order:-1}
+ .airTap>img{width:7.1em;height:3.87em}
+ .letterStack{gap:.57em}
+ .pigeonFeet{font-size:.92em;padding-bottom:1em}
+}

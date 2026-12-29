@@ -1,0 +1,27 @@
+{
+  "format": "Shencheng07.Studio.1",
+  "title": "七号屋顶",
+  "subtitle": "向天借三秒",
+  "mark": "ROOFTOP DEMO",
+  "ink": 0,
+  "minute": 1066,
+  "weather": 4,
+  "season": 0,
+  "scene": 0,
+  "inherit": true,
+  "lead": 0,
+  "car": 7,
+  "paint": 9,
+  "fund": 380,
+  "reach": 120,
+  "pull": 131,
+  "glide": 119,
+  "motor": 118,
+  "words": {
+    "0": "阿七，屋顶的风大吗？零点一到，申江的老天线就要停播了。",
+    "1": "风里有声音。白露，你是不是趁我不在，偷偷试过麦？",
+    "2": "我还在接线呢。往钟楼那边飞，咱们借它三秒钟。"
+  },
+  "tickets": {},
+  "voices": {}
+}

@@ -1,0 +1,83 @@
+.inTransit #hud :is(#goalBox,#dialog,#watch,#wallet,#pursuit,#combo,#area,#announcements,#prizes,#strings,#keys,#radioCall,#splash,#interact,#compass,#destinations,#dialPod,#way,#windTrace){display:none!important}
+#aboard{--signal:#91f6e8;--line:#ff7962;font-size:clamp(12px,min(1.19vw,1.815vh),19px);position:absolute;inset:0;pointer-events:none;color:#fff9ec;text-shadow:0 1px 3px #171431b4;line-height:1.35}
+#aboard.risk{--signal:#ff8f70}
+#aboard.spot{--signal:#ffd35e}
+#aboard .lineCard{position:absolute;top:var(--top);left:var(--gutter);text-align:left;border-radius:.74em;border:1px solid #ffffff36;padding:.29em .95em .69em;width:20.9em;overflow:hidden;background:linear-gradient(116deg,#091432ee,#10162bd6);box-shadow:0 .54em 1.61em #0e142c38;font-size:1em;color:#fff9ec}
+#aboard .lineCard:hover{border-color:var(--line)}
+#aboard .coachLine,#aboard .stationCall,#aboard .coachBase{display:flex;align-items:center;gap:.66em}
+#aboard .coachLine{color:var(--line);font-weight:800;border-bottom:1px solid #ffffff32;margin:0 -.96em;padding:0 .98em .36em}
+#cLine{letter-spacing:.073em}
+#cNum{font:italic 960 1.72em/1.18 var(--digits);background:var(--line);color:#11213a;min-width:1.87em;text-align:center;border-radius:.18em}
+#cCount{margin-left:auto;font-size:.89em;font-weight:800;font-style:normal;}
+#aboard .stationCall{padding:.69em .09em .73em;line-height:1}
+#cStation{font-weight:740;background:#fff2;padding:.43em;border-radius:.15em;color:#f2f2fd;font-size:.81em}
+#cHead{font-size:1.4em;font-weight:900}
+#cDist{margin-left:auto;font-size:1.12em;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.ticketLine{height:.188em;margin:.18em .508em .729em;display:flex;align-items:center;justify-content:space-between;background:#495069;position:relative}
+.ticketLine i{border-radius:100%;box-shadow:0 0 0 .155em #181c35;height:.522em;width:.522em;background:#999cb7;position:relative}
+.ticketLine i.stamped{background:#8dffee}
+.ticketLine i.now{background:var(--line);box-shadow:0 0 0 .193em #11162f,0 0 0 .288em var(--line)}
+.ticketLine i.exit{box-shadow:0 0 0 .3em var(--gold)}
+#cProgress{display:block;position:absolute;inset:0 auto 0 0;width:var(--leg);background:var(--line)}
+#aboard .coachBase{justify-content:space-between;font-size:.887em;color:#e0e5f4;font-weight:650}
+#cSum{color:var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+#cPilot{position:absolute;bottom:calc(var(--homeInset) + 4.05em);left:50%;translate:-50% 0;display:flex;gap:1.117em;align-items:center;padding:.91em 1.33em .91em .98em;background:linear-gradient(110deg,#0a1635f2,#0c102dd6);border:1px solid #ffffff40;border-radius:1.385em .587em;box-shadow:0 .391em 1.68em #0e142c4c}
+#cPace{height:5em;width:5em;background:conic-gradient(from 180deg,var(--signal) 0 var(--mph),#484f68 var(--mph) 99%,#101631 99%);border-radius:50%;padding:.235em}
+#cPace div{background:#0c1630;border-radius:50%;height:100%;display:flex;flex-direction:column;justify-content:center;text-align:center}
+#cSpeed{font:italic 900 2.18em/.96 var(--digits)}
+#cPace em{font:750 .79em/1.31 var(--digits);color:var(--signal)}
+#cSafety{width:17.31em}
+#cSafety header{display:flex;align-items:center;justify-content:space-between;white-space:nowrap}
+#cAlert{font-size:1.375em;color:var(--signal);font-weight:900}
+#cValue{font-weight:810;font-variant-numeric:tabular-nums}
+#cBrake{height:.433em;position:relative;background:#ffffff40;width:100%;border-radius:.077em;margin:.519em 0 .656em}
+#cBrake::before{position:absolute;inset:0 auto 0 0;width:var(--braking);background:linear-gradient(90deg,#77dcff98,var(--signal));content:''}
+#cBrake i{position:absolute;height:1.141em;width:.312em;top:50%;left:var(--braking);background:white;box-shadow:0 0 .427em #fff;translate:-50% -50%;border-radius:.04em}
+#aboard.align #cBrake s{position:absolute;height:1.22em;left:46%;top:50%;translate:0 -50%;width:8%;background:var(--gold);box-shadow:0 0 .72em #ffbb437b}
+#cExplain{font-size:.957em;white-space:nowrap;font-weight:680;letter-spacing:.008em}
+#cKeys{position:absolute;bottom:calc(var(--homeInset) + .92em);left:50%;translate:-50% 0;display:flex;gap:.61em;align-items:center;font-size:.934em;background:#0a112bb4;white-space:nowrap;border-radius:.449em;padding:.46em .91em}
+#cKeys .pair{display:flex;align-items:center;gap:.219em}
+#cKeys kbd{background:#ecf1ff27;border:1px solid #ffffff54;font:700 .981em Arial;padding:.143em .32em;border-radius:.188em;min-width:1.53em;text-align:center}
+#cTicket{position:absolute;right:var(--gutter);top:calc(var(--top) + 5.11em);background:#fff3d4;color:#19233c;display:flex;align-items:center;gap:.771em;padding:.838em 1.03em;border-radius:.461em;animation:slide .325s;text-shadow:none;border-left:.413em solid var(--line)}
+#cTicket article{display:grid;gap:.08em}
+#cTicket small{font-weight:700;letter-spacing:.037em}
+#cTicket strong{font-weight:900;font-size:1.216em}
+#cTicket .ic{height:1.536em;width:1.536em}
+#cPrize{font:italic 900 1.23em/1.18 var(--digits);color:#af3425;border-left:1px dashed #19233c78;padding:.64em .068em .642em .67em}
+.inTransit.hand #hud :is(#mapPod,#cKeys),.inTransit.hand #phone :is(#pb,#pg,#pe,#pc,#pshift,#pbow,#pturn){display:none!important}
+.inTransit.hand:not(.onShift) #phone :is(#pw,#ps,#pt,#pr,#pq),.onShift.hand #phone #pspace{display:none!important}
+.inTransit.hand #cPilot{bottom:calc(var(--homeInset) + 1.16em)}
+.onShift.hand #phone #pw,.onShift.hand #phone #ps{height:67px;width:67px;bottom:calc(var(--b) + 16px);font-weight:900;font-size:15px}
+.onShift.hand #phone #pw{right:calc(var(--r) + 5px);background:#ffda60dc;color:#151735}
+.onShift.hand #phone #ps{right:calc(var(--r) + 81px)}
+.onShift.hand #phone :is(#pf,#pq){bottom:calc(var(--b) + 96px);width:54px;height:54px}
+.onShift.hand #phone #pf{right:calc(var(--r) + 14px)}
+.onShift.hand #phone #pq{right:calc(var(--r) + 85px)}
+.onShift.hand #phone .held:is(#pw,#ps,#pf,#pq){background:var(--sea);color:var(--navy)}
+.inTransit.hand #phone #pv,.inTransit.hand #phone #pr,.inTransit.hand #phone #pt{left:calc(var(--gutter) + 133px)}
+.inTransit.hand #phone #pt{bottom:calc(var(--b) + 115px)}
+.inTransit.hand #phone #pr{bottom:calc(var(--b) + 65px)}
+.inTransit.hand #phone #pv{bottom:calc(var(--b) + 15px)}
+@media(max-height:570px),(max-width:881px){
+ #aboard{font-size:10.65px}
+ #aboard .lineCard{width:20em}
+ #cPilot{padding:.689em .941em .672em .814em;gap:.881em}
+ #cKeys{font-size:.97em}
+ #cTicket{top:calc(var(--top) + 4.51em);font-size:.929em}
+}
+@media(max-width:710px) and (orientation:landscape){
+ #cPace,#cKeys{display:none}
+ #cPilot{bottom:calc(var(--homeInset) + .73em)}
+ #cTicket{top:calc(var(--top) + 4.06em)}
+ .inTransit.hand #phone #pv,.inTransit.hand #phone #pt,.inTransit.hand #phone #pr{left:calc(var(--gutter) + 110px)}
+ .inTransit.hand #phone #pr{display:none}
+ .inTransit.hand #phone #pt{bottom:calc(var(--b) + 68px)}
+}
+@media(max-aspect-ratio:1/1){
+ #aboard .lineCard{width:20.67em;top:calc(var(--top) + 4.663em)}
+ #cTicket{top:calc(var(--top) + 16.359em)}
+ .inTransit.hand #cPilot{bottom:calc(var(--homeInset) + 15.036em)}
+ .inTransit #mapPod{display:none}
+ #cKeys{max-width:93%;flex-wrap:wrap;justify-content:center}
+ #aboard{font-size:11.73px}
+}

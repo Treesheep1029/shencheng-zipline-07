@@ -1,0 +1,229 @@
+#layer.bazaar{
+ --bottle:#163937;--berm:#d7ad73;--lily:#f8e8c6;--shadow:#0e252c;--redseal:#a92d3d;
+ background:radial-gradient(ellipse at 8% 10%,#20584d99,transparent 75%),radial-gradient(ellipse at 89% 105%,#7c3c4091,transparent 72%),#112831;
+ color:var(--lily);font-size:clamp(12px,min(1.273vw,2.141vh),29px)
+}
+#layer.bazaar:before,#layer.bazaar:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+#layer.bazaar:before{background:repeating-radial-gradient(circle at 0% 100%,transparent 0 1.42em,#f4d99818 1.44em 1.511em,transparent 1.52em 1.72em);mask-image:linear-gradient(45deg,#000,#0000 46%)}
+#layer.bazaar:after{background:repeating-linear-gradient(55deg,transparent 0 2.36em,#ffdca318 2.376em 2.421em),repeating-linear-gradient(-55deg,transparent 0 2.36em,#ffdca318 2.376em 2.421em);mask-image:linear-gradient(-125deg,#000,#0000 37%)}
+.htPage{width:100%;height:100%;overflow:auto;display:grid;justify-items:center;align-items:center;overscroll-behavior:contain;touch-action:pan-y;padding:max(1.63em,env(safe-area-inset-top)) max(1.186em,env(safe-area-inset-right)) max(1.62em,env(safe-area-inset-bottom)) max(1.186em,env(safe-area-inset-left));scrollbar-width:thin}
+.htFolio{width:min(73em,100%);min-width:0;display:grid;grid-template-rows:auto auto auto;gap:1.08em}
+.htMast,.htShipName,.htMast nav,.htCross,.htGuide,.htGuide>span,.htAction,.htGateList,.htStats,.htStats span,.htStub,.htStub span,.htToken,.htCommission button,.htShopData,.htPair,.htPair button,.htSpeech,.htButtons,.htJobs button,.htHelpTag,.htPlaces button,.htAngle,.htJournalText,.htJournalText button,.htParts button{display:flex;align-items:center}
+.htMast,.htGuide,.htAction,.htCommission button,.htAngle,.htJournalText{justify-content:space-between}
+.htMast{gap:2.1em;position:relative;z-index:1}
+.htShipName{gap:.96em}
+.htShipName h1,.htFolio h2,.htRound strong,.htShopTitle strong{font:900 2.422em/1.13 var(--htSerif);letter-spacing:.014em;-webkit-text-stroke:.019em currentColor}
+.htShipName h1{font-size:2.11em;letter-spacing:.131em}
+.htShipName small,.htFolio .htLabel{display:block;color:var(--htLight);font:800 .73em/1.45 var(--sans);letter-spacing:.115em}
+.htShipName small{font-size:.616em;letter-spacing:.024em;text-align:left;margin-bottom:.37em}
+.htBud{width:3.694em;aspect-ratio:1;display:grid;place-items:center;border:2px solid var(--berm);outline:1px solid var(--berm);outline-offset:.178em;margin:.19em;border-radius:50%;background:#a23044;color:#ffe6b8;box-shadow:inset 0 0 .613em #490e23}
+.htBud .ic{font-size:2.08em;stroke-width:1.413}
+.htMast nav{gap:.36em;padding:.33em;border:1px solid #f5c07842;background:#091e26b8;min-width:0;border-radius:3em}
+.htMast nav button{padding:.826em 1.514em;border-radius:2em;text-align:center;color:#e2d5ba}
+.htMast nav button.now{background:#ffde9b;color:#3b2626;box-shadow:inset 0 -2px 0 #8f4f354c}
+.htCross{justify-content:center;gap:.576em;border-radius:2em;background:#1625309f;padding:.83em 1.228em;border:1px solid #f0dab662}
+.htCross .ic{font-size:1.28em}
+.htGuide{font-size:.875em;font-weight:710;letter-spacing:.035em;color:#fff1c990}
+.htGuide>span{gap:.691em}.htGuide>span:first-child{color:#fff1cadf}.htGuide .ic{color:#fdcd91;font-size:1.415em}
+.htTwo,.htRow{height:34.9em;display:grid;grid-template-columns:minmax(0,1.682fr) minmax(0,1fr);gap:1.104em}
+.htFolio button{cursor:pointer;transition:background .17s,color .22s,box-shadow .21s,transform .17s}
+.htFolio :is(.htMast nav button:not(.now),.htCross,.htPair button,.htJournalText button):hover{background:#fff3cb26;color:#fff}
+.htFolio button:active{transform:scale(.969)}
+.htCream,.htGiant,.htShop,.htCounter,.htJournal{position:relative;border:1px solid #eec280c9;border-radius:1.206em;box-shadow:0 1.32em 3.91em #0a151e42;overflow:hidden;isolation:isolate}
+.htFolio :is(.htCream,.htCounter,.htJournal){display:flex;flex-direction:column;min-width:0}
+.htCream{background:radial-gradient(circle at 21% 46%,#fff7e2,transparent 83%),#ffe8bf;padding:1.754em 1.869em 1.626em;justify-content:space-between;color:var(--htInk);gap:.939em}
+.htCream:before,.htGiant:before{position:absolute;content:"";inset:.46em;z-index:2;border-radius:.814em;pointer-events:none;border:1px solid #b5734254}
+.htCream .htLabel{color:#815543}
+.htGiant:before{border-color:#ffe4aa97}
+.htGiant img,.htWall img,.htFilmBox img,.htShopPhoto img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:-2}
+.htGiant:after,.htWall:after,.htFilmBox:after,.htShopPhoto:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#191329 0%,#271728ab 17%,#130e1600 42%),linear-gradient(180deg,#1b1529a9 0%,transparent 24%)}
+.htVoyage,.htGateList,.htBlurb,.htPair,.htShopTitle,.htNumber,.htRound{position:absolute}
+.htVoyage{bottom:2.14em;left:2.16em;right:1.5em;color:#ffefcd}
+.htVoyage h2{font-size:3.18em;margin:.134em 0 .32em;text-shadow:0 .072em .21em #421029a1}
+.htVoyage .htLabel{font-size:.894em;letter-spacing:.221em}
+.htGateList{top:1.68em;left:1.81em;gap:1.16em;padding:.579em .93em;border-radius:.714em;background:#161e32b2;border:1px solid #ffdba573}
+.htGate{display:grid;justify-items:center;gap:.227em}
+.htGate b{font-size:1.066em}.htGate small{font-size:.651em;letter-spacing:.097em;color:#ffeaca}
+.htGateList .ic,.htStats .ic{font-size:1.278em;color:#ffd580}
+.htStats{gap:1.38em}.htStats span{gap:.534em;font-weight:830;font-size:.982em}
+.htStub{gap:.829em;font-size:.94em;color:var(--redseal);font-weight:840;letter-spacing:.045em}
+.htStub i{height:.34em;flex:1;border-block:1px solid #8c37475e}
+.htStub>span{gap:.594em}.htStub .ic{font-size:1.416em}
+.htCardStub .htLabel{margin-top:2.473em;font-size:.704em;letter-spacing:.278em}
+.htCardStub h2,.htTaskIntro h2{font-size:2.087em;margin:.198em 0 .416em}
+.htFolio p{font-weight:601;font-size:1.024em;line-height:1.76;text-wrap:pretty}
+.htCream p{color:#704c46}
+.htCommission{display:grid;gap:.615em;grid-template-columns:1fr 1fr;padding-block:1.177em;border-block:1px dashed #b783646b;position:relative}
+.htCommission button{position:relative;gap:.152em}
+.htCommission button:hover,.htNeutral:hover,.htAngle:hover{color:#a13137}
+.htCommission button:last-child{padding-left:1.09em;border-left:1px solid #7c4e372f}
+.htCommission button>.ic{font-size:1.046em}
+.htToken{gap:.572em}
+.htToken>i{display:grid;place-items:center;background:#c5424713;color:#9a3544;padding:.498em;border-radius:50%}
+.htToken .ic{font-size:1.372em}
+.htToken b,.htToken span{display:block}.htToken b{font-size:.921em}.htToken span{color:#945446;font-size:.989em}
+.htBuy{display:grid;gap:.631em}
+.htBuy>span{font-weight:650;font-size:.843em;line-height:1.37;color:#926147;text-align:center;display:block}
+.htAction,.htNeutral{padding:.918em 1.274em;min-height:3.442em;font-weight:850;border-radius:.662em}
+.htAction{background:linear-gradient(105deg,#ba3043,#9b2136);box-shadow:inset 0 -.172em 0 #48102c3b;color:#fff0c8;gap:.735em}
+.htAction b{font-size:1.146em}.htAction .ic{font-size:1.3em}
+.htAction.alt{background:linear-gradient(110deg,#285856,#153d43)}
+.htNeutral{color:#734b42;border:1px solid #a975576b;background:#e3b3781f}
+.htButtons{gap:.616em}.htButtons .htAction{flex:1}
+.htAction:hover,.htNeutral:hover{transform:translateY(-.133em);box-shadow:0 .4em 1em #ad6a4e3b}
+.htRow{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.htShop{background:#201e32;display:flex;flex-direction:column;position:relative}
+.htShopPhoto{position:relative;isolation:isolate;flex:1;width:100%;min-height:0;overflow:hidden}
+.htShopPhoto:after{background:linear-gradient(0deg,#1d1226,#28142888 29%,transparent 62%)}
+.htShopPhoto img{transition:transform .45s ease-out}
+.htShop:is(:hover,.here){box-shadow:0 0 0 .182em #ffd678,0 .331em 1.51em #210d2296;border-color:#fff1cb}
+.htShop:is(:hover,.here) img{transform:scale(1.055)}
+.htShopTitle{bottom:1em;left:1.416em;text-shadow:0 .17em .38em #1706128e}
+.htShopTitle .htLabel{font-size:.91em;letter-spacing:.061em;color:#ffe5c9}
+.htShopTitle strong{font-size:1.985em;display:block;margin-top:.154em;color:#fff4d2}
+.htNumber{right:.693em;top:.653em;display:grid;place-items:center;width:2.22em;border-radius:50%;background:var(--stall);border:1px solid #ffecbbaa;color:#fff7d7;font:italic 900 1.04em/1 var(--digits);aspect-ratio:1}
+.htShopData{padding:.916em 1.356em;width:100%;color:#69433b;background:#fff1d6;gap:.684em}
+.htShopData b{font-weight:920}.htShopData span{flex:1}
+.htShopData .ic{color:var(--stall);font-size:1.18em}
+.htShop.complete .htShopData{background:#e0efcf;color:#135950}
+.htShop.complete .htShopData .ic{color:#165e4b}
+.htDetail,.htClock,.htLedger{grid-template-columns:minmax(0,1.477fr) minmax(0,1fr)}
+.htCounter,.htJournal{background:#112831;border-color:#d7ad738c}
+.htWall,.htFilmBox{position:relative;isolation:isolate;overflow:hidden;flex:1}
+.htWall:after,.htFilmBox:after{background:linear-gradient(0deg,#1a0c24cc,transparent 48%)}
+.htBlurb{left:1.921em;bottom:1.504em;color:#fff4d2;text-shadow:0 .123em .25em #411229b8}
+.htBlurb .htLabel{font-size:.892em;color:#ffde94;letter-spacing:.068em;margin-bottom:.465em}
+.htPair{right:1.371em;bottom:1.461em;gap:.617em}
+.htPair button,.htPrint,.htFilmBox>i{color:#ffebce;background:#180f27bd;border:1px solid #fcd4929e;gap:.581em;border-radius:3em}
+.htPair button{width:2.656em;aspect-ratio:1;justify-content:center}
+.htPair .ic{font-size:1.218em}
+.htSpeech,.htJournalText{padding:1.52em 1.923em 1.63em;background:linear-gradient(122deg,#143d3e,#1b2b35);border-top:1px solid var(--berm);gap:1.193em}
+.htSpeech>span{background:var(--stall);border:1px solid var(--berm);display:grid;place-items:center;border-radius:50%;width:3.822em;aspect-ratio:1;flex-shrink:0}
+.htSpeech .ic{font-size:2em}.htSpeech b{color:var(--htLight)}.htSpeech p{margin-top:.25em}
+.htJobs{display:grid;gap:.53em}.htTaskIntro h2{margin:.028em 0 .25em}.htTaskIntro p{font-size:.974em}
+.htJobs button,.htPlaces button,.htParts button{gap:.762em;min-height:3.328em;padding:.55em .871em;border-radius:.539em;background:#7f51300a;border:1px solid #844d3333}
+.htJobs button:is(:hover,.picked),.htPlaces button:is(:hover,.picked),.htParts button:hover{background:#ffdfac8f;border-color:#9d3442;box-shadow:0 0 0 1px #a73442}
+.htJobs button i,.htPlaces button i{color:#ac4d42;font:italic 890 1.157em/1 var(--digits);letter-spacing:-.024em}
+.htJobs button>span,.htPlaces button>span{flex:1;font-size:.963em}
+.htJobs b{min-width:2.1em;text-align:right;font-size:.956em;color:#843f38}
+.htJobs .htStars{font-size:.96em}
+.htHelpTag{color:#97654a;font-weight:748;font-size:.888em;gap:.54em}
+.htHelpTag .ic{color:#ab3744;font-size:1.4em}
+.htFilmBox{background:#0e222e}
+.htFilmBox>i{position:absolute;top:1.617em;left:1.646em;display:inline-flex;align-items:center;padding:.538em 1em;font-size:.848em;font-weight:780}
+.htFilmBox:not(.exposed) img{transform:scale(1.046);filter:saturate(.674) sepia(.32) brightness(.71)}
+.htFilmBox:has(img.portrait) img{object-fit:contain}
+.htJournalText{min-height:7.1em}
+.htJournalText p,.htSpeech p{font-size:1.046em;line-height:1.68}
+.htPrint{padding:.93em 1em;border-radius:.68em;font-size:.92em}
+.htPrint .ic{font-size:1.282em}
+.htPlaces,.htParts{display:grid;grid-template-columns:1fr 1fr;gap:.447em}
+.htPlaces button{min-height:2.939em;font-size:.957em;gap:.63em}
+.htPlaces .ic,.htParts .ic{color:#997856;font-size:1.04em}
+.htPlaces .exposed .ic,.htParts .found .ic{color:#117058;stroke-width:3}
+.htAngle{gap:1em;padding:.434em .15em;font-size:.969em;color:#905441}
+.htAngle b{flex:1;text-align:right}
+.htRound{display:grid;place-content:center;justify-items:center;gap:.152em;right:1.146em;top:1.146em;border:2px solid #ffe2af;outline:1px solid #ffe2af;outline-offset:.21em;color:#fff1c7;background:#a62636ec;width:5.82em;aspect-ratio:1;border-radius:50%;transform:rotate(12deg)}
+.htRound strong{font-size:1.54em}.htRound small{font-size:.861em;font-weight:850}
+.htParts{gap:.614em}
+.htParts button{min-height:5.14em;gap:.764em;padding:.722em .89em}
+.htParts button>span .ic{font-size:1.669em;color:#9a5341;stroke-width:1.82}
+.htParts button div{flex:1}
+.htParts button b,.htParts button small{display:block}
+.htParts button small{font-size:.796em;font-weight:630;color:#946448;margin-top:.243em}
+.htParts button.found{background:#0c76480e;border-color:#19694f66;color:#095347}
+.htParts .found span .ic{color:#2d7263;stroke-width:1.847}
+@media (max-height:585px) and (min-aspect-ratio:6/5){
+ #layer.bazaar{font-size:clamp(10px,min(1.474vw,2.952vh),15px)}
+ .htPage{padding:.86em max(1.59em,env(safe-area-inset-right)) .86em max(1.59em,env(safe-area-inset-left))}
+ .htFolio{gap:.71em;width:min(78em,100%)}
+ .htMast{gap:1.14em}.htShipName{font-size:.783em}
+ .htMast nav button,.htCross{padding:.66em 1.353em}.htMast nav{padding:.264em}
+ .htTwo,.htRow{height:27em;gap:.814em}.htGuide{display:none}
+ .htCream{padding:1.21em 1.359em 1.23em;gap:.531em}
+ .htCardStub .htLabel{margin-top:.683em}.htCardStub h2,.htTaskIntro h2{font-size:1.779em;margin:.061em 0 .183em}
+ .htCommission{padding:.676em .469em}.htFolio p{font-size:1.066em;line-height:1.52}
+ .htAction,.htNeutral{padding:.676em .985em;min-height:2.922em}
+ .htBuy{gap:.446em}.htShopTitle{font-size:.901em;bottom:.587em;left:1.02em}.htShopData{padding:.531em 1.13em}
+ .htNumber{width:2.046em}.htSpeech,.htJournalText{padding:1em 1.43em}
+ .htJobs{gap:.441em}.htJobs button{min-height:2.695em}.htJobs .htStars{font-size:.89em}
+ .htPlaces,.htParts{gap:.336em}.htParts button{min-height:4.452em;padding:.56em .67em}
+ .htPlaces button{min-height:2.68em;padding:.32em .681em}
+ .htAngle{padding:.22em}.htDetail,.htClock,.htLedger{grid-template-columns:minmax(0,1.411fr) minmax(0,1fr)}
+}
+@media (max-height:364px) and (min-aspect-ratio:6/5){
+ .htFolio{gap:.328em}.htPage{padding-block:.35em}.htTwo,.htRow{height:26.583em}
+ .htCream{padding:1em 1.139em;gap:.388em}.htFolio p{font-size:.962em}.htAction b{font-size:1em}
+ .htToken>i{padding:.221em}.htCommission{padding:.462em 0}.htCommission button:last-child{padding-left:.417em}
+ .htJobs button,.htPlaces button,.htParts button{padding:.41em .568em;gap:.376em}.htJobs .htStars{font-size:.771em}
+}
+@media (max-aspect-ratio:6/5),(max-width:715px) and (orientation:portrait){
+ #layer.bazaar{font-size:clamp(11.3px,min(3.533vw,1.784vh),20px)}
+ .htPage{padding:max(1.1em,env(safe-area-inset-top)) 1.004em max(1em,env(safe-area-inset-bottom))}
+ .htFolio{width:min(44em,100%);gap:.82em}
+ .htMast{display:grid;grid-template-columns:1fr auto;gap:.762em}
+ .htMast nav{grid-column:1/3;grid-row:2;justify-content:space-between;gap:.11em;padding:.291em}
+ .htMast nav button{flex:auto;padding:.826em .741em;font-size:.932em}
+ .htShipName{font-size:.854em}.htCross{font-size:.884em}
+ .htTwo{height:auto;display:flex;flex-direction:column;gap:.832em}
+ .htGiant{height:min(41vh,23em);min-height:15em}
+ .htGateList{font-size:.781em;top:1.14em;left:1.4em}
+ .htVoyage{bottom:1.241em;left:1.39em;font-size:.819em}
+ .htFolio .htLabel{font-size:.784em}.htVoyage h2{font-size:2.3em}
+ .htCream{padding:1.24em 1.429em;gap:.847em}
+ .htCardStub .htLabel{display:none}.htCardStub h2{font-size:1.787em;margin:.27em 0 .213em}
+ .htFolio p{font-size:.963em;line-height:1.57}.htFolio p:empty{display:none}
+ .htCommission{padding:.739em 0}.htToken>i{padding:.348em}
+ .htBuy{gap:.563em}.htBuy>span{font-size:.81em}
+ .htAction,.htNeutral{min-height:3.15em;padding:.814em 1em}
+ .htGuide{display:none}
+ .htRow{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,1fr);height:min(75vh,46.833em);gap:.851em}
+ .htShopTitle{left:.867em;bottom:.818em;font-size:.916em}
+ .htShopTitle .htLabel{font-size:.775em}.htShopTitle strong{font-size:1.539em}.htShopData{font-size:.871em;gap:.471em;padding:.882em .841em}
+ .htShopData .ic:last-child{display:none}.htNumber{font-size:.866em}
+ .htWall,.htFilmBox{flex:auto;height:clamp(9.8em,23.61vh,18em)}
+ .htFilmBox{height:clamp(10.9em,25.72vh,19em)}
+ .htBlurb{bottom:1.12em;left:1.32em}.htBlurb h2{font-size:1.854em}
+ .htPair{bottom:.831em;right:.931em;font-size:.954em}
+ .htSpeech,.htJournalText{padding:.97em 1.296em;gap:.93em;min-height:auto}
+ .htSpeech>span,.htSpeech b{display:none}.htSpeech p{margin:0}
+ .htJobs button{min-height:2.946em}.htTaskIntro h2{font-size:1.662em}
+ .htCharges{gap:.66em}.htTaskIntro p,.htSpeech p,.htJournalText p{font-size:.928em}
+ .htJobs .htStars{font-size:.818em}
+ .htPlaces button{min-height:2.851em}
+ .htStops{gap:.57em}.htParts button{padding:.633em .835em;min-height:4.324em}
+ .htParts button>span .ic{font-size:1.474em}.htRound{font-size:.79em}
+ .htAction b{font-size:1.04em}
+ .htAngle{padding:.387em}.htPrint{font-size:.873em;padding:.833em .861em;gap:.47em}
+}
+@media (max-aspect-ratio:6/5) and (max-height:709px){
+ .htFolio,.htTwo,.htCream{gap:.595em}.htWall{height:18vh}.htFilmBox{height:19.7vh}
+ .htPage{padding-block:.781em}.htGiant{height:32vh}
+ .htJobs button,.htPlaces button{min-height:2.591em}.htTaskIntro h2{font-size:1.37em}
+ .htFolio p{font-size:.906em}.htMast{gap:.522em}.htBuy{gap:.442em}
+}
+@media (prefers-reduced-motion:reduce){.htShop:is(:hover,.here) img{transform:none}}
+.htBell .mht3 .ic{color:#ad6518;fill:#ffca44}
+.htBell .mht2 .ic{color:#415879;fill:#c5cddb}
+.htBell .mht1 .ic{color:#823626;fill:#e48560}
+.htMast nav button{white-space:nowrap}
+@media(min-aspect-ratio:6/5) and (max-aspect-ratio:3/2),(orientation:landscape) and (max-width:830px){
+ .htMast{gap:.76em}.htMast nav button{padding-inline:1.03em}
+}
+@media(max-aspect-ratio:6/5),(max-width:715px) and (orientation:portrait){
+ .htMast nav button{padding-inline:.433em;font-size:.898em}
+ .htBell .htJournalText p{font-size:.925em}
+}
+@media(max-width:389px) and (orientation:portrait){
+ .htMast nav button{padding-inline:.25em;font-size:.863em}
+ .htBell .htPlaces button{gap:.331em;padding-inline:.393em}
+}
+@media(max-width:632px) and (orientation:landscape){
+ .htMast nav button{font-size:.9em;padding-inline:.656em}
+ .htMast{gap:.47em}.htMast .htCross span{display:none}
+ .htBell .htPlaces button{gap:.326em;padding-inline:.318em}
+}
+.onRose #hud :is(#combo,#strings){display:none!important}
+.deckView #hud :is(#area,#splash,#destinations,#prizes,#keys,#scanMarks,#nowPlaying,#rideType,#watch,#dialPod,#mapPod){display:none!important}
+.deckView #hud #interact{font-size:.91em}
+.deckView.hand #phone :is(#pe,#pq,#pb,#pc,#pshift,#pbow,#pr,#pw,#ps){display:none!important}

@@ -1,0 +1,138 @@
+#layer.rings{isolation:isolate;display:grid;place-items:center;overflow:hidden;touch-action:auto;color:#fff7f0;background:radial-gradient(ellipse at 4% 39%,#262456 0,transparent 56%),radial-gradient(ellipse at 78% 112%,#2f2454,transparent 53%),#0c1027;font-size:clamp(12px,min(1.3vw,1.92vh),20px);padding:0}
+#layer.rings:before,#layer.rings:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1}
+#layer.rings:before{opacity:.76;background:radial-gradient(1px 1px at 24% 26%,#fff 41%,transparent) 0 0/94px 102px,radial-gradient(1px 1px at 72% 44%,#ffcdeb92 50%,transparent) 0 0/56px 61px,radial-gradient(2px 2px at 31% 79%,#ffedbcc4 28%,transparent) 0 0/213px 337px}
+#layer.rings:after{inset:-45% 12% 4% 10%;border-radius:50%;border:1px solid #b4c3ff14;box-shadow:0 0 0 6em #2f235b13,0 0 0 6.06em #c7ebfe14,0 0 0 14em #31245912,0 0 0 14.06em #c7ebfe0e;transform:rotate(-23deg)}
+.starFolios{display:grid;grid-template-columns:minmax(0,1.57fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:1.32em 1.78em;width:min(93.4vw,84em);max-height:94vh;padding:.46em .6em;overflow:auto;touch-action:pan-y;overscroll-behavior:contain;scrollbar-width:thin;font-weight:650;letter-spacing:.018em;line-height:1.42}
+.starFolios :is(h2,h1,p){margin:0}
+.starFolios>header,.orTitle,.orInk>div,.orDone,.ringMeta,.ringPicture span,.ringArrows,.ringDetail,.ringStats>*,.orbitGlyphs,.ringView>footer,.ringNav nav,.ringNav nav button,.ringChoice,.ringChoice em,.ringNav>aside,.ringNav>aside>*,.ringFeet{display:flex;align-items:center}
+.starFolios>header,.ringFeet{grid-column:1/-1}
+.starFolios>header{gap:1.73em}
+.starFolios .round{width:2.72em;height:2.72em;font-size:1em;flex:none}
+.orTitle{gap:.97em;white-space:nowrap}
+.orTitle h1{font-size:2.03em;font-weight:900;letter-spacing:.06em;line-height:1.16}
+.orTitle small{color:var(--aurora);font-size:.764em;letter-spacing:.12em}
+.orTitle>i{font-size:1.38em;position:relative;display:grid;place-items:center;width:2.55em;height:2.55em;border-radius:50%;background:#110d288e;border:1px dashed var(--aurora);color:var(--aurora)}
+.orTitle>i:before{content:'';position:absolute;inset:35% -19%;border:1px solid currentColor;border-radius:50%;transform:rotate(-32deg)}
+.orInk{margin-left:auto;min-width:27em}
+.orInk>div:first-child{justify-content:space-between;gap:2em;font-size:.897em}
+.orInk b{color:#ffe27e;font-variant-numeric:tabular-nums}
+.orInk span{opacity:.77}
+.orInk>div+div{margin-top:.56em;gap:.287em}
+.orInk i{display:block;flex:1;transform:skewX(-24deg);background:#f5ffff26;height:.44em}
+.orInk i.complete{background:#ffe27e}
+.orInk i.current{outline:1px solid var(--aurora);outline-offset:2px}
+.orDone{color:var(--gold);white-space:nowrap;justify-content:center;border:1px solid #ffd26352;background:#ffbb270d;font-size:.985em;font-variant-numeric:tabular-nums;border-radius:1.55em;padding:.51em 1.05em}
+.ringView{min-width:0;display:grid;grid-template-rows:1fr auto auto;background:linear-gradient(101deg,#191d3ede,#191c38fa);overflow:hidden;border:1px solid #fff3;border-radius:1.41em;box-shadow:0 1em 3em #080a1a5a}
+.ringPicture{min-height:17.6em;height:min(43vh,27em);isolation:isolate;position:relative;overflow:hidden;background:#181a35;touch-action:pan-y}
+.ringPicture>img,.ringPicture:after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-1;pointer-events:none}
+.ringPicture:after{content:'';background:linear-gradient(178deg,#0a113aa9,transparent 36%,transparent 54%,#101223d1 89%,#10132bdd)}
+.ringMeta,.ringPostal,.ringArrows{position:absolute;left:1.46em;right:1.46em;text-shadow:0 .1em .31em #121331a8}
+.ringMeta{top:1.16em;gap:1em}
+.ringMeta>strong{font:900 italic 3.39em/.99 var(--digits);letter-spacing:-.025em;color:var(--gold)}
+.ringMeta label{font-size:.742em;letter-spacing:.17em}
+.ringMeta h2{font-size:1.8em;line-height:1.24}
+.ringMeta em{font:inherit;font-size:.845em;margin-left:auto;align-self:start;white-space:nowrap;border-radius:2em;padding:.35em .84em;background:#171331ac;border:1px solid #fff4}
+.ringOwn .ringMeta em{background:#2a2449d9;color:#ffe099;border-color:#ffdd9e99}
+.ringPostal{bottom:1.15em}
+.ringPostal span{font-size:.869em;gap:.46em;color:var(--gold)}
+.ringPostal p{font-weight:620;margin-top:.46em;font-size:1em}
+.ringArrows{justify-content:space-between;top:50%;translate:0 -50%;left:.85em;right:.85em}
+.ringArrows .round{font-size:.885em}
+.ringDetail{padding:1.06em 1.36em .93em;display:grid;grid-template-columns:auto 1fr;gap:.74em 1em}
+.ringStats{display:contents}
+.ringStats>*{font-weight:730;gap:.41em;font-size:.91em;font-variant-numeric:tabular-nums}
+.ringStats>span{color:var(--gold);justify-self:end}
+.ringStats>b .ic{color:var(--aurora)}
+.orbitGlyphs{gap:.38em;padding:.71em 0;border-block:1px solid #ffffff17}
+.orbitGlyphs i,.orbitGlyphs b,.orbitGlyphs em{display:grid;place-items:center;border-radius:50%;width:1.54em;height:1.54em;color:var(--star);background:#0d122d;border:1px solid currentColor;font-size:.98em;font-style:normal;font-weight:820}
+.orbitGlyphs b{color:var(--gold)}
+.orbitGlyphs em{border:none;color:#909fc3;background:none}
+.ringDirections{justify-self:end;text-align:right}
+.ringDirections strong{font-size:.895em;color:var(--aurora)}
+.ringDirections p{font-size:.821em;opacity:.8;margin-top:.33em;line-height:1.52}
+.ringView>footer{gap:.76em;padding:.12em 1.28em 1.24em}
+.ringView>footer .btn{height:3em;font-size:1em;min-height:0;flex:1;justify-content:center;gap:.34em;white-space:nowrap}
+.ringView>footer .main{flex:1.35}
+.ringNav{display:grid;min-width:0;gap:1em;grid-template-rows:auto 1fr auto}
+.ringNav nav{gap:.51em}
+.ringNav nav button{flex:1;justify-content:center;gap:.52em;padding:.81em .25em;font-weight:800;background:#b7b1ee0d;border:1px solid #b7b1ee33;border-radius:.82em;font-size:.985em;white-space:nowrap}
+.ringNav nav i{font:800 italic .78em var(--digits);opacity:.7}
+.ringNav nav button:is(.active,:hover,:focus-visible){color:#0d132e;background:var(--aurora);border-color:var(--aurora)}
+.ringChapters{display:grid;gap:.74em;grid-template-rows:repeat(4,1fr)}
+.ringChoice{gap:1em;text-align:left;padding:.71em .93em .71em .67em;min-height:5.23em;background:linear-gradient(112deg,#242747f0,#191b3bcd);border-radius:1em;border:1px solid #ffffff1c;position:relative}
+.ringChoice.selected,.ringChoice:hover{border-color:var(--aurora);background:linear-gradient(113deg,#272d54,#2c2d4f)}
+.ringChoice.selected:before{content:'';position:absolute;right:calc(100% - .2em);width:.36em;top:21%;height:58%;background:var(--aurora);border-radius:.56em;box-shadow:0 0 1em var(--aurora)}
+.ringChoice img{width:29%;height:100%;min-height:3.65em;max-height:6em;object-fit:cover;border-radius:.61em}
+.ringChoice>b{font:900 italic 1.259em var(--digits);color:#a5afcf}
+.ringChoice strong{display:block;font-weight:850;font-size:1.093em;line-height:1.38}
+.ringChoice small{display:block;color:#c4cbdf;font-size:.86em;margin-top:.39em;line-height:1.19}
+.ringChoice em{margin-left:auto;font-style:normal;font-size:.884em;gap:.25em;white-space:nowrap;color:#bac7e3}
+.ringChoice.selected :is(strong,b,em){color:var(--aurora)}
+.ringChoice em.got{color:#ffdf8c;font-size:.845em}
+.ringNav>aside{justify-content:space-between;font-size:.856em;color:#e2deffab;line-height:1.51}
+.ringNav>aside>*{gap:.56em}
+.ringNav>aside button{color:#7effde;padding:.12em .34em}
+.ringFeet{justify-content:center;font-size:.838em;opacity:.71;color:#d9deff;gap:1em}
+@media (orientation:landscape) and (max-height:620px),(orientation:landscape) and (max-width:921px){
+ #layer.rings{font-size:clamp(9.5px,min(1.478vw,2.36vh),13px)}
+ .starFolios{gap:.868em 1em;width:95.5vw;max-height:96vh;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr)}
+ .ringNav{gap:.67em}
+ .ringChapters{gap:.56em}
+ .ringChoice{min-height:4.14em;gap:.64em;padding:.48em .73em}
+ .ringChoice img{min-height:3.05em;height:4.22em}
+ .ringNav nav button{padding:.57em .22em}
+ .ringPicture{min-height:12.41em;height:min(44.19vh,24em)}
+ .ringDetail{padding:.63em 1em;gap:.53em}
+ .ringView>footer{padding:.06em 1em .88em}
+ .ringDirections p,.ringFeet{display:none}
+ .ringStats>*{font-size:1em}
+ .orbitGlyphs{gap:.251em;border-block:none;padding:0}
+ .orbitGlyphs i{font-size:.89em}
+ .ringChoice em{font-size:.82em}
+}
+@media (max-aspect-ratio:1/1){
+ #layer.rings{font-size:clamp(11px,min(3.34vw,1.63vh),16px)}
+ .starFolios{grid-template-columns:1fr;width:min(95vw,47em);max-height:97vh;display:flex;flex-direction:column;gap:1em;padding:.7em .59em}
+ .starFolios>*{flex-shrink:0}
+ .starFolios>header{gap:1em;flex-wrap:wrap}
+ .orTitle h1{font-size:1.64em}
+ .orTitle small{font-size:.743em}
+ .orDone{margin-left:auto}
+ .orInk{min-width:0;width:100%;order:5}
+ .orInk>div:first-child{font-size:.896em}
+ .ringPicture{height:clamp(14em,46.3vw,23em);min-height:0}
+ .ringMeta,.ringPostal{left:.92em;right:.92em}
+ .ringPostal{bottom:.88em}
+ .ringMeta{top:.67em}
+ .ringMeta h2{font-size:1.47em}
+ .ringMeta>strong{font-size:2.89em}
+ .ringArrows .round{font-size:1.07em}
+ .ringPostal p{font-size:.938em}
+ .ringDetail{padding:.88em .94em .58em;gap:.63em .33em}
+ .orbitGlyphs{gap:.164em;font-size:.833em;justify-content:center}
+ .ringDetail:has(.orbitGlyphs i:nth-child(8)){grid-template-columns:auto auto}
+ .ringDetail:has(.orbitGlyphs i:nth-child(8)) .orbitGlyphs{grid-column:1/-1}
+ .ringDetail:has(.orbitGlyphs i:nth-child(8)) .ringDirections{grid-column:1/-1;justify-self:center}
+ .ringDirections strong{font-size:.856em}
+ .ringDirections p{display:none}
+ .ringView>footer{padding:.41em .81em .85em}
+ .ringView>footer .btn{height:3.18em;font-size:1.086em}
+ .ringNav{gap:.83em}
+ .ringChapters{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:.676em}
+ .ringChoice{gap:.68em;min-height:5em;padding:.53em .44em}
+ .ringChoice img{width:32%;min-height:3.86em}
+ .ringChoice>b{position:absolute;font-size:.88em;top:.36em;left:.35em;padding:.07em .43em;color:white!important;background:#0d1738d1;border-radius:.31em}
+ .ringChoice.selected:before,.ringChoice em{display:none}
+ .ringChoice em.got{display:flex;position:absolute;bottom:.52em;left:1.18em;text-shadow:0 1px 3px #141926;font-size:.73em}
+ .ringChoice em.got svg{display:none}
+ .ringChoice strong{font-size:1em}
+ .ringChoice small{font-size:.87em}
+ .ringNav nav button{padding:.88em .67em}
+ .ringNav>aside{font-size:1em}
+ .ringFeet{display:none}
+}
+@media(max-width:363px),(max-height:350px) and (orientation:landscape){
+ .orTitle>i,.orInk span,.ringNav nav i,.ringChoice em{display:none}
+ .ringDirections{grid-column:1/-1;justify-self:start}
+ .ringDetail .orbitGlyphs{grid-column:1/-1}
+}

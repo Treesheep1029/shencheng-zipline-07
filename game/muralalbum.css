@@ -1,0 +1,128 @@
+#layer.paint{
+ --tok:#111b37;--cot:#fff6dc;--signal:#e73b2b;--tone:#78faec;--lug:clamp(14px,4.7vw,110px);
+ --outline:1px solid #fffffc46;
+ display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;align-items:stretch;justify-items:stretch;
+ padding:max(2.677vh,env(safe-area-inset-top)) var(--lug) max(2.133vh,env(safe-area-inset-bottom));gap:1.47vh;
+ background:linear-gradient(#08142bed,transparent 22%,transparent 59%,#0e112bdb 80%,#0e112bfd),linear-gradient(100deg,#06112c18,transparent 39%,#1417368a);
+ backdrop-filter:none;-webkit-backdrop-filter:none;overflow:hidden;
+ font-size:clamp(12px,min(1.235vw,2.233vh),27px);color:var(--cot);isolation:isolate
+}
+#layer.paint[data-set="1"]{--tone:#ffad7b}
+#layer.paint[data-set="2"]{--tone:#ffdb69}
+.iaMast,.iaMast>b,.iaMast>strong,.iaScene,.iaExposure,.iaOptions,.iaOptions button,.iaFoot,#iaBase,#iaLocation,#iaLocation span,#iaPattern,#iaPattern>div,#iaNotes{display:flex;align-items:center}
+.iaMast{gap:1.13em;text-shadow:0 .12em .45em #0614398c}
+.iaMast>b{gap:.48em;font-size:1.625em;letter-spacing:.05em}
+.iaMast>b .ic,.iaMast>strong .ic{color:var(--tone)}
+.iaMast>span{border-left:var(--outline);padding-left:1.06em;letter-spacing:.271em}
+.iaMast>strong{margin-left:auto;gap:.56em;font-family:var(--digits);font-size:.96em}
+.iaMast .inkClose{height:2.69em;width:2.69em;color:var(--cot);background:#121331ad;border:var(--outline)}
+.iaBody{display:grid;grid-template-columns:minmax(0,1.278fr) minmax(0,1fr);gap:1.57vw;min-height:0}
+.iaScene{flex-direction:column;gap:1.179vh;min-height:0}
+#iaFrame{min-height:0;flex:1;width:100%;cursor:grab;touch-action:none}
+.iaExposure{padding:.22em;gap:.13em;background:#0f1736de;border:var(--outline);border-radius:2.014em}
+.inkPlate{border-radius:2em;padding:.483em 1.32em .509em;color:#eeeefb;font-size:.886em;font-weight:700;letter-spacing:.033em}
+.inkPlate.chosen{background:var(--tone);color:var(--tok)}
+.inkPlate:hover:not(.chosen){background:#ffffff1f}
+.iaTicket{align-self:center;justify-self:center;display:flex;justify-content:center;flex-direction:column;position:relative;width:100%;max-width:min(36em,40vw);
+ box-shadow:.44em .44em 0 var(--signal),.54em .55em 0 var(--cot),0 .86em 3.75em #07122d69;
+ color:var(--tok);background-color:var(--cot);background-image:radial-gradient(#7d352a12 .79px,transparent 1px);background-size:5px 5px;
+ max-height:99%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.iaPrint{padding:1.32em 1.678em 1em}
+#iaBase{justify-content:space-between;gap:1em;border-bottom:.166em solid var(--tok);padding-bottom:.44em;font-size:.94em;letter-spacing:.063em}
+#iaBase>b{font-family:var(--digits);font-size:1em;color:var(--signal)}
+#iaName{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-size:2.784em;font-weight:900;line-height:1.14;margin:.312em 0 .229em;letter-spacing:.044em}
+#iaLocation{gap:1.26em;font-size:.931em;font-weight:770;color:#723228}
+#iaLocation span{gap:.31em}
+#iaLetter{font-size:1.056em;margin:.72em 0 .84em;line-height:1.565;font-weight:570;min-height:3.13em}
+#iaPattern{gap:.714em;border-top:1px dashed #55404488;border-bottom:1px dashed #55404488;justify-content:space-between;padding:.753em 0}
+#iaPattern>div{gap:.27em;font-size:.91em}
+#iaPattern em{font-size:.912em;font-style:normal;font-weight:800;margin-right:.166em}
+#iaPattern b{font-size:1.046em;line-height:1.506;text-align:center;display:inline-block;color:var(--cot);width:1.328em;background:var(--tok);font-family:system-ui,sans-serif}
+#iaPattern b.iaU{background:#c32824}
+#iaPattern b.iaD{background:#117673}
+#iaPattern b.ia0{font-size:.69em;line-height:2.28;width:2.022em}
+#iaNotes{padding-top:.883em;font-size:.893em;gap:.424em;font-weight:740}
+#iaNotes .ic{color:var(--signal)}
+.iaOptions{gap:.525em;padding:.185em 1.69em 1.262em}
+.iaOptions button{justify-content:center;gap:.51em;border-radius:.285em;padding:.843em .953em;line-height:1.12;font-weight:790;white-space:nowrap}
+.iaPhoto{border:1.6px solid var(--tok);min-width:7.1em}
+.iaPlay{background:var(--tok);color:var(--cot);border:1.6px solid var(--tok);flex:1}
+.iaOptions button:is(:hover,:focus-visible){background:#d83423;border-color:#d83423;color:white}
+.iaIndex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.731vw;max-width:min(93vw,163vh);width:100%;justify-self:center;align-self:end}
+.iaIndex>div>b{display:block;color:var(--cot);letter-spacing:.129em;font-size:.842em;margin-bottom:.602em;text-shadow:0 .097em .312em #051a48}
+.iaTiles{display:grid;grid-template-columns:repeat(4,1fr);gap:min(.65em,1.24vh)}
+.inkTile{aspect-ratio:1;position:relative;display:block;padding:0;margin:0;isolation:isolate;min-width:0;color:white;outline:1px solid #fff8;border-radius:.251em;transition:transform .217s}
+.inkTile i{position:absolute;inset:0;background-image:var(--sheet);background-size:200% 200%;background-position:var(--px) var(--py);z-index:-1;filter:saturate(.46) brightness(.673)}
+.inkTile.chosen{outline:3px solid var(--tone);transform:translateY(-.162em)}
+.inkTile:hover i,.inkTile.hung i,.inkTile.chosen i{filter:none}
+.inkTile>span,.inkTile>b{position:absolute;display:grid;place-items:center}
+.inkTile>span{bottom:0;left:0;padding:.12em .483em;background:#0e142fec;font:820 .866em var(--digits);border-radius:0 .235em 0 0}
+.inkTile.chosen>span{color:var(--tok);background:var(--tone)}
+.inkTile>b{top:0;right:0;color:#ffdc66;width:1.63em;height:1.63em;background:#0c1935eb;border-radius:0 0 0 .44em}
+.iaFoot{justify-content:space-between;gap:1em;color:#cad3e9;font-weight:610;font-size:.819em;letter-spacing:.036em;line-height:1.382;border-top:var(--outline);padding-top:.688em}
+.iaFoot b{color:var(--tone)}
+@media(min-aspect-ratio:19/10){
+ #layer.paint{font-size:clamp(10px,2.28vh,29px)}
+ .iaTicket{max-width:39em}
+ .iaPrint{padding:.91em 1.45em .918em}
+ #iaLetter{margin:.523em 0}
+ .iaOptions{padding:0 1.45em 1.07em}
+ .iaIndex{max-width:156vh}
+}
+@media(max-aspect-ratio:137/100){
+ #layer.paint{--lug:3vw}
+ .iaBody{grid-template-columns:1.023fr 1fr}
+ .iaTicket{max-width:45vw}
+ #iaPattern{gap:.22em;font-size:.87em}
+}
+@media(max-aspect-ratio:11/10){
+ #layer.paint{--lug:4vw;gap:1.32vh;font-size:clamp(11.92px,min(3.09vw,1.841vh),25px)}
+ .iaBody{grid-template-rows:minmax(0,1fr) auto;grid-template-columns:1fr;gap:1.83vh}
+ .iaTicket{max-width:min(91vw,44em);max-height:none;box-shadow:.312em .311em 0 var(--signal),.387em .387em 0 var(--cot)}
+ .iaMast>span{display:none}
+ .iaMast{gap:.694em}
+ .iaMast>b{font-size:1.36em}
+ .iaPrint{padding:.91em 1.176em .776em}
+ #iaName{font-size:2.07em;letter-spacing:.024em;margin:.234em 0 .168em}
+ #iaBase{font-size:.84em;padding-bottom:.292em}
+ #iaLocation{font-size:.856em;position:absolute;right:1.34em;top:4.091em;gap:.674em}
+ #iaLocation span:first-child{display:none}
+ #iaPattern{gap:.35em;font-size:.854em;padding:.424em 0}
+ #iaPattern>div{gap:.123em}
+ #iaLetter{font-size:.969em;line-height:1.44;margin:.364em 0;min-height:2.87em}
+ #iaNotes{font-size:.84em;padding-top:.613em}
+ .iaOptions{padding:0 1.16em .894em}
+ .iaOptions button{padding:.847em .67em}
+ .iaIndex{gap:.781em}
+ .iaIndex>div>b{font-size:.771em;letter-spacing:0;margin-bottom:.441em}
+ .iaTiles{grid-template-columns:repeat(2,1fr);gap:.425em}
+ .inkTile{aspect-ratio:auto;height:clamp(32px,min(10.5vw,6.312vh),82px)}
+ .inkTile i{background-size:200% auto}
+ .inkTile>span{font-size:.743em;padding:.04em .254em}
+ .inkTile>b{height:1.36em;width:1.36em}
+ .iaFoot{justify-content:center;padding:.16em 0;border:0}
+ .iaFoot>span{display:none}
+ .iaExposure{font-size:.91em}
+}
+@media(max-height:640px) and (max-aspect-ratio:11/10){
+ .iaFoot,#iaLetter{display:none}
+ #iaPattern{margin-top:.47em}
+ .iaIndex .inkTile{height:5.84vh}
+}
+@media(max-height:530px) and (min-aspect-ratio:11/10){
+ #layer.paint{gap:1.01vh;--lug:3.76vw;font-size:clamp(9.63px,min(1.574vw,2.74vh),15px)}
+ .iaMast{font-size:.91em}
+ .iaFoot,.iaIndex>div>b{display:none}
+ .iaTicket{max-width:42vw;justify-content:flex-start}
+ .iaBody{grid-template-columns:1fr 1.116fr}
+ .iaIndex{max-width:181vh}
+ .iaPrint{padding:.699em 1.281em}
+ #iaPattern{font-size:.84em;padding:.336em 0}
+ #iaName{font-size:2.024em;margin:.274em 0}
+ #iaLetter{font-size:1em;line-height:1.442;margin:.421em 0;min-height:2.874em}
+ #iaNotes{padding-top:.46em}
+ .iaOptions{padding:0 1.28em .776em}
+ .iaOptions button{padding:.824em .71em}
+ .iaScene{gap:.618em}
+ .inkPlate{font-size:.99em}
+}

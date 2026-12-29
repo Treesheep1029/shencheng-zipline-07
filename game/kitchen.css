@@ -1,0 +1,249 @@
+.bigFace .portrait.lit{object-fit:cover;object-position:50% 24%;width:100%;height:100%}
+.supper{--cream:#fff0c9;--olive:#25463f;--chili:#ae3424;--umber:#542b22;--cue:#ffc35d;--buff:#f0d4a5;--serif:"Songti SC","STSong","SimSun",serif;--digits2:var(--digits);font-size:clamp(12px,min(1.179vw,2.187vh),19px);letter-spacing:.015em;font-weight:580}
+.cookVeil,#kitchenPause{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(130deg,#1e0c17ae,#3b17126b);backdrop-filter:blur(6px)}
+.panCard{background-color:#fff0cc;background-image:repeating-linear-gradient(-5deg,transparent 0 2px,#d2aa7716 2px 3px);max-height:calc(100dvh - 2 * var(--nightTop));width:min(47em,93vw);overflow:auto;overscroll-behavior:contain;touch-action:pan-y;color:var(--umber);box-shadow:0 6px 42px #1e0c1764,0 .36em 0 #803020,0 .51em 0 #b25d3d;border-top:.461em solid var(--chili);border-radius:.531em;padding:1.91em 2.07em 1.54em}
+.panTitle,.panFoot,.orderHelp,.orderHelp>div,.shiftBlock div,.shiftBlock b,.shiftBlock footer,.mealStats,.mealStats span,.orderTotal,.cookMsg footer,.newMeal,.cookQuiet,.shiftTop,.shiftLabel,.shiftLabel i,.cookHud,.cookHud>div,.panRight,.mealTile b,.mealAction label,.choiceTray,.mealSeason,.finishBox,.traySpin,.recipeHead,.recipeHead nav,.noteDish,.recipeHead nav button{display:flex;align-items:center}
+.panTitle,.panFoot,.shiftBlock div,.shiftBlock footer,.mealStats,.cookMsg footer,.shiftTop,.mealTile b,.recipeHead,.noteDish{justify-content:space-between}
+.panTitle{gap:1.5em}
+.panTitle span{display:inline-flex;align-items:center;gap:.58em;color:#a63529;font-size:.937em;font-weight:830;letter-spacing:.081em}
+.panTitle span .ic{font-size:1.413em;vertical-align:middle}
+.panTitle h2{font:900 2.497em/1.07 var(--serif);margin-top:.234em;color:#581f18}
+.panTitle .round,.panTitle .round svg{color:#793a27}
+.panTitle .round{border-color:#7a301d54;background:#6c311709}
+.panTitle .round:hover{background:#f6c581}
+.orderHelp{gap:.973em;margin:1.43em 0 1.25em;padding:1.057em 0;border-block:1px dashed #94442d88;justify-content:space-between}
+.orderHelp>div{gap:.768em}
+.orderHelp span{font-size:.842em;line-height:1.558;color:#714838}
+.orderHelp b{display:block;font-size:1.28em;font-weight:850;color:var(--umber);margin-bottom:.1em}
+.orderHelp em{font:800 1.29em/1 var(--digits);width:1.919em;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;color:var(--cream);background:var(--chili)}
+.shiftGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.164em}
+.shiftBlock{padding:1.251em 1.12em 1.13em;border:1px solid #aa5b3687;border-radius:.632em;box-shadow:0 .234em 0 #ae543838;color:#5d2c18;background:linear-gradient(132deg,#fff9e1,#fce1b1);text-align:left;transition:background .14s ease}
+.shiftBlock b{gap:.484em;font-size:1.366em;font-weight:880}
+.shiftBlock b kbd{color:#803a28;border:1px solid #cb967d;background:#f8dbab;font-size:.609em;box-shadow:0 .13em 0 #ab7156}
+.shiftBlock i{font-size:.784em;letter-spacing:.118em;color:var(--chili);font-weight:810;border-radius:.23em;padding:.2em .53em;border:1.34px solid currentColor;rotate:-3deg}
+.shiftBlock p{font-size:.97em;line-height:1.58;margin:.688em 0 1.45em}
+.shiftBlock footer{font-size:.881em}
+.shiftBlock footer strong{color:#166951}
+.shiftBlock:hover,.shiftBlock:focus-visible{background:#ffecca;box-shadow:0 .201em 0 #c44629,inset 0 0 0 .17em #c44629}
+.panFoot{margin-top:1.49em;gap:1.382em;align-items:center}
+.panFoot span{font-size:.809em;color:#705142;letter-spacing:.037em}
+.cookQuiet,.newMeal{gap:.46em;padding:.702em 1.07em;border-radius:1.507em;font-weight:850;color:#154e42;background:#30825917}
+.cookQuiet:hover,.newMeal:hover{background:#30745c31}
+.cookMsg{max-width:37.91em}
+.cookMsg p{font-size:1.121em;line-height:1.86;margin:1.42em 0}
+.cookMsg footer{justify-content:flex-start;gap:.626em;flex-wrap:wrap;margin-top:1.615em}
+.supper .btn{min-height:2.934em;font-size:1.038em;gap:1.38em;background:#eac898;color:#4e2014;padding:0 1.03em}
+.supper .btn.main{background:var(--chili);color:white}
+.supper .btn:hover{background:#dd572f;color:white}
+.orderTotal{gap:1em;margin:1.636em 0 .751em;font-weight:770}
+.orderTotal b{font:900 2.02em var(--digits);color:#b33521}
+.orderTotal em{color:var(--olive);margin-left:auto}
+.mealStats{margin:.674em 0;padding:.931em .104em;gap:.624em;border-block:1px solid #90502842}
+.mealStats span{gap:.662em;font-size:.925em}
+.mealStats b{font:850 1.38em var(--digits);color:#703122}
+.newMeal{margin-top:1.424em;border-radius:.268em;width:100%;justify-content:space-between}
+#kitchenRun{position:absolute;inset:0;background:linear-gradient(0deg,#210e14ef 0,#35151946 24%,transparent 39% 63%,#461a1751 76%,#220f18db);touch-action:none}
+.shiftTop{position:absolute;top:max(3.551vh,11px,env(safe-area-inset-top));left:var(--nightEdge);right:var(--nightEdge);line-height:1.17;text-shadow:0 2px 4px #1a0d16a3}
+.shiftLabel{gap:.759em;letter-spacing:.097em}
+.shiftLabel i{width:2.752em;height:2.752em;justify-content:center;border-radius:.579em;color:var(--cream);background:#c24423;border:1px solid #ffa765}
+.shiftLabel i .ic{font-size:1.924em}
+.shiftLabel b{font-size:1.33em;font-weight:870}
+.shiftLabel small{display:block;margin-top:.236em;font-size:.843em;color:var(--cream);font-weight:690;letter-spacing:.227em}
+.cookHud{position:absolute;left:50%;translate:-50% 0;gap:2em;padding:.688em 1.57em;border-radius:1em;background:#210f1bc9;border:1px solid #ffb78836}
+.cookHud>div,.panRight{gap:.68em}
+.cookHud small{font-size:.937em;color:#f3d1b4}
+.cookHud b,.panRight b{font:850 1.47em var(--digits);font-variant-numeric:tabular-nums}
+.cookHud .orange,.panRight b.rush{color:#ff916b}
+.panRight b{color:#ffeb93}
+.panRight .round{margin-left:.646em;background:#210d1eaf}
+#panSlots{position:absolute;display:grid;grid-template-columns:repeat(var(--lanes),minmax(0,1fr));inset:0;top:14%;bottom:18.7%;left:50%;translate:-50% 0}
+.stationTap{position:relative;isolation:isolate;padding:0;touch-action:none;cursor:pointer;font-weight:830;border:0;border-radius:.503em}
+.stationTap:disabled{opacity:1}
+.stationTap.empty{visibility:hidden}
+.mealTile{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(15.253em,91%);display:grid;grid-template-columns:1fr auto;gap:.425em .814em;align-items:center;text-align:left;padding:.589em 1em .869em;border-radius:.31em .31em .14em .14em;background:var(--cream);color:var(--umber);border-top:.38em solid var(--foodHue);box-shadow:0 .3em .86em #41141355;font-size:1.073em;transition:transform .15s}
+.mealTile:after{content:"";position:absolute;height:6px;left:0;right:0;bottom:-5px;background:linear-gradient(135deg,var(--cream) 50%,transparent 51%) 0 0/10px 6px repeat-x,linear-gradient(-135deg,var(--cream) 50%,transparent 51%) 0 0/10px 6px repeat-x}
+.mealTile b{grid-column:1/-1;padding-bottom:.429em;border-bottom:1px dashed #93674f7c}
+.mealTile em{color:#963720;font:850 .939em var(--digits)}
+.ticketPerson{font-size:.803em}
+.flavor{font-weight:900;font-size:1.197em;white-space:nowrap}
+.sideReq{padding:.238em .51em;border-radius:.348em;white-space:nowrap;color:#fdfcf2;background:#27684c;font-size:.893em}
+.mealAction{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(16.629em,94%)}
+.mealAction label,.mealSeason{gap:.652em;justify-content:center;cursor:pointer}
+.mealAction label{height:2.885em;border-radius:2em;padding:0 .85em;font-size:1.236em;color:var(--cream);border:1px solid #ffcd8f;background:#632823ed;box-shadow:0 .276em 0 #3f1414}
+.mealAction kbd,.mealSeason kbd{color:#fceed5;background:#27102077;border:1px solid #ffffff47;font-size:.72em}
+.heatBar{height:.927em;padding:0 .153em;border-radius:.45em;position:relative;margin:0 0 .826em;background:#311927e3;outline:1px solid #fff4db86}
+.heatBar i,.heatBar b,.heatBar span{position:absolute;height:100%;top:0}
+.heatBar i{background:#f5a831;left:57.44%;width:21.72%}
+.heatBar b{background:#fff8a6;left:63.75%;width:10.51%}
+.heatBar span{width:.276em;background:white;outline:1px solid #331115a6;box-shadow:0 0 6px #fff;border-radius:1em;height:161%;top:-30.5%;transform:translateX(-50%)}
+.puff{display:block;min-height:1.4em;font-size:1.229em;font-weight:875;text-shadow:0 .14em .19em #331320,0 0 .44em #311016;margin-bottom:.387em}
+.pLate .heatBar{background:#812223}
+.pLate .puff,.ruined .puff{color:#ff9477}
+.inTime .puff,.delivered:not(.ruined) .puff{color:#ffeca2}
+.inTime label,.stationTap:not(.onJob):not(:disabled):hover label{color:var(--umber);background:#ffc44f;border-color:#fff9ad;box-shadow:0 0 21px #ffa53fb3,0 .28em 0 #b4551c}
+.justRight label{background:#fff2ab}
+.readyDish label{color:#173f3c;background:#83f5cc}
+.readyDish .mealTile{outline:.215em solid #a4f2b4}
+.delivered .mealTile{opacity:.64}
+.finishBox{position:absolute;left:50%;transform:translateX(-50%);bottom:max(3.842vh,11px,env(safe-area-inset-bottom));gap:1.721em;min-height:3.257em;justify-content:center;max-width:96vw;text-align:center;white-space:nowrap}
+#seasonHelp{letter-spacing:.055em;font-size:1.011em;background:#301421bf;padding:.669em 1.267em;border-radius:.443em}
+.choiceTray{gap:.844em}
+.mealSeason{min-height:3.356em;font-size:1.157em;background:var(--cream);border-radius:.443em;color:#70291c;font-weight:840;width:7.91em}
+.mealSeason kbd{color:#fff1d4;background:#6f3d34c9}
+.mealSeason:disabled{opacity:.434;background:#392023dc;color:#ffd8b1;border:1px solid #ffdb9677}
+.mealSeason:hover:not(:disabled){background:#ffcf58}
+.condiments #seasonHelp{color:#fff198;box-shadow:inset 0 0 0 1px #ffebb982}
+#kitchenPause{background:#21121c92;backdrop-filter:blur(7px);z-index:10}
+.recipeShelf{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(42px,1fr) auto;gap:.44em;justify-items:center;padding:var(--nightTop) var(--nightEdge) var(--nightBottom);background:linear-gradient(0deg,#271020ce,transparent 28% 66%,#33121cab)}
+.recipeHead,.noteDish{gap:1.67em;color:var(--umber);padding:.979em 1.336em;background:var(--cream);border-radius:.547em;box-shadow:0 6px 22px #2615214c;border-bottom:.371em solid #ad3525;width:min(66em,100%)}
+.recipeHead{position:relative}
+.recipeHead .panTitle h2{font-size:1.822em;margin-top:.168em}
+.recipeHead .panTitle span{letter-spacing:0;font-size:.876em}
+.recipeHead nav{gap:.466em;margin-right:4em;flex-wrap:wrap}
+.recipeHead nav button{width:2.746em;aspect-ratio:1;justify-content:center;color:#754031;border:1px solid #99624e6b;background:#b0532721;border-radius:.362em;font-weight:800;font-family:var(--digits)}
+.recipeHead nav button.ready{background:var(--olive);color:#fffad9}
+.recipeHead nav button.picked,.recipeHead nav button:hover{background:var(--chili);color:white;outline:2px solid #f69755;outline-offset:1px}
+.recipeHead .round{position:absolute;right:1em;top:50%;translate:0 -50%}
+.traySpin{position:relative;width:min(61em,100%);justify-content:space-between;touch-action:none}
+.tasteTouch{position:absolute;inset:0;touch-action:none;cursor:grab}
+.traySpin .round{z-index:1;font-size:1.24em;background:#271524ce}
+.noteDish{padding:1.39em 1.675em}
+.noteDish h3{font-size:1.435em;margin:.276em 0}
+.noteDish label{font-size:.895em;color:#a03a29;letter-spacing:.047em}
+.noteDish p{font-size:1.022em;color:#693d31;line-height:1.597}
+.noteDish .btn{min-width:8.38em}
+@media(max-height:570px){
+ .shiftTop{top:8px}
+ #panSlots{top:16%;bottom:19%}
+ .supper{font-size:clamp(10px,min(1.488vw,2.84vh),14px)}
+ .shiftBlock{padding:.837em}
+ .shiftBlock p{margin:.42em 0 .689em}
+ .shiftGrid{gap:.861em}
+ .orderHelp{padding:.643em 0;margin:.872em 0}
+ .panCard{padding:1.348em 1.467em}
+ .panFoot{margin-top:1.057em}
+ .mealTile{padding:.443em .846em .561em;display:grid;gap:.29em .518em}
+ .mealTile b{padding-bottom:.303em}
+ .mealTile .flavor{font-size:1.081em}
+ .mealAction label{height:2.576em}
+ .puff{font-size:1.054em;margin-bottom:.302em}
+ .heatBar{margin-bottom:.537em}
+ .finishBox{bottom:max(8px,env(safe-area-inset-bottom))}
+ .mealSeason{min-height:2.975em}
+ .recipeHead,.noteDish{padding:.843em 1.131em}
+ .recipeHead .panTitle{font-size:.863em}
+ .noteDish h3{font-size:1.232em}
+ .noteDish p{font-size:1.006em;line-height:1.431}
+}
+@media(max-width:900px) and (min-height:571px){
+  .finishBox{gap:.975em;font-size:.946em}
+  .mealSeason{width:6.8em}
+  .mealTile{font-size:.991em}
+}
+@media(max-width:695px){
+ .supper{font-size:clamp(11.8px,3.47vw,15px)}
+ .panTitle{font-size:.937em}
+ .panCard{padding:1.143em 1.225em;width:calc(100vw - 1.72em)}
+ .orderHelp{display:grid;grid-template-columns:1fr;gap:.52em;margin:.91em 0}
+ .orderHelp span,.orderHelp b{display:inline}
+ .orderHelp b{margin-right:.56em}
+ .orderHelp em{font-size:.993em}
+ .panFoot{margin-top:1.24em;gap:.65em}
+ .panFoot .cookQuiet{padding:.618em .789em;font-size:.918em;white-space:nowrap}
+ .panFoot span{max-width:15.692em;line-height:1.5}
+ .shiftGrid{gap:.848em}
+ .shiftBlock{font-size:.894em;padding:1.069em .82em}
+ .shiftBlock .pair{display:none}
+ .shiftBlock b{font-size:1.223em}
+ .shiftBlock p{min-height:3em;margin-bottom:.942em}
+ .shiftBlock footer{flex-direction:column;align-items:flex-start;gap:.367em}
+ .orderTotal{font-size:.911em}
+ .mealStats{font-size:.893em}
+ .cookMsg footer{gap:.574em;font-size:.92em}
+ .shiftLabel i{display:none}
+ .shiftLabel b{font-size:1.078em}
+ .shiftLabel small{font-size:.752em}
+ .cookHud{gap:.92em;font-size:.827em;padding:.721em .947em;min-width:0}
+ .cookHud>div{flex-direction:column;gap:.329em}
+ .cookHud b{font-size:1.32em}
+ .panRight{font-size:.859em;gap:0}
+ .mealTile{display:flex;flex-direction:column;text-align:center;padding:.924em .689em;font-size:clamp(11px,2.84vw,16px)}
+ .mealTile b{width:100%}
+ .mealTile em{font-size:.873em}
+ .ticketPerson{font-size:.864em}
+ .flavor{font-size:1.203em}
+ .sideReq{font-size:1.043em}
+ .mealAction label{font-size:1.043em;gap:.423em;padding:0 .48em}
+ .mealAction label kbd{font-size:.713em;padding:.337em}
+ .puff{font-size:1em}
+ .finishBox{flex-direction:column;gap:.741em;width:91vw}
+ .choiceTray{width:100%;gap:2.3%}
+ .mealSeason{width:31.8%;height:3.44em;font-size:1.162em}
+ #panSlots{top:17%;bottom:23%;min-width:calc(var(--lanes) * min(31.27vw,11em))}
+ .noteDish{padding:1.11em;gap:.72em;display:grid;grid-template-columns:1fr}
+ .recipeHead{display:grid;grid-template-columns:100%;gap:1em;padding:1em}
+ .recipeHead .round{position:static;translate:0}
+ .recipeHead nav{gap:1%;margin:0;flex-wrap:nowrap}
+ .recipeHead nav button{width:10.19%;font-size:.846em}
+ .noteDish .btn{width:100%}
+ .noteDish article{font-size:.913em}
+}
+@media(max-height:408px) and (min-width:696px){
+ .mealTile{display:flex;padding:.373em .693em;justify-content:space-between;gap:0;font-size:.966em}
+ .mealTile b{border:0;padding:0}
+ .ticketPerson{display:none}
+ .finishBox{font-size:.9em}
+ .panTitle h2{font-size:2em}
+ .panCard{padding:1.05em 1.534em}
+}
+@media(max-height:600px) and (max-width:695px){
+ .supper{font-size:11px}
+ .mealTile b{display:none}
+ .puff{font-size:.925em}
+ .finishBox{font-size:.884em;gap:.48em}
+ .mealTile{padding:.492em}
+ .recipeHead{display:flex;gap:.7em}
+ .recipeHead .panTitle span{display:none}
+ .recipeHead .round{position:absolute;top:50%;translate:0 -50%}
+ .recipeHead nav{flex:1;margin-right:4em}
+ .noteDish{display:flex}
+ .orderHelp{font-size:1.15em}
+}
+@media(max-height:426px) and (max-width:695px){
+ .mealTile{display:flex;flex-direction:row;justify-content:center}
+ #panSlots{top:21%;bottom:20%}
+ .finishBox{flex-direction:row;width:96%}
+ .choiceTray{width:48%}
+ .noteDish p{line-height:1.3}
+}
+.atTable{display:flex;align-items:center;justify-content:flex-start;position:absolute;inset:0}
+.tableTicket{width:min(365px,38vw);max-height:89%;overflow:auto;margin-left:5vw;font-size:clamp(12px,1.14vw,17px);padding:1.52em 1.67em 1.27em;background:linear-gradient(127deg,#401d2bef,#15162ff5);border:1px solid #ffc2667f;border-radius:18px;backdrop-filter:blur(11px);pointer-events:auto}
+.tableTicket small,.tasteLabel{font-size:.784em;color:#ffca78;display:flex;align-items:center;gap:.6em;font-weight:830}
+.tableTicket h2{font-size:1.96em;margin:.38em 0}
+.tableTicket p{color:#e7d6d7;font-weight:540;font-size:.912em;line-height:1.71}
+.tastePick{display:grid;gap:.43em;margin:1em 0}
+.tastePick .eatItem{display:flex;align-items:center;gap:1em;border-radius:11px;padding:.75em .982em;text-align:left;background:#ffd5ae12;border:1px solid #fff1}
+.tastePick .eatItem :is(kbd,.ic){color:var(--flavor)}
+.tastePick .eatItem div{flex:1}
+.tastePick .eatItem span{font-size:.83em;color:#dbcbd5;display:block}
+.tastePick .eatItem:is(:hover,.on){background:#ffce771c;border-color:var(--flavor)}
+.mealBenefit{color:#ffd47a;line-height:1.82;font-weight:845}
+.tableTicket footer{display:flex;align-items:center;gap:.85em}
+.tableTicket footer .btn{flex:1}
+.tasteLabel{position:absolute;bottom:5.5%;background:#1b172df1;font-size:1em;padding:.746em 1.63em;border-radius:50px;left:50%;transform:translateX(-50%);white-space:nowrap}
+@media(max-aspect-ratio:11/10){
+ .atTable{align-items:flex-end;justify-content:center}
+ .tableTicket{width:min(490px,94vw);padding:1.12em 1.54em 1.1em;max-height:48%;margin:0 0 3vh}
+ .tableTicket h2{font-size:1.6em;margin:.24em 0}
+ .tastePick{gap:.39em;margin:.58em 0}
+ .tastePick .eatItem{padding:.55em 1em}
+ .tastePick .eatItem div{display:flex;justify-content:space-between;align-items:center}
+ .tastePick .eatItem span{margin-left:.56em}
+}
+@media(max-height:530px) and (min-aspect-ratio:11/10){
+ .tableTicket{padding:1em 1.25em;margin-left:3vw;max-height:94%;width:42vw}
+ .tableTicket h2{font-size:1.52em}
+ .tastePick{margin:.55em 0}
+ .tastePick .eatItem{padding:.41em .81em}
+ .tastePick .eatItem div{display:flex;justify-content:space-between;align-items:center}
+}

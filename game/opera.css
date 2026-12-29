@@ -1,0 +1,247 @@
+#layer.bill{
+ --rice:#ffefcf;--coral:#ff7453;--amber:#ffcb77;--ink:#190f26;--faded:#ddbdaf;
+ font-size:clamp(12px,min(1.183vw,2.019vh),25px);display:block;overflow:hidden;isolation:isolate;padding:0;
+ background:radial-gradient(ellipse at 28% -12%,#8a284a70,transparent 59%),radial-gradient(ellipse at 106% 99%,#45203f73,transparent 60%),#180f23;
+ color:var(--rice);backdrop-filter:none;touch-action:auto
+}
+#layer.bill:before,#layer.bill:after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none}
+#layer.bill:before{background:repeating-radial-gradient(circle at 50% 100%,#ffc6891b 0 1px,transparent 1px .31em, #ef98650e .31em calc(.31em + 1px),transparent calc(.31em + 1px) .68em) 0 0/2.85em 1.42em;mask-image:linear-gradient(75deg,#000,transparent 34%,transparent 71%,#000)}
+#layer.bill:after{background:repeating-conic-gradient(from 5deg at 6% 110%,#f4635a0d 0deg 2.9deg,transparent 3deg 6deg);mask-image:linear-gradient(0deg,#000,transparent 60%)}
+.billWrap{display:grid;justify-content:center;align-items:center;width:100%;height:100%;overflow:auto;padding:max(1.32em,env(safe-area-inset-top)) .75em max(1.339em,env(safe-area-inset-bottom));overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}
+.playBill{--line:1px solid #e8a17c48;--kai:"STKaiti","Kaiti SC","KaiTi","Songti SC","Noto Serif SC",serif;width:min(78.2em,94vw);display:grid;gap:1.174em;font-weight:630}
+.playBill :is(button,img){touch-action:manipulation}
+.playBill :is(h1,h2,figure,header,article,aside,footer,nav){padding:0;margin:0}
+.playBill :is(button,small){font-weight:730;line-height:1.32}
+.playBill :is(small,p){color:var(--faded)}
+.playBill p{line-height:1.66}
+.playhouse,.playhouse nav,.exitPlay,.billScroll h2,.stageChip,.programLine,.programLine span,.stageBtns,.stageBtns button,.venue,.foldTray,.crestRow,.fanSlot,.billBase,.billBase>div,.billBase button{display:flex;align-items:center}
+.playhouse{gap:1.04em}
+.theatreMark{display:grid;place-items:center;font-size:2.731em;width:1.368em;height:1.368em;transform:rotate(-7deg);color:var(--amber);border:1px solid #ffcb77;border-radius:53% 47% 57% 43%;background:radial-gradient(#da3733,#821732);box-shadow:inset 0 0 0 .069em #941528,inset 0 0 0 .093em #ffbe75}
+.theatreMark svg{width:.981em;height:.981em;transform:rotate(-9deg);stroke-width:1.466}
+.showName small{display:block;letter-spacing:.295em;font-size:.772em;color:var(--amber)}
+.showName h1{font:950 2.38em/1.19 var(--kai);letter-spacing:.142em;margin-top:.075em}
+.playhouse nav{gap:.49em;margin-left:auto;margin-right:auto;padding:.361em;border-block:var(--line)}
+.playhouse nav button{padding:.704em 1.97em;font-weight:849;color:var(--faded);position:relative;border-radius:.127em}
+.playhouse nav button.picked{background:#c73c36;color:#fff2d3;box-shadow:inset 0 0 0 1px #ffad76}
+.playhouse nav button.picked:before{content:"";position:absolute;height:.396em;width:.396em;left:.675em;top:42%;transform:rotate(45deg);background:var(--amber)}
+.exitPlay{color:#ffdfbe;gap:.29em;border:var(--line);padding:.62em .926em;border-radius:3em;font-size:.925em;flex:none}
+.billBody{display:grid;grid-template-columns:1.067fr 1fr;gap:1.41em;min-width:0}
+.billArt,.castProfile{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:.39em;border:1px solid #efb57199;background:#210f1d;box-shadow:0 .54em 2.4em #1006196b}
+.billArt figure{position:relative;width:100%;height:18.391em;flex:1;min-height:18.391em;isolation:isolate}
+.billArt img,.figureSide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;z-index:-1}
+.billArt figure:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#210f1d 0%,#1c0a1ccf 11%,transparent 47%),linear-gradient(37deg,#40133277,transparent 57%);z-index:-1}
+.foilline{position:absolute;inset:.498em;pointer-events:none;border:1px solid #ffe39d84;border-bottom:none;mask-image:linear-gradient(black 59%,transparent 95%)}
+.showStamp{position:absolute;top:1.02em;right:1.331em;width:2.341em;white-space:pre;color:#ffedac;background:#aa2822e6;text-align:center;line-height:1.246;font:800 1.077em/1.147 var(--kai);letter-spacing:.06em;word-break:break-all;white-space:normal;padding:.324em .256em;border:1px solid #ffd384;border-radius:.22em;transform:rotate(5.1deg);box-shadow:0 .175em .91em #2e071c49}
+.billArt figcaption{position:absolute;bottom:.28em;left:1.561em;color:#fff3d0;text-shadow:0 .16em .75em #250c15}
+.billArt figcaption small{display:flex;gap:.44em;color:#ffeab3;font-size:.886em;align-items:center;font-weight:840;letter-spacing:.091em}
+.billArt figcaption h2{font:900 2.087em/1.23 var(--kai);letter-spacing:.046em;margin-top:.134em}
+.eText{padding:.49em 1.547em 1.314em}
+.eText p{line-height:1.599;min-height:3.2em;font-size:.982em;color:#f7dace}
+.programLine{justify-content:space-between;gap:.81em;font-size:.907em;color:var(--amber);margin:.57em 0 1.189em}
+.programLine span{gap:.515em}
+.stageBtns{gap:.721em}
+.stageBtns button{justify-content:center;border:1px solid #d3a89273;border-radius:.235em;min-height:3.066em;gap:.648em;color:var(--rice);font-weight:850;flex:1;letter-spacing:.104em}
+.stageBtns button.takeStage{flex:2.165;background:#ffcb79;border-color:#ffd397;color:#2b111c;box-shadow:inset 0 -.17em #f99651}
+.stageBtns .takeStage svg{stroke-width:2.636}
+.billScroll{height:100%;display:flex;flex-direction:column;min-width:0;gap:.731em;position:relative}
+.billScroll h2{font-size:1.636em;letter-spacing:.034em;justify-content:space-between;gap:.49em;padding:.251em 0 .52em;border-bottom:var(--line)}
+.billScroll h2 span{font-size:.571em;margin-left:auto;color:var(--amber);letter-spacing:.023em}
+.billScroll>div{flex:auto;display:grid;gap:.629em}
+.showList>div{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,1fr)}
+.stageChip,.castChip,.venue{border:1px solid #e6ada832;background:#fff1ee08;border-radius:.299em;position:relative;min-width:0;overflow:hidden}
+.stageChip{gap:.775em;padding:.7em .788em .629em;min-height:3.945em}
+.stageChip i{color:#f5a878;font:850 1.358em/1 var(--digits);display:block;font-variant-numeric:tabular-nums}
+.stageChip>div,.venue>div{min-width:0}
+.stageChip strong,.stageChip small,.venue strong,.venue small{display:block;overflow:hidden;text-overflow:ellipsis;width:100%}
+.stageChip strong,.venue strong{font-size:1.044em}
+.stageChip small,.venue small{margin-top:.327em;font-size:.852em;font-weight:591}
+.pinMedal{position:absolute;top:51%;right:.791em;transform:translateY(-50%);color:#ee915a}
+.pinMedal.level2{color:#e1e7fa}
+.pinMedal.level3{color:#ffe481}
+.stageChip.picked,.venue.picked,.castChip.picked{background:linear-gradient(118deg,#953737cc,#631c30b8);border-color:#ffc176;color:#ffebc6}
+.picked:is(.stageChip,.venue) small{color:#ffcc92}
+.picked:is(.stageChip,.venue) i{color:#ffe4a6}
+.stageChip.picked:after,.venue.picked:after{content:'';position:absolute;top:27%;bottom:27%;left:0;width:3px;background:#ffce82}
+.venue{justify-content:flex-start;gap:.828em;padding:.664em .868em}
+.venue>span{width:2.062em;height:2.062em;display:grid;place-items:center;border:1px solid #efb8858a;border-radius:50%;color:var(--amber);font-size:1.167em;font-weight:810}
+.venue.played>span{color:#7df6cf;border-color:#67ddbc8a}
+.venue>svg{margin-left:auto;color:var(--amber)}
+.roadList>div{grid-template-columns:repeat(2,minmax(0,1fr));position:relative;overflow-y:auto;height:0;padding-right:.551em;touch-action:pan-y;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#d08f74 #35182b}
+.castProfile{--part:#ffc476;flex-direction:column;position:relative}
+.figureSide{position:relative;isolation:isolate;overflow:hidden;flex:1;min-height:15.247em}
+.figureSide img{object-fit:contain;height:100%;position:absolute;background:radial-gradient(ellipse at center,#542a40,#211022);mask-image:linear-gradient(90deg,transparent 8%,#000 31% 69%,transparent 92%)}
+.figureSide span{position:absolute;bottom:0;left:.167em;font:900 5.976em/1.05 var(--digits);color:color-mix(in srgb,var(--part) 23%,transparent)}
+.castProfile section{position:relative;padding:1em 1.431em 1.187em}
+.castProfile section small,.guardSlip b,.castProfile section h2{color:var(--part)}
+.castProfile section h2{display:inline-block;font:900 2.011em/1.22 var(--kai);margin-left:.391em}
+.castProfile section>p{margin:.371em 0;font-size:.977em}
+.guardSlip{display:flex;gap:.636em;margin:.81em 0;align-items:center;background:#ffffff08;padding:.714em;border-radius:.36em;font-size:.908em}
+.guardSlip>svg{color:var(--part);width:1.851em;height:1.851em}
+.guardSlip p{color:#f7dcc9}
+.roleList>div{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,1fr)}
+.castChip{display:grid;align-content:start;color:var(--faded);font-size:.957em}
+.castChip img{width:100%;aspect-ratio:.875;object-fit:cover;object-position:center}
+.castChip span{display:grid;place-items:center;padding:.861em 0 .729em;font-size:1.04em}
+.playBill .foldTray{background:#f9c5900b;border-block:var(--line);padding:.945em 1.02em;gap:1.26em}
+.crestCaption{display:grid;gap:.194em;flex-shrink:0}
+.crestCaption small{color:#c6978f;letter-spacing:.129em}
+.crestCaption strong{font:900 1.47em/1.25 var(--kai)}
+.crestRow{gap:.463em}
+.fanSlot{color:#ffe0be;padding:.469em .692em;gap:.426em;background:#180b1c78;border-radius:.263em;border:1px solid #efb88538;min-width:7.51em}
+.fanSlot i{display:grid;place-items:center;width:1.743em;height:1.743em;font:800 1.283em var(--kai);color:var(--tint);border:1px solid;border-radius:.33em;transform:rotate(-3.7deg)}
+.fanSlot svg{width:1em;height:1em;color:#debdb8;margin-left:auto}
+.fanSlot.picked{border-color:var(--tint)}
+.fanSlot.picked i{background:var(--tint);color:var(--ink)}
+.fanSlot.picked svg{color:var(--tint)}
+.foldNote{border-left:var(--line);padding-left:1.354em;flex:1;font-size:.893em}
+.foldNote b,.billBase>div:nth-child(2){color:var(--amber)}
+.foldNote b .ic{margin-right:.37em}
+.foldNote p{margin-top:.224em;line-height:1.48}
+.billBase{justify-content:space-between;font-size:.886em}
+.billBase>div{gap:.586em;color:#d0aeb1}
+.billBase>div>span>.ic{margin-right:.37em}
+.billBase button{gap:.459em;padding:.621em .935em;border:var(--line);border-radius:.44em}
+.billBase button.billHelp{background:#ffc5821e}
+.billBase kbd{border-color:#ce9f8952;background:#210f1d}
+@media (hover:hover){
+ .playBill button:hover{background-color:#ffd2a426;color:var(--amber);border-color:#fecd79}
+ .playBill .takeStage:hover{background:#ffe495;color:var(--ink)}
+ .playBill nav button.picked:hover{background-color:#cd3c29}
+}
+.figureSide {background:radial-gradient(ellipse at 71% 29%,color-mix(in srgb,var(--part) 21%,transparent),transparent 65%),repeating-conic-gradient(from 5deg at 91% 115%,#f4635a0c 0deg 2.9deg,transparent 3deg 6deg)}
+.figureSide img{width:56%;left:22%;mask-image:linear-gradient(90deg,transparent,#000 23% 77%,transparent)}
+.pinMedal{font-size:.854em}
+@media(min-width:740px) and (max-height:569px){
+ #layer.bill{font-size:clamp(11px,min(1.381vw,2.947vh),14.8px)}
+ .billWrap{padding:max(.669em,env(safe-area-inset-top)) 0 max(.701em,env(safe-area-inset-bottom))}
+ .playBill{width:min(79.2em,95.4vw);gap:.669em}
+ .billBody{gap:.761em}
+ .theatreMark{font-size:2.117em}
+ .showName small,.crestCaption,.billBase>div:first-child{display:none}
+ .showName h1{font-size:1.91em}
+ .playhouse nav{padding:.112em}
+ .playhouse nav button{padding:.56em 1.83em}
+ .exitPlay{padding:.54em .869em}
+ .billArt figure{min-height:11.66em;height:11.66em}
+ .billArt figcaption{left:.893em}
+ .billArt figcaption h2{font-size:1.625em}
+ .billArt img{object-position:center 33%}
+ .eText{padding:.227em .996em .737em}
+ .eText p{min-height:2.71em;line-height:1.342}
+ .programLine{margin:.436em 0 .642em}
+ .stageBtns button{min-height:2.661em}
+ .billScroll{gap:.447em}
+ .billScroll h2{font-size:1.343em;padding:0 0 .271em}
+ .billScroll h2 span{font-size:.703em}
+ .billScroll>div{gap:.36em}
+ .stageChip,.venue{min-height:3.45em;padding:.335em .677em}
+ .stageChip small,.venue small{margin-top:.231em}
+ .castChip img{aspect-ratio:1.12}
+ .castChip span{padding:.35em}
+ .figureSide{min-height:9.311em}
+ .castProfile section{padding:.369em .925em .665em}
+ .castProfile section h2{font-size:1.43em}
+ .castProfile section>p{margin:.171em 0}
+ .guardSlip{padding:.41em;margin:.419em 0}
+ .playBill .foldTray{padding:.44em 0;gap:.69em}
+ .crestRow{gap:.379em}
+ .fanSlot{min-width:7.227em;padding:.316em .455em}
+ .foldNote{font-size:.929em;padding-left:.678em}
+ .foldNote p{margin:0;line-height:1.31}
+ .billBase{justify-content:flex-end}
+ .billBase button{padding:.312em .88em}
+}
+@media(max-width:739px){
+ #layer.bill{font-size:clamp(12px,3.257vw,17px)}
+ .billWrap{padding:max(.95em,env(safe-area-inset-top)) 0 max(.94em,env(safe-area-inset-bottom));align-items:start}
+ .playBill{width:93.66vw;gap:.799em}
+ .playhouse{flex-wrap:wrap;gap:.706em;position:relative}
+ .theatreMark{font-size:2.16em}
+ .showName h1{font-size:1.806em}
+ .showName small{font-size:.681em}
+ .playhouse nav{width:100%;order:3;padding:.183em}
+ .playhouse nav button{flex:1;padding:.628em .54em;text-align:center}
+ .exitPlay{margin-left:auto;padding:.61em}
+ .billBody{grid-template-columns:auto;gap:.67em}
+ .billArt figure{min-height:clamp(10.992em,19.82vh,14.637em);height:13.481em}
+ .billArt figcaption{left:1.089em}
+ .billArt figcaption h2{font-size:1.8em}
+ .eText{padding:.28em 1.011em .872em}
+ .eText p{line-height:1.54;min-height:3.08em}
+ .stageBtns button{min-height:2.912em}
+ .programLine{margin:.363em 0 .768em}
+ .billScroll{gap:.51em}
+ .billScroll h2{font-size:1.38em;padding-bottom:.373em}
+ .billScroll h2 span{font-size:.652em}
+ .billScroll>div{gap:.414em}
+ .stageChip,.venue{gap:.442em;padding:.497em .526em;min-height:3.822em}
+ .stageChip i{font-size:1.175em}
+ .stageChip strong,.venue strong{font-size:1em}
+ .stageChip small,.venue small{margin-top:.189em}
+ .pinMedal,.venue>svg{position:absolute;top:auto;bottom:.129em;right:.42em;transform:none}
+ .venue>svg{display:none}
+ .venue>span{width:1.929em;height:1.929em;font-size:.991em}
+ .venue{min-height:4.073em}
+ .venue strong{font-size:.903em}
+ .roadList>div{height:18.41em}
+ .figureSide{min-height:14.35em}
+ .figureSide img{width:73%;left:13.5%;mask-image:linear-gradient(90deg,transparent,#000 18% 82%,transparent)}
+ .figureSide span{font-size:4.386em}
+ .castProfile section{padding:.573em .889em .859em}
+ .castProfile section h2{font-size:1.749em}
+ .guardSlip{margin:.481em 0;padding:.547em}
+ .castChip{font-size:.89em}
+ .castChip img{aspect-ratio:.973}
+ .castChip span{padding:.49em}
+ .playBill .foldTray{flex-wrap:wrap;padding:.574em 0;gap:.535em}
+ .crestCaption{display:none}
+ .crestRow{width:100%;gap:.329em}
+ .crestRow>div{flex:1;min-width:0}
+ .fanSlot{padding:.501em .345em;font-size:.921em;min-width:0;width:100%;gap:.297em}
+ .fanSlot i{font-size:1.12em}
+ .foldNote{border:0;padding:0 .353em;font-size:.944em}
+ .foldNote p{margin-top:.1em;font-size:.925em}
+ .billBase{font-size:.89em}
+ .billBase button{padding:.676em .834em}
+ .billBase>div:first-child{display:none}
+ .billBase>div:last-child{width:100%;justify-content:space-between}
+}
+@media(max-width:739px) and (orientation:landscape){
+ #layer.bill{font-size:12px}
+ .billBody{grid-template-columns:1fr 1fr;gap:.55em}
+ .billArt figure{min-height:10.89em;height:10.89em}
+ .stageChip i,.venue>span{display:none}
+ .playhouse nav{width:auto;order:0;flex:1}
+ .playhouse nav button{padding:.47em}
+ .playhouse nav button.picked:before,.showName small{display:none}
+ .showName h1{font-size:1.28em}
+ .theatreMark{font-size:1.53em}
+ .exitPlay span{display:none}
+ .crestRow{width:65%}
+ .billScroll h2 span{font-size:.591em}
+ .roleList>div{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:350px) and (max-width:739px) and (orientation:portrait){
+ #layer.bill{font-size:clamp(11.95px,min(3.215vw,1.479vh),16px)}
+ .billArt figure{height:clamp(10.49em,17.9vh,13.9em);min-height:0}
+ .playBill{gap:.624em}
+ .playBill .foldTray{padding:.455em 0;gap:.437em}
+ .showList>div{gap:.358em}
+ .stageChip{min-height:3.63em;padding:.393em .529em}
+ .castChip img{aspect-ratio:1.124}
+ .figureSide{min-height:10.792em}
+ .figureSide img{width:52%;left:24%}
+ .guardSlip{margin:.247em 0;padding:.362em}
+ .castProfile section>p{margin:.192em 0}
+ .billBase button{padding:.574em .764em}
+}
+@media(max-width:349px) and (orientation:portrait){
+ .stageChip{min-height:3.415em;font-size:.917em}
+ .stageChip i{font-size:1em}
+ .stageChip .pinMedal{font-size:.72em}
+ .billArt figure{height:10.96em}
+ .fanSlot{gap:.123em}
+ .fanSlot svg{width:.77em}
+ .venue{gap:.3em;padding:.44em .326em}
+ .venue>span{font-size:.83em}
+}

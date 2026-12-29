@@ -1,0 +1,270 @@
+/* The courier school's paper logbook. */
+#menu .title-choices .lastModes{margin-top:0}
+#menu .title-choices .lastModes>button{flex:1;width:0;padding:0;gap:.63em}
+#menu #cityShows{background:#0e2846}
+#menu #cityShows:before{background:linear-gradient(93deg,#0e2846e0,#0e244aac),var(--pic) center / cover}
+#menu #cityShows:after{display:none}
+#menu #firstDay{box-shadow:inset 0 1px #53dddc7d;color:#90fff0;background:#102740dc}
+#menu #firstDay:is(:hover,:focus-visible){color:#142333;background:#91ffec}
+#layer.school{
+ --lb:#152846;--lt:#008484;--lp:#fffcf0;--lr:#df422b;--ld:#c1cec7;--lf:clamp(10px,min(1.24vw,2.1vh),27px);
+ font-size:var(--lf);color:var(--lb);display:grid;place-items:center;background:#0d233d;isolation:isolate;backdrop-filter:none;overflow:clip;letter-spacing:.012em
+}
+.lsBg{position:absolute;width:114%;height:114%;object-fit:cover;filter:blur(26px) saturate(1.576);opacity:.54;z-index:-3}
+#layer.school:before,#layer.school:after{position:absolute;inset:0;content:"";z-index:-2;pointer-events:none}
+#layer.school:before{background:linear-gradient(116deg,#11254724,#15253945 46%,#041626ac)}
+#layer.school:after{background:repeating-linear-gradient(121deg,#e0ffff30 0 1px,transparent 1px 1.61em);mask-image:linear-gradient(90deg,#0002,#000 58%,#0000)}
+.lsPage,.lsFinish{isolation:isolate;position:relative;border-radius:.95em;box-shadow:.215em .39em #0b1736a6,0 2.2em 5em #070f286d;background:var(--lp);overflow:hidden}
+.lsPage{width:min(93%,84em);height:min(92%,44em);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.lsHeader,.lsFinish>header,.lsRatio,.lsTitle,.lsTitle b,.lsLead,.lsGoals span,.lsRail,.lsRate,.lsPrize,.lsOption,.lsGo,.lsWatch,.lsFoot,.lsFoot>span,.lsLink,.lsWear,.lsSeal,.lsEndActions,.lsFinish footer,.lsSay{display:flex;align-items:center}
+.lsHeader{padding:1.178em 1.957em 1.013em 1.75em;gap:1em;line-height:1}
+.lsHeader:before,.lsFinish:before{content:"";background:repeating-linear-gradient(-55deg,#ea5b48 0 1em,#fffcf0 1em 1.9em,#0a8288 1.9em 2.97em,#fffcf0 2.97em 3.88em);height:.4em;position:absolute;inset:0 0 auto}
+.lsHeader>svg{width:3.78em;height:3.78em;padding:.5em;border-radius:50%;color:#fffaeb;background:var(--lt);transform:rotate(-15deg)}
+.lsHeader h1{font-size:2.156em;font-weight:950;margin-top:.088em;letter-spacing:.086em;transform:skew(-7deg);-webkit-text-stroke:.029em}
+.lsHeader small{font:840 .802em/1 var(--digits);letter-spacing:.051em}
+.lsHeader .lsPrize{margin-left:auto;padding-right:1.97em;line-height:1.3;gap:.718em;border-right:2px dashed var(--ld);font-weight:690;color:var(--lt)}
+.lsPrize span{font-size:.892em}
+.lsPrize b{display:block;color:var(--lb);font-size:1.27em;margin-top:.054em}
+.lsPrize .ic{width:2.152em;height:2.152em}
+.lsRatio{gap:.557em;font:820 .99em/1 var(--digits);color:#51657c;padding-inline:.622em}
+.lsRatio strong{color:var(--lb);font-size:1.94em}
+.lsRatio .ic{width:1.51em;height:1.51em;margin-left:.7em;color:#ae6200}
+.lsRatio b{font-size:1.3em;color:#9d5b03}
+.lsExit,.lsMedal{border-radius:50%;display:grid;place-items:center}
+.lsExit{margin-left:.772em;width:2.752em;height:2.752em;background:#192f46;color:white;flex:none}
+.lsExit:hover{background:#d93327}
+.lsBody{min-height:0;display:grid;grid-template-columns:1.06fr 1fr;border-top:1px solid var(--ld);border-bottom:1px solid var(--ld)}
+.lsFocus{min-width:0;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto;background:white}
+.lsPhoto{position:relative;isolation:isolate;overflow:hidden;background:#213a64}
+.lsPhoto img{position:absolute;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.lsTicket,.lsPlace{position:absolute;font-weight:740;line-height:1}
+.lsTicket{top:1.12em;left:1.431em;background:#ffe474;color:var(--lb);font:italic 900 .97em/1 var(--digits);letter-spacing:.09em;transform:skewX(-7deg);padding:.57em .667em;box-shadow:.17em .17em var(--lb)}
+.lsPlace{bottom:.891em;right:1.03em;background:#0d1d37b8;border-radius:4em;padding:.48em .827em;color:white;font-size:.961em}
+.lsPlace .ic{margin-right:.452em}
+.lsCaption{padding:1.34em 1.773em 1.512em}
+.lsTitle{justify-content:space-between}
+.lsTitle h2{font-size:2.113em;line-height:1.16;letter-spacing:.04em;font-weight:920;transform:skew(-4deg)}
+.lsTitle b{padding:.354em .71em;border:1px solid #b3d5cb;border-radius:.421em;color:#116768;background:#edf9f4;font-size:1em;font-weight:840}
+.lsLead{gap:.892em;line-height:1.576;margin:.79em 0 .811em;color:#354356;font-weight:548}
+.lsLead p{font-size:1.007em;min-height:3.15em}
+.lsLead .portrait,.lsSay .portrait{width:3.432em;border-radius:50%;border:2px solid var(--lt)}
+.lsGoals{display:flex;flex-wrap:wrap;gap:.492em 1.287em;color:#344454;font-weight:688;font-size:.948em}
+.lsGoals span{gap:.375em}
+.lsGoals .ic{color:#008981}
+.lsGoals span:last-child .ic{color:#ba740b}
+.lsAside{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:1.215em;padding:1.293em 1.88em 1.461em;border-left:2px dashed #bac9c3;background-image:radial-gradient(#e3dfd1 .68px,transparent .8px);background-size:.719em .719em}
+.lsRail,.lsOption,.lsGo,.lsFoot,.lsFinish footer{justify-content:space-between}
+.lsRail h3{font-size:1.174em;font-weight:860}
+.lsRate{gap:.612em;font-size:.982em;line-height:1.38;color:#536475;font-weight:740}
+.lsRate i{background:#687888;display:block;width:2.79em;height:1.51em;border-radius:1.5em;position:relative}
+.lsRate i:before{position:absolute;content:"";display:block;background:white;width:1.07em;height:1.07em;top:.22em;left:.246em;border-radius:50%}
+.lsRate.enabled{color:var(--lt)}
+.lsRate.enabled i{background:var(--lt)}
+.lsRate.enabled i:before{left:auto;right:.246em}
+.lsGrid{display:grid;gap:.713em;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr))}
+.lsOption{gap:.817em;border:1px solid #bed0ca;background:#fffefa;border-radius:.492em;padding:.39em .956em;box-shadow:0 .132em #d1dad5;min-height:0}
+.lsOption small{font:italic 820 .923em var(--digits);color:#587886}
+.lsOption strong{font-size:1.144em;letter-spacing:.035em;flex:1}
+.lsMedal{width:1.95em;height:1.95em;font-size:.896em;background:#edeee8;color:#95a4ac;box-shadow:inset 0 0 0 .117em currentColor}
+.lsMedal .ic{width:1.126em;height:1.126em}
+.lsMedal.lv1{background:#ef9665;color:#9a421a}
+.lsMedal.lv2{background:#c6e4f2;color:#587b93}
+.lsMedal.lv3{background:#ffde68;color:#be6a06}
+.lsMedal:not(.lv0) .ic{fill:currentColor}
+.lsOption:hover,.lsOption:focus-visible{border-color:var(--lt);background:#d8f5ef;color:#132645}
+.lsOption.lsChosen{background:var(--lt);color:#fffbe0;border-color:var(--lt);box-shadow:0 .196em #024f54}
+.lsChosen small{color:#a6fff4}
+.lsChosen .lv0{background:#07375647;color:white}
+.lsCommands,.lsEndActions{display:flex;gap:.916em}
+.lsGo,.lsWatch{font-weight:846;padding:.95em 1.315em;border-radius:.452em;font-size:1.16em;gap:.66em;line-height:1.28}
+.lsGo{flex:1;color:#fff;background:#df422b;box-shadow:0 .2em #9c281b}
+.lsWatch{background:#fffef8;color:#183451;justify-content:center;border:1px solid #8295a2;box-shadow:0 .2em #cad0cb}
+.lsWatch:hover,.lsGo:hover{color:white;background:#152844;box-shadow:0 .2em #121d34;transform:translateY(-1px)}
+.lsFoot{padding:.859em 1.961em;font-size:.97em;font-weight:647;color:#43576b;line-height:1.25}
+.lsFoot>span{gap:1.66em}
+.lsLink,.lsWear{gap:.38em;font-weight:790;color:var(--lt)}
+.lsLink:hover,.lsWear:hover{color:var(--lr)}
+
+/* Flight report */
+.lsFinish{padding:2.41em 2.824em 1.96em;width:min(94%,36em)}
+.lsFinish header{gap:.698em;font-weight:800;font-size:1.096em;color:var(--lt)}
+.lsFinish header span{color:var(--lb);flex:1}
+.lsFinish .lsExit{font-size:.92em}
+.lsSeal{gap:1.056em;padding:2.053em 0 1.63em}
+.lsSeal .lsMedal{font-size:3.792em;box-shadow:inset 0 0 0 .078em currentColor,0 .106em currentColor;border:.085em solid;transform:rotate(-14deg)}
+.lsSeal small{font-size:.998em;color:var(--lt);letter-spacing:.069em;font-weight:820}
+.lsSeal h1{font-size:3.242em;line-height:1.208;font-weight:950;transform:skew(-7deg)}
+.lsSeal>span:last-child{margin-left:auto;text-align:right;font-size:1.131em;font-weight:763}
+.lsSeal b{display:block;color:#ae6115;font-size:.92em;margin-top:.38em}
+.lsSay{border-block:1px dashed #9fb0b1;padding:1.218em 0;gap:1.19em;line-height:1.567;font-weight:620;font-size:1.103em}
+.lsEndActions{margin:1.55em 0}
+.lsEndActions button{padding-inline:1.12em}
+.lsFinish footer{font-size:.972em}
+.lsFinish footer .lsRatio{font-size:.9em}
+/* Contextual flight coach */
+.lsTraining #hud :is(#goalBox,#area,#combo,#keys,#radioCall,#strings,#way,#splash,#watch,#prizes,#interact,#destinations,#wallet,#mapPod,#coilLaunch,#coilGuide,#dialPod,#orbitPod,#orbitHud,#rangeline,#notice){display:none!important}
+.lsTraining.hand #phone #pg{display:none!important}
+.lsTraining.hand #phone .lsPress{box-shadow:0 0 0 2px #3bffeb,0 0 0 6px #08203b8c;color:#fffbea;border-color:#cfffff;background:#007b82f2}
+.lsTraining.hand #phone .lsHit{background:#ffc931!important;color:#212440!important;border-color:white!important;box-shadow:0 0 0 2px #ffda50,0 0 16px #ffbb56}
+#lsHud{--call:#72ffeb;position:absolute;inset:0;font-size:clamp(13px,min(1.236vw,2.179vh),24px);color:#fcffef;letter-spacing:.015em;font-weight:704}
+#lsHud.lsGold{--call:#ffde57}
+#lsHud.lsMiss{--call:#ff9774}
+.lsBadge{position:absolute;left:var(--gutter);top:var(--top);background:linear-gradient(111deg,#0a1839f0,#082343af);padding:.953em 1.263em 1.167em;border-left:.267em solid #78f5ed;border-radius:.278em;min-width:18.4em;box-shadow:0 5px 23px #0c1d333d}
+.lsBadge header,.lsBadge>div,.lsCard,.lsCard section,.lsHints,.lsHints b{display:flex;align-items:center}
+.lsBadge header{gap:.493em;font-weight:758;color:#84fff3;font-size:.87em;letter-spacing:.084em}
+.lsBadge>div{justify-content:space-between;gap:1.69em;line-height:1.24;margin:.365em 0}
+.lsBadge strong{font-size:1.48em;font-weight:860;transform:skew(-5deg)}
+.lsBadge i{color:#ffe672;font-size:.832em}
+.lsBadge p{font-size:.933em;color:#e2edff}
+.lsBadge .lsMarks{gap:.378em;transform:skewX(-16deg);margin:.768em 0 0}
+.lsMarks i{flex:1;height:.246em;background:#bbcce54d}
+.lsMarks i.now{background:var(--call)}
+.lsMarks i.passed{background:#83fcea}
+.lsLive{position:absolute;bottom:max(10.1%,3.992em);left:50%;transform:translateX(-50%);max-width:95%}
+.lsCard{gap:1.13em;border:1px solid #d5fff751;box-shadow:0 .53em 1.256em #06142b5c;background:linear-gradient(97deg,#0a1d3cf7,#122344e3);border-radius:.88em;line-height:1.24;padding:.938em 1.33em 1.11em 1.02em;position:relative;isolation:isolate;overflow:hidden;min-width:25.37em}
+.lsCard .portrait{width:4.47em;border:2px solid var(--call);border-radius:50%}
+.lsCard section{gap:.7em;margin-bottom:.42em;color:var(--call)}
+.lsCard em{font-size:1.587em;font-weight:860;transform:skewX(-6deg)}
+.lsCard kbd,.lsHints kbd{display:grid;place-items:center;min-width:2em;line-height:1.145;border-radius:.23em;font-family:var(--digits);font-weight:874;border:0}
+.lsCard kbd{font-size:1.235em;background:var(--call);padding:.194em .642em;color:#101d39;box-shadow:0 .123em #718e94}
+.lsCard b{font-size:1.034em;color:#f7f5eb;letter-spacing:.043em;font-weight:660}
+.lsMeter{display:block;position:absolute;inset:auto .18em 0 .18em;height:.31em;background:#cadfff30}
+.lsMeter span{display:block;transform-origin:left center;will-change:transform;width:100%;height:100%;background:var(--call)}
+.lsGold .lsCard{border-color:var(--call);box-shadow:inset 0 0 1.768em #ffc96434,0 0 1.41em #ffc76339}
+.lsHints{position:absolute;bottom:3.6%;left:50%;transform:translateX(-50%);font-size:.962em;gap:1.307em;line-height:1.16}
+.lsHints b{gap:.466em;color:#fff;text-shadow:0 1px 3px #10142e,0 1px 5px #14173a}
+.lsHints kbd{color:#fff6df;padding:.244em .481em;background:#101e37bf;box-shadow:inset 0 0 0 1px #fffbdf96}
+.lsAuto .lsBadge i{color:#16213d;background:#ffda49;padding:.219em .465em;border-radius:.286em}
+.hand .lsLive{top:var(--top);bottom:auto}
+@media(max-height:490px) and (min-aspect-ratio:6/5){
+ #layer.school{--lf:min(1.598vw,2.623vh)}
+ .lsPage{width:min(95%,89em);height:96%}
+ .lsHeader{padding-block:.741em .46em}
+ .lsCaption{padding-block:.75em .84em}
+ .lsHeader>svg{width:3.141em;height:3.141em}
+ .lsLead{margin-block:.6em}
+ .lsFoot{padding-block:.568em}
+ .lsAside{padding-block:.98em;gap:.89em}
+ .lsExit{width:3.11em;height:3.11em}
+ .lsOption strong{font-size:1.288em}
+ .lsLead p,.lsGoals,.lsRate{font-size:1.085em}
+ .lsFinish{font-size:1.07em;width:40em;padding-block:1.23em}
+ .lsSeal{padding:1.21em 0}
+ .lsSay{padding:.8em 0}
+ .lsEndActions{margin:1.088em 0}
+}
+@media (min-aspect-ratio:6/5) and (max-width:957px){
+ .lsGoals{flex-direction:column;gap:.33em}
+ .lsAside{padding-inline:1.2em}
+}
+@media(max-aspect-ratio:6/5){
+ #layer.school{--lf:clamp(9.25px,min(3.16vw,1.78vh),21px)}
+ .lsPage{width:min(94%,42em);height:min(96%,64em)}
+ .lsHeader{padding:1em 1.095em .723em;gap:.622em}
+ .lsHeader>svg{width:3em;height:3em}
+ .lsHeader h1{font-size:1.76em}
+ .lsHeader .lsPrize{padding-right:.84em}
+ .lsPrize .ic{display:none}
+ .lsRatio{gap:.3em;padding-inline:.12em}
+ .lsRatio .ic{margin-left:.312em}
+ .lsExit{margin-left:.068em}
+ .lsBody{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1.3fr) minmax(0,1fr)}
+ .lsAside{padding:.791em 1.247em 1.109em;gap:.772em;border:0;border-top:1px dashed #a1bcb5}
+ .lsCaption{padding:.81em 1.26em .94em}
+ .lsTicket{left:.93em;top:.828em}
+ .lsPlace{right:.866em;bottom:.744em}
+ .lsTitle h2{font-size:1.819em}
+ .lsTitle b{font-size:.913em}
+ .lsLead{gap:.739em;margin:.62em 0 .553em;line-height:1.424}
+ .lsLead p{min-height:2.842em;font-size:1em}
+ .lsLead .portrait{width:3.02em}
+ .lsGoals{font-size:.843em;flex-direction:column;gap:.233em;line-height:1.376}
+ .lsGrid{gap:.548em}
+ .lsOption{padding-inline:.765em;gap:.616em;line-height:1.1}
+ .lsOption strong{font-size:1.1em}
+ .lsMedal{font-size:.833em}
+ .lsWatch,.lsGo{padding:.782em 1.163em}
+ .lsFoot{padding:.756em 1.235em}
+ .lsFinish{padding:1.43em}
+ .lsFinish .lsMedal{font-size:3.1em}
+ .lsSeal h1{font-size:2.53em}
+}
+@media(max-aspect-ratio:6/5) and (max-height:750px){
+ .lsFoot{display:none}
+ .lsLead{margin-block:.427em}
+ .lsCaption{padding-block:.694em}
+ .lsTitle h2{font-size:1.65em}
+ .lsGrid{gap:.44em}
+}
+@media(max-aspect-ratio:6/5) and (min-aspect-ratio:4/5){
+ #layer.school{--lf:clamp(9.7px,min(1.894vw,2.149vh),20px)}
+ .lsPage{width:min(94%,50em)}
+ .lsLead p{min-height:auto}
+ .lsCaption{padding-block:.71em}
+ .lsGoals{flex-direction:row;gap:1.412em;font-size:.953em}
+ .lsAside{padding-block:.6em;gap:.51em}
+ .lsGo,.lsWatch{padding-block:.575em}
+}
+@media (max-aspect-ratio:6/5) and (max-height:510px){
+ .lsPhoto{display:none}
+ .lsFocus{display:block}
+ .lsBody{grid-template-rows:auto minmax(0,1fr)}
+ .lsCaption{padding:.763em 1.374em}
+ .lsAside{padding-block:.5em;gap:.427em}
+ .lsFoot{display:none}
+}
+@media(max-width:1059px),(max-height:590px){
+ #lsHud{font-size:clamp(10.69px,min(1.507vw,2.756vh),14.84px)}
+ .lsBadge{min-width:15.12em;padding:.682em 1em .863em}
+ .lsBadge p{font-size:.885em}
+ .lsCard{min-width:22.18em;gap:.796em;padding:.712em .989em .868em .877em}
+ .lsCard .portrait{width:3.69em}
+}
+@media(max-width:940px) and (min-aspect-ratio:6/5){
+ .hand .lsLive{top:var(--top);left:48.32%}
+ .hand .lsBadge{min-width:13.57em}
+ .hand .lsBadge p{display:none}
+ .hand.lsTraining #tools #viewMap,.hand.lsTraining #tools #camera{display:none}
+}
+@media(max-width:729px) and (min-aspect-ratio:6/5){
+ .hand .lsBadge{min-width:11.847em;font-size:.9em}
+ .hand .lsLive{left:52%}
+ .hand .lsBadge>div i{display:none}
+}
+@media(max-aspect-ratio:6/5){
+ #lsHud{font-size:clamp(11.58px,min(3.121vw,2.187vh),18.6px)}
+ .hand .lsLive{top:calc(var(--top) + 10.128em)}
+ .lsHints b{white-space:nowrap}
+ .lsTraining #tools #viewMap,.lsTraining #tools #camera{display:none}
+ .lsBadge{min-width:14.895em}
+}
+@media(min-aspect-ratio:6/5) and (max-height:415px){
+ .lsHints{bottom:2%}
+ .lsLive{bottom:max(10%,2.85em)}
+}
+
+@media(max-aspect-ratio:6/5){
+ .lsHeader small{white-space:nowrap;font-size:.722em}
+ .lsHeader .lsPrize{flex:none;padding-right:.66em}
+ .lsHeader .lsPrize span{font-size:.784em}
+ .lsHeader .lsRatio,.lsHeader .lsPrize b{white-space:nowrap}
+ .lsHeader .lsRatio{font-size:.88em}
+ .lsHeader{gap:.602em}
+}
+@media(max-width:359px) and (max-aspect-ratio:6/5){
+ .lsHeader .lsPrize{display:none}
+ .lsHeader .lsRatio{margin-left:auto}
+}
+
+.lsPage{grid-template-columns:minmax(0,1fr)}
+@media(max-aspect-ratio:6/5){
+ .lsHeader .lsRatio{margin-left:auto;gap:.208em}
+ .lsHeader .lsPrize{margin-left:0}
+ .lsHeader small{font-size:0}
+ .lsHeader small:after{content:'SH · 07';font-size:calc(var(--lf)*.743)}
+ .lsHeader h1{white-space:nowrap;font-size:1.672em;letter-spacing:.036em}
+ .lsFoot>span{gap:.94em}
+ .lsFoot>span:first-child{font-size:0}
+ .lsFoot>span:first-child:after{content:'回车 练习　T 示范';font-size:calc(var(--lf)*.896)}
+ .hand .lsFoot>span:first-child:after{content:'点选课程开始'}
+}

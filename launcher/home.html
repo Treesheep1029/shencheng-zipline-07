@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>申城飞索 07 · 夜航珍藏版</title>
+<style>/*STYLES*/</style>
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<symbol id="away" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8Z" fill="currentColor"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 20c0-2-5-3-10-2V4c3-1 8-1 10 2 2-3 7-3 10-2v14c-5-1-10 0-10 2Zm0-14v14"/></symbol>
+<symbol id="pencil" viewBox="0 0 24 24"><path d="m3 16-1 6 6-1 14-14-5-5Zm11-11 5 5"/></symbol>
+<symbol id="film" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M6 3v18m12-18v18M2 9h4m-4 6h4m12-6h4m-4 6h4M6 12h12"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M3 15v5h18v-5M6 9l6-6 6 6m-6-6v13"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m6 8 6 7 6-7"/></symbol>
+</svg>
+<header class="nav wrap">
+<a href="#top" class="station"><svg aria-hidden="true" viewBox="0 0 60 30"><path d="M1 15h6m5-5v10m6-16v22m6-20v18m6-12v6m6-9v12m6-17v22m6-17v12m6-6h5"/></svg>FM 107.7 <b>午夜电台</b></a>
+<nav aria-label="快速导航"><a href="#mail">飞行图</a><a href="#work">创作台</a><a href="申城飞索07·夜航手册.html">夜航手册<svg class="ic"><use href="#away"/></svg></a></nav>
+</header>
+<main>
+<section class="banner wrap">
+<img class="cover" src="ASSET:cinemacat" alt="阿七抓住飞索，从黄浦江边的跑车上方跃过，红围巾在夜空中飘起">
+<div class="mast">
+<div class="series"><span></span> SHANGHAI　/　夜航珍藏版</div>
+<h1>申城飞索<i>07</i></h1>
+<div class="radio"><b>午夜电台</b><span>MIDNIGHT RADIO</span></div>
+<p>末班车快到了。<br>抓住钟楼的飞索，去江对岸接那通电话。</p>
+<div class="buttons">
+<a class="mainlink" id="launch" href="申城飞索07·午夜电台.html"><svg class="ic"><use href="#play"/></svg>进入游戏</a>
+<a class="learn" href="申城飞索07·夜航手册.html#leaf09"><svg class="ic"><use href="#book"/></svg>飞索图解</a>
+</div>
+</div>
+<div class="serial">VOL. 07 &nbsp; / &nbsp; VER. 8.2</div>
+</section>
+<div class="wrap control">
+<span><kbd>鼠标</kbd> 晃动转视角</span><span><kbd>WASD</kbd> 沿视角移动</span><span><kbd>左键</kbd> 射出飞索</span><span><kbd>空格</kbd> 跳跃 / 二段跳</span><span><kbd>Esc</kbd> 暂停</span>
+<a href="申城飞索07·夜航手册.html#leaf39">原版键表 <svg class="ic"><use href="#next"/></svg></a>
+</div>
+<p class="wrap swingNote"><strong>新版身法</strong>　按住左键摆荡，向上摆时松手飞出，或按空格弹射。靠墙按空格贴住，再按蹬墙跳。按住 Shift + W 快速爬墙。<br>夜航手册保留原版键位。新版键位请看游戏内的「操作指南」。</p>
+<section id="mail" class="wrap section">
+<div class="over"><b>01</b> 城市放映室　/　FLIGHT LOG</div>
+<div class="titlebar"><h2>七封风线来信</h2><div class="stat">21 街区　/　94 道光门　/　9.86 公里</div></div>
+<p class="sub">沿着七封信，追一块被江风吹走的银幕。每飞完一段就能读到回信，集齐七封可以剪一部自己的电影。</p>
+<noscript>请用支持 JavaScript 的桌面浏览器打开本地游戏。</noscript>
+<div class="board">
+<div class="plot">
+<canvas id="map" width="800" height="640" aria-label="飞行路线俯视图，亮点按回放时间移动">请用支持绘图的浏览器打开。</canvas>
+<div class="north"><svg viewBox="0 0 20 22"><path d="M10 1 19 21 10 16 1 21Z" fill="currentColor"/></svg>北</div>
+<div class="legend"><span>来信</span><span class="self" hidden>我的最佳</span></div>
+<div class="metric"><b id="meters">—</b><small>米</small><em id="motion">来信高度</em></div>
+</div>
+<div class="details">
+<div class="choose" aria-label="选择航线" role="group"></div>
+<div class="airline"><span id="where"></span><span id="sky"></span></div>
+<h3 id="name"></h3>
+<p class="clue" id="clue"></p>
+<div class="facts"><div><strong id="len"></strong><span>航线长度</span></div><div><strong id="rings"></strong><span>光门</span></div><div><strong id="time"></strong><span>来信用时</span></div></div>
+<a class="take" href="申城飞索07·午夜电台.html#letter1" id="race">打开第一封来信 <svg class="ic"><use href="#next"/></svg></a>
+</div>
+</div>
+<div class="sectioncut">
+<div class="legendtext"><b>飞行高度</b><span id="statusRef"></span><span id="statusMe" hidden></span><span>拖动曲线看动作</span></div>
+<canvas id="profile" width="1000" height="74" aria-label="高度随时间变化，竖线标记来信的光门。也可使用下方时间滑块。"></canvas>
+</div>
+<div class="scrub">
+<button id="run" aria-label="播放航线"><svg class="ic"><use href="#play"/></svg></button>
+<output id="elapsed">0.00</output>
+<input type="range" min="0" step="0.01" value="0" id="timeline" aria-label="飞行回放时间">
+<output id="duration"></output>
+<button id="rate" title="切换回放速度" aria-label="切换回放速度">1×</button>
+</div>
+<div class="storyboard">
+<div class="explain"><span class="kicker" id="gateTitle">光门分段</span><span class="hint" id="gateHint">选一道门，回看抵达的瞬间。</span></div>
+<div class="splits" aria-label="各道光门时间" role="group"></div>
+<div class="mydata">
+<div><b id="verdict">哪一段还能再快一点？</b>
+<p id="msg" role="status">先用示范试试，或从「设置与存档」导出自己的存档来对照。仅在本页读取，关闭后清除。</p></div>
+<div class="compare">
+<input type="file" id="file" accept=".json,application/json" hidden>
+<button class="soft" id="demo">看示范对照</button>
+<button class="soft" id="loop" aria-pressed="false" hidden>慢放这段</button>
+<button class="soft" id="clear" hidden>清除对照</button><button id="import"><svg class="ic"><use href="#upload"/></svg>读入存档</button></div>
+</div>
+</div>
+</section>
+<section class="wrap section" id="work">
+<div class="over"><b>02</b> 改自己的版本　/　STUDIO</div>
+<div class="titlebar"><h2>今晚，你来当导演</h2></div>
+<div class="edit">
+<article>
+<img src="ASSET:lastprojection" alt="阿七和白露在露天影院看电影">
+<div><span class="kicker">SHIFT + O　/　42 秒</span>
+<h3>把七段飞行剪成片尾</h3>
+<p>先看预告片。七封信都飞完，再选「剪我的片尾」，试试换机位、横竖画幅和片尾署名。打开游戏音乐，可以把所选的曲子一起录进去。</p>
+<a href="申城飞索07·午夜电台.html#letter">去放映室 <svg class="ic"><use href="#away"/></svg></a>
+<a href="申城飞索07·夜航手册.html#leaf38">剪辑教程</a></div>
+</article>
+<article>
+<img src="ASSET:duocast" alt="午夜电台的阿七和白露从上海夜空中飞过">
+<div><span class="kicker">SHIFT + K　/　我的第一版</span>
+<h3>从「夏夜快递」开始改</h3>
+<p>在创作台点「读工程」，选择「夜航特典」里的夏夜快递。改片名、天气、车和对白，点「试玩」。满意后先「存工程」，再「导出游戏」。</p>
+<a href="申城飞索07·午夜电台.html#studio" id="studio">打开创作台 <svg class="ic"><use href="#pencil"/></svg></a>
+<a href="夜航特典/夏夜快递.json" download="夏夜快递.json">下载样例</a>
+<a href="申城飞索07·夜航手册.html#leaf33">操作图解</a></div>
+</article>
+</div>
+<div class="footfaq">
+<details><summary>第一次运行，或从早期版本继续玩<svg class="ic"><use href="#arrow"/></svg></summary>
+<p>请完整解压，用开启硬件加速、支持 WebGL 2 的桌面浏览器打开。首次启动会解码约 110 MB 的本地游戏。也可以单独打开「申城飞索07·午夜电台.html」。触屏优先横屏，系统文件预览器可能无法运行游戏。</p>
+<p>在旧版「设置与存档」里先导出存档。如有未保存的创作台工程，也请单独导出。进入新版后再导入对应的文件。不同文件位置和浏览器可能使用不同的本地存储。导入前备份当前进度。</p>
+<a href="申城飞索07·夜航手册.html#leaf36">查看存档图解 <svg class="ic"><use href="#away"/></svg></a>
+</details>
+<details><summary>自己改地图、规则、航线和配音<svg class="ic"><use href="#arrow"/></svg></summary>
+<p>复制「申城飞索07·源码」文件夹，在副本中打开「开始修改.md」和「代码地图.md」。附七份工程样例、七条带回放的航线和本地构建脚本。已装 Node.js 20 及以上和 npm 的 Apple 芯片 Mac 可离线构建，其他平台参照指南安装依赖。</p>
+<p>主线含四个原创合成声线，个别字音和停顿可能不自然。可在创作台「对白」里换成自己有权使用的 0.4 至 12 秒录音。导出的游戏和工程都会包含录音。</p>
+<a href="申城飞索07·源码/开始修改.md">开始修改 <svg class="ic"><use href="#away"/></svg></a>
+<a href="申城飞索07·源码/代码地图.md">代码地图 <svg class="ic"><use href="#away"/></svg></a>
+</details>
+</div>
+</section>
+</main>
+<footer class="wrap"><b>FM 107.7　/　申城飞索 07</b><a href="申城飞索07·夜航手册.html">交互手册</a><a href="申城飞索07·夜航手册.pdf">PDF 手册</a><a href="#top">回到顶部 ↑</a></footer>
+<script>/*APP*/</script>
+</body>
+</html>

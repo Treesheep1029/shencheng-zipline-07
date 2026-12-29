@@ -1,0 +1,41 @@
+[
+  {
+    "line_id": "story_000",
+    "character_id": "bailu",
+    "text": "阿七，听得见吗？[pause]今晚零点，申江最后一根老天线就要关了。",
+    "voice_id": "eve",
+    "language": "zh",
+    "speed": 1.01,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "line_id": "story_001",
+    "character_id": "aqi",
+    "text": "[breath]我在外滩屋顶。刚刚有个声音，在叫我的车号。",
+    "voice_id": "rex",
+    "language": "zh",
+    "speed": 1.04,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  },
+  {
+    "line_id": "story_036",
+    "character_id": "cenyin",
+    "text": "最后一位，[pause]是守在收音机旁边等我的<slow><soft>你。</soft></slow>每次最后一首歌，我都放给你听。",
+    "voice_id": "luna",
+    "language": "zh",
+    "speed": 0.91,
+    "output_format": {
+      "codec": "wav",
+      "sample_rate": 48000
+    },
+    "replace": {}
+  }
+]

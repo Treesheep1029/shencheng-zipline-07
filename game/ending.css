@@ -1,0 +1,27 @@
+#layer.ending{display:block;background:none;backdrop-filter:none;z-index:7;--matte:clamp(25px,6.5vh,85px)}
+.matte{position:absolute;left:0;width:100%;height:var(--matte);background:#070a1c}
+.bottomMat{bottom:0}
+.topMat{top:0}
+#recapper{position:absolute;inset:0}
+.aired,.endControls,.episodeEnd,#narrative,.movieLine,#shutters{position:absolute}
+.aired,.endControls{display:flex;gap:12px;align-items:center;top:calc(var(--matte) * .5);transform:translateY(-50%);font-size:clamp(13px,1.06vw,17px)}
+.aired{left:var(--gutter);font-weight:660;letter-spacing:.1em}
+.aired .ic,.aired b{color:var(--signal)}
+.aired b{font:760 1.03em var(--digits)}
+.endControls{right:var(--gutter);gap:12px}
+.endControls .round{width:calc(var(--matte) * .76);height:calc(var(--matte) * .76);min-height:26px;min-width:26px;max-width:43px;max-height:43px}
+.endControls .ic{width:1.1em;height:1.1em}
+.skipPiece{display:flex;gap:8px;align-items:center;margin-left:13px;font-weight:670}
+.skipPiece:hover{color:var(--gold)}
+.episodeEnd{bottom:14%;left:6.81%;opacity:0;text-shadow:0 2px 7px #110e2e;transition:transform .5s,opacity .36s;transform:translateY(16px) skew(-7deg);background:radial-gradient(ellipse at 15% 43%,#0f0d2c9a,transparent 72%);padding:33px 8% 27px 4%;margin-left:-4%}
+.episodeEnd.liveTitle{opacity:1;transform:translateY(0) skew(-7deg)}
+.episodeEnd small{font-weight:720;font-size:clamp(14px,1.3vw,24px);letter-spacing:.16em;color:var(--signal)}
+.episodeEnd h1{font-size:clamp(28px,4.17vw,85px);color:#fffcf0;margin:6px 0 12px;letter-spacing:.04em}
+.episodeEnd i{display:block;width:39%;height:4px;background:var(--signal);transform:skew(-25deg)}
+#narrative{left:50%;bottom:calc(var(--matte) * .5);translate:-50% 50%;font-weight:650;max-width:92%;width:max-content;letter-spacing:.07em;line-height:1.62;text-align:center;font-size:calc(clamp(15px,1.52vw,26px) * var(--caption));text-shadow:0 2px 5px #0a1025,1px 0 3px #101329,-1px 0 3px #101329}
+.movieLine{bottom:0;height:3px;background:#ffffff12;left:0;right:0}
+.movieLine i{display:block;height:100%;background:var(--signal);transform-origin:left}
+#shutters{inset:0;background:#060b18;z-index:-1;pointer-events:none}
+.encoreActions{display:flex;gap:10px;flex-wrap:wrap;width:100%;margin-top:4px}
+.encoreActions .btn{padding:10px 14px;gap:8px!important}
+.encoreActions .btn.main{flex:1}

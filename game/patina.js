@@ -1,0 +1,34 @@
+export const clinker=`
+   vec3 n=inverseTransformDirection(normal,viewMatrix);
+   vec3 p=wPoint;
+   vec2 course=vec2(abs(n.x)>abs(n.z)?p.z:p.x,p.y)*vec2(2.69,6.109);
+   course.x+=.5*mod(floor(course.y),2.);
+   vec2 local=fract(course),bevel=min(local,1.-local);
+   float sharp=1.-smoothstep(.29,1.15,max(fwidth(course.x),fwidth(course.y)));
+   float edge=1.-smoothstep(.027,.058,min(bevel.x,bevel.y*.48));
+   float moss=snoise(p.xy*.66+p.z*.17);
+   float weather=.33*hash(floor(course))+.23*moss;
+   float mortar=sharp*edge*(1.-smoothstep(.48,.69,abs(n.y)));
+   float chip=step(.976,hash(floor(vec2(p.x+p.z,p.y)*35.)))*sharp;
+   float wet=smoothstep(.59,.73,moss)*fDamp;
+   vec3 brick=outgoingLight*(.716+weather+.306*chip-.23*wet);
+   vec3 pointing=brick+mix(vec3(.174,.153,.132),vec3(.026,.038,.057),fNight);
+   outgoingLight=mix(brick,pointing,mortar*.79);
+   outgoingLight+=lanternGlow(p)*.531;
+   outgoingLight+=.084*fMid*wet;
+`;
+export const brasswork=`
+   vec3 no=inverseTransformDirection(normal,viewMatrix);
+   vec3 eye=normalize(wPoint-cameraPosition);
+   vec3 r=reflect(eye,no);
+   float fade=1.-abs(dot(no,eye));
+   float glint=pow(max(.0,dot(r,fDisk)),35.);
+   float lamp=pow(max(.0,dot(r,fSun)),14.);
+   float shine=smoothstep(.42,.61,r.y);
+   float stria=snoise(vec2(wPoint.x*.66+wPoint.z*1.63,wPoint.y*12.11));
+   vec3 sky=mix(fHorizon,fMid,smoothstep(-.41,.47,r.y));
+   vec3 metal=outgoingLight*(.806+.083*stria)+diffuseColor.rgb*(.186*(.631+fNight)+.106*shine);
+   metal+=mix(sky,sky*diffuseColor.rgb,.53)*(.081+.362*fade*fade);
+   metal+=mix(vec3(1.),diffuseColor.rgb,.21)*fGlow*(2.265*glint+.372*lamp+.048*shine);
+   outgoingLight=metal;
+`;

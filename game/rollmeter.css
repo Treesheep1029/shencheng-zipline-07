@@ -1,0 +1,46 @@
+#tideTrial{position:absolute;top:var(--top);left:var(--gutter);width:clamp(239px,23.3vw,390px);padding:1.034em 1.114em 1.06em 1.123em;background:linear-gradient(120deg,#0f1b38fa,#112a49ea);border-left:.32em solid #51efda;clip-path:polygon(0 0,100% 0,100% calc(100% - 1em),calc(100% - 1em) 100%,0 100%);text-wrap:pretty}
+#tideTrial:not([hidden])~:is(#goalBox,#area,#splash,#watch,#way,#routeInfo,#sqLive,#combo,#radioCall,#interact){display:none!important}
+#tideTrial header{display:flex;align-items:center;gap:.6em}
+#tdCountry{font-weight:800;font-size:.868em;color:#72e5ed;letter-spacing:.074em}
+#tideTrial ol{display:flex;gap:.237em;list-style:none;transform:skew(-21deg);padding:0;margin:0 0 0 auto}
+#tideTrial li{width:.957em;height:.692em;background:#506587}
+#tideTrial li[data-level="1"]{background:#5ff9d1}
+#tideTrial li[data-level="2"]{background:#ffc441}
+#tideTrial h3{font-size:1.342em;margin:.43em 0 .257em;font-weight:900}
+#tideTrial p{margin:0;font-size:.944em;line-height:1.469;color:#eaebfa}
+#tideTrial:is([data-phase=lock],[data-phase=gold],[data-rank="2"]) h3{color:#ffdc57}
+#tideDial{position:absolute;font-size:clamp(13px,1.094vw,21px);width:19.42em;transform:translate(-50%,0);top:72.5%;left:50%;background:linear-gradient(117deg,#060b1fe8,#183353ef);
+ color:#f9fcff;padding:.714em 1.114em .837em;filter:drop-shadow(0 3px 8px #070e244c);border-radius:.469em;border-bottom:.208em solid #60e2da}
+#tideDial.tCab{top:52%}
+#tideDial.tideGold{background:linear-gradient(114deg,#3a141cf9,#921f20de);border-color:#ffbf35}
+#tideDial header{display:flex;align-items:baseline;font-weight:850;gap:.737em}
+#tdNameR{font-weight:950;letter-spacing:.03em;white-space:nowrap}
+#tideDial.tideGold #tdNameR{color:#ffe268}
+#tideDial small{font-size:.801em;letter-spacing:.013em;color:#c6e6ed;margin-left:auto}
+#tdDist{font:italic 950 1.26em var(--digits);letter-spacing:.014em}
+#tideDial section{background:#698495a1;position:relative;margin:.585em 0 .217em;height:.48em;border-radius:.1em}
+#tideDial section i{position:absolute;top:-24%;height:148%;background:#ffbf30;box-shadow:0 1px 8px #ff7f2477;border-radius:.161em}
+#tideDial.preload section i{background:#68e9de}
+#tideDial section em{position:absolute;background:#fff;top:-97%;height:294%;width:.317em;transform:translateX(-50%);border-radius:.13em;box-shadow:0 0 .271em #04042a}
+#tideDial.tideFinish section{display:none}
+@media(max-height:534px),(max-width:753px){
+ #tideTrial{font-size:11.5px;width:min(31vw,218px);min-width:184px;padding:.687em .951em .866em}
+ #tideTrial h3{font-size:1.14em}
+ #tideTrial ol{gap:.13em}
+ #tideTrial li{width:.617em}
+ #tideDial{font-size:11.56px;width:16.041em;top:71.1%;padding:.53em .721em .65em}
+ #tideDial:not(.tideFinish) small{display:none}
+ #tdNameR{margin-right:auto}
+ .hand #tideTrial:not([hidden])~#dialPod{display:none!important}
+ .hand #tideTrial:not([hidden])~#mapPod{display:none!important}
+}
+@media(max-width:570px) and (orientation:portrait){
+ #tideTrial{width:min(calc(100vw - 116px),265px);font-size:clamp(12.1px,3.516vw,15px)}
+ #tideDial{top:58%;font-size:clamp(11px,2.936vw,14px)}
+ #tideDial.tCab{top:49.5%}
+}
+@media(max-height:473px) and (orientation:landscape){
+ #tideDial{top:77%;width:14.81em;font-size:10.5px}
+ #tideDial.tCab{top:56%}
+ #tideDial small{display:none}
+}

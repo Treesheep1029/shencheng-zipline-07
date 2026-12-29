@@ -1,0 +1,81 @@
+#coil{--ink:#67f9e2;position:absolute;left:50%;bottom:calc(var(--bottom) + 3.85em);translate:-50% 0;display:flex;align-items:center;gap:.8em;min-width:17.2em;border-radius:3.9em 1em 1em 3.9em;padding:.33em 1.24em .33em .35em;background:linear-gradient(103deg,#0a0d29f2 27%,#1a1636db);border:1px solid #feffff45;box-shadow:0 .31em 1em #0b0f233b;font-size:clamp(12px,1vw,16px);color:var(--paper);font-variant-numeric:tabular-nums;white-space:nowrap}
+#coil.hot{--ink:#ffdd4a;border-color:#ffdf63;box-shadow:0 0 1em #ffb52d9e}
+#coil .coilMeter{isolation:isolate;position:relative;width:5.1em;height:5.1em;display:grid;place-items:center}
+#coilFace,#coilFace>*{position:absolute;inset:0;border-radius:50%}
+#coilFace{background:#1e233a}
+#coilPhases{background:conic-gradient(var(--ink) var(--rev),#edefff2f var(--rev));mask:radial-gradient(transparent 49%,#000 52% 57%,transparent 60%)}
+#coilFace>i{background:repeating-conic-gradient(from -16.38deg,#ffd04a 0 32.76deg,transparent 32.76deg 90deg);mask:radial-gradient(transparent 58%,#000 60% 68%,transparent 70%)}
+#coilNeedle:before{content:'';position:absolute;left:50%;translate:-50% 0;top:-.06em;height:.94em;width:.288em;border-radius:.3em;background:white;box-shadow:0 0 .4em var(--ink)}
+#coilArc{font:900 italic 1.06em/1 var(--digits);position:relative}
+#coil>div+div{flex:1;display:flex;flex-direction:column;gap:.22em}
+#coil header{display:flex;align-items:baseline;justify-content:space-between;gap:1em;font-size:.913em}
+#coil small{font-family:var(--digits);font-size:.94em;opacity:.8}
+#coil strong{font-size:1.11em;line-height:1.4;color:var(--ink);font-weight:900}
+#coil label{opacity:.81;font-size:.814em}
+#hud.winding :is(#interact,#radioCall,#ghostDiff){visibility:hidden}
+.hand #coil{bottom:calc(var(--homeInset) + 1em)}
+#phone #pv.coilDown{background:#075f70e6;border-color:var(--sea)}
+#phone #pv.coilGold{background:#f2b326;color:#131332;border-color:white}
+@media(max-height:540px),(max-width:780px){
+  #hud.winding #keys{display:none}
+  #coil{font-size:10.5px;bottom:calc(var(--homeInset) + 1.23em);min-width:15.65em;padding:.21em 1em .21em .21em}
+  #coil .coilMeter{width:4.64em;height:4.64em}
+  #coil header{font-size:.92em}
+  #coil label{display:none}
+}
+@media(max-width:780px) and (orientation:portrait){
+  #coil{bottom:calc(var(--bottom) + 11.2em)}
+  .hand #coil{bottom:calc(var(--homeInset) + min(56vw,232px) + .21em);font-size:10px}
+}
+@media(max-height:540px) and (orientation:landscape){
+  .hand #coil{left:47%;bottom:calc(var(--homeInset) + 5.16em);font-size:9.7px}
+  #hud.winding #radioCall,#hud.winding #area{display:none}
+}
+@media(max-height:390px) and (max-width:660px){
+  .hand #coil{bottom:calc(var(--homeInset) + .5em);font-size:9px}
+}
+#coil.inCourse:not(.hot){--ink:var(--shine)}
+#coil.inCourse.hit{border-color:var(--ink)}
+#coil.inCourse #coilFace>i{background:conic-gradient(from calc(var(--tick) - 6deg),var(--ink) 0 12deg,transparent 12deg)}
+#coil.finalArc #coilFace>i{background:conic-gradient(from calc(var(--tick) - 16.38deg),var(--gold) 0 32.76deg,transparent 32.76deg)}
+#coilLaunch{position:absolute;bottom:calc(var(--bottom) + 4em);left:50%;translate:-50% 0;min-width:20em;text-align:center;display:grid;gap:.35em;padding:1em 2.4em;color:white;background:linear-gradient(95deg,transparent,#0c132be6 10% 90%,transparent);font-weight:650;line-height:1.44}
+#coilLaunch strong{font-size:1.34em;font-weight:900;color:var(--gold)}
+#coilLaunch small{color:var(--sea)}
+.onOrbit07 #hud :is(#interact,#radioCall,#splash,#area,#combo){display:none!important}
+.onOrbit07.hand #phone :is(#pc,#pg,#pe,#pbow,#pf,#pb,#pq,#pspace){display:none!important}
+.onOrbit07.hand #phone #pv{left:auto;right:calc(var(--r) + 13px);bottom:calc(var(--b) + 64px);border-radius:50%;width:76px;height:76px;font-size:1.35em;border-width:2px;border-color:var(--gold);color:#272043;background:var(--gold)}
+.onOrbit07.hand #phone #pv span{font-size:14px}
+.onOrbit07.hand #phone #pv.coilDown:not(.coilGold){background:#111a3bbb;color:white;border-color:var(--sea)}
+.onOrbit07.hand #phone #pshift{right:calc(var(--r) + 102px);bottom:calc(var(--b) + 76px)}
+.onOrbit07.hand #phone #ps{right:calc(var(--r) + 86px)}
+.onOrbit07.hand #phone #pr{bottom:calc(var(--b) + 8px)}
+.onOrbit07.hand #phone #pt{bottom:calc(var(--b) + 80px)}
+.onOrbit07.hand #coilLaunch{bottom:calc(var(--homeInset) + 2em)}
+@media(max-height:540px),(max-width:780px){
+ .onOrbit07 #keys{display:none}
+ #coilLaunch{font-size:11px;bottom:calc(var(--homeInset) + 1.3em)}
+ .onOrbit07.hand #coilLaunch{font-size:11px;gap:.2em;min-width:15.5em;bottom:calc(var(--homeInset) + 1.37em)}
+}
+@media(max-width:690px) and (orientation:portrait){
+ .onOrbit07.hand #phone #pr,.onOrbit07.hand #phone #pt{bottom:calc(var(--b) + 136 * var(--u))}
+ .onOrbit07.hand #phone #pv{bottom:calc(var(--b) + 62 * var(--u));width:calc(77 * var(--u));height:calc(77 * var(--u))}
+ .onOrbit07.hand #phone #pshift{bottom:calc(var(--b) + 80 * var(--u));right:calc(var(--r) + 106 * var(--u))}
+ .onOrbit07.hand #hud{--u:min(.257vw,1.11px)}
+ .onOrbit07.hand #coilLaunch{bottom:calc(var(--homeInset) + 195 * var(--u));font-size:10px;background:#12112bc9;border-radius:1em;padding:.6em .8em}
+ .onOrbit07.hand #hud #dialPod,.onOrbit07.hand #hud #mapPod{bottom:calc(var(--homeInset) + 227 * var(--u))}
+ .onOrbit07.hand #hud:has(#coilLaunch:not([hidden])) :is(#mapPod,#dialPod){display:none}
+ .onOrbit07.hand #coil{font-size:9.4px;bottom:calc(var(--homeInset) + 198 * var(--u))}
+ .onOrbit07.hand #hud.winding #dialPod{bottom:calc(var(--homeInset) + 254 * var(--u))}
+ .onOrbit07.hand #hud.winding #mapPod{bottom:calc(var(--homeInset) + 264 * var(--u))}
+}
+@media(max-width:628px) and (orientation:landscape){
+ .onOrbit07.hand #coilLaunch{bottom:calc(var(--homeInset) + 5.7em);font-size:9.5px}
+}
+.hand:not(.onOrbit07) #coilLaunch{bottom:calc(var(--homeInset) + 1.41em);max-width:27vw;min-width:18em}
+@media(max-aspect-ratio:1/1){
+ .hand:not(.onOrbit07) #coilLaunch{bottom:calc(var(--homeInset) + min(68vw,265px));font-size:10.6px;max-width:80vw}
+ .hand #hud:has(#coilLaunch:not([hidden])) :is(#mapPod,#dialPod,#notice){display:none}
+}
+@media(max-height:495px){
+ .hand:not(.onOrbit07) #coilLaunch{font-size:10px;bottom:calc(var(--homeInset) + 2.14em);padding:.72em 1em}
+}

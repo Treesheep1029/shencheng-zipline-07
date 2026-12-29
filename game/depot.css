@@ -1,0 +1,144 @@
+#layer.depot{display:block;padding:0;touch-action:auto;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% -24%,#31798d5e,transparent 65%),radial-gradient(ellipse at 4% 95%,#63435e91,transparent 52%),#0d192e;color:#fff2d9;font-size:clamp(12px,min(1.229vw,1.887vh),23px)}
+#layer.depot:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(135deg,#9af1ff0b 1px,transparent 1px) 0 0/1.431em 1.431em,repeating-linear-gradient(28deg,transparent 0 27%,#9bcae912 27.04% 27.16%,transparent 27.22% 31%,#79cbf306 31% 31.58%,transparent 31.64% 72%)}
+.depotScroll{display:grid;justify-content:center;align-items:center;width:100%;height:100%;overflow:auto;padding:max(1.19em,env(safe-area-inset-top)) .9em max(1.41em,env(safe-area-inset-bottom));touch-action:pan-y;overscroll-behavior:contain;scrollbar-width:thin}
+.depotSign{width:min(79em,94vw);display:grid;align-content:center;grid-template-columns:minmax(0,1.294fr) minmax(0,1fr);gap:1.17em 1.36em;line-height:1.4;font-weight:650;--text:#172439;--cream:#fff3d9}
+.depotSign :is(button,img){touch-action:manipulation}
+.depotSign button{font-weight:780;font-size:1em;color:inherit}
+.depotSign :is(h1,h2,figure,p,nav,header){margin:0}
+.depotSign>header,.depotSign>header aside,.depotBottom,.depotBottom>div,.fareMain header,.fareMain header span,.fareMain figcaption,.fareLegend,.fareOptions,.fareLine,.signFace,.fareChoices>footer,.fareChoices>nav button,.dayToggle,.tripGrid,.shiftHeading,.ticketHalf>small,.fareGo{display:flex;align-items:center}
+.depotSign>header,.depotBottom,.colorBar{grid-column:1/-1}
+.depotSign>header{gap:1.356em}
+.depotIcon{display:grid;place-items:center;color:#102035;font-size:1.756em;width:2.143em;height:2.143em;background:var(--route);border-radius:.62em .65em .1em .1em;box-shadow:0 .124em #0a1424,0 .234em var(--route)}
+.depotIcon svg{height:1.421em;width:1.421em}
+.depotSign>header h1{font-size:2.36em;letter-spacing:.02em;line-height:1.11;font-weight:920}
+.depotSign>header small{color:var(--route);font:780 .786em/1.08 var(--digits);letter-spacing:.143em}
+.depotSign>header aside{margin-left:auto;color:#ecf0f4;gap:.618em;font-size:.951em;font-weight:680}
+.depotSign>header aside b{font:850 1.177em var(--digits)}
+.depotSign>header aside svg{margin-left:.83em;color:var(--route);width:1.316em;height:1.316em}
+.depotSign>header .fareBack{width:2.834em;height:2.834em}
+.colorBar{display:grid;grid-template-columns:repeat(7,1fr);gap:.575em}
+.fareLine{position:relative;justify-content:center;gap:.61em;min-height:3.457em;background:#fff1;border:1px solid #e9fcff18;border-radius:.434em;box-shadow:inset 0 -.178em var(--id);padding:.159em .22em .295em;overflow:hidden}
+.fareLine b{font:italic 960 1.597em/1.2 var(--digits);color:var(--id)}
+.fareLine span{font-size:.922em}
+.fareLine.active{background:var(--id);color:var(--text);border-color:var(--id)}
+.fareLine.active b{color:inherit}
+.fareLine svg{height:.941em;width:.941em}
+.fareLine:hover{border-color:var(--id)}
+.fareMain{border-radius:.783em;background:#0d192e;box-shadow:0 .56em 1.71em #05091a45;overflow:hidden;display:flex;flex-direction:column;border:1px solid #ffffff33}
+.fareMain figure{position:relative;overflow:hidden;min-height:17em;flex:1 1 auto;touch-action:pan-y}
+.fareMain figure img{display:block;position:absolute;object-fit:cover;object-position:50% 47%;inset:0;width:100%;height:100%}
+.fareMain figcaption{position:absolute;inset:auto 0 0;gap:.791em;padding:4.9em 1.46em .91em;background:linear-gradient(transparent,#0b1228cb);justify-content:space-between;pointer-events:none}
+.fareMain figcaption strong{font-size:1.193em;letter-spacing:.077em}
+.fareMain figcaption b{font:740 .92em var(--digits);background:#152031a3;padding:.37em .52em;border-radius:.23em}
+.fareMain header{padding:1.04em 1.413em .49em;justify-content:space-between}
+.signFace{font-size:1.433em;gap:.66em;font-weight:860}
+.signFace b{font:italic 940 1.36em/1.28 var(--digits);background:var(--route);color:var(--text);border-radius:.16em;min-width:1.946em;text-align:center}
+.fareMain header span{color:var(--route);gap:.426em;font-size:.974em}
+.fareLegend{color:#cddae6;justify-content:space-between;gap:1em;margin:.291em 1.545em 1.111em;font-size:.92em}
+.stopList{display:grid;width:100%;position:relative;grid-template-columns:repeat(6,1fr);padding:0 .378em 1.214em}
+.stopList:before{content:'';position:absolute;height:.19em;background:var(--route);top:.844em;left:8.5%;right:8.5%;opacity:.676}
+.stopList button{position:relative;display:grid;justify-items:center;align-items:center;gap:.426em;padding:0 .079em;color:var(--cream)}
+.stopList i{display:grid;place-items:center;background:#1b2c46;color:#e6e7ef;border:2px solid var(--route);box-shadow:0 0 0 .301em #0d192e;font:800 .818em var(--digits);width:2.242em;aspect-ratio:1;border-radius:50%;margin-bottom:.425em}
+.stopList span{font-size:.888em;font-weight:710;line-height:1.17;letter-spacing:-.043em}
+.stopList .checked i{color:var(--route)}
+.stopList .active i,.stopList button:hover i{background:var(--route);color:var(--text);box-shadow:0 0 0 .241em #0d192e,0 0 0 .372em var(--route)}
+.stopList .active span,.stopList button:hover span{color:var(--route)}
+.depotSign .fareChoices{display:grid;grid-template-rows:auto 1fr auto;position:relative;background:radial-gradient(#152b4411 .845px,transparent .954px) 0 0/.691em .691em,var(--cream);border-radius:.724em;color:var(--text);padding:1.362em 1.881em 1.587em;box-shadow:0 .63em 1.87em #050c2642;overflow:hidden}
+.fareChoices>nav,.shiftOptions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.68em}
+.fareChoices>nav{border-bottom:2px solid #132c44}
+.fareChoices>nav button{padding:.77em .33em .784em;font-size:1.151em;gap:.38em;border-radius:.311em .311em 0 0;justify-content:center}
+.fareChoices>nav button.active,.fareChoices>nav button:hover,.fareChoices .shiftOptions .active{color:var(--cream);background:var(--text)}
+.fareChoices>nav button .ic{width:.94em;height:.94em}
+.fareBody{min-height:20.87em;display:flex;flex-direction:column;justify-content:space-evenly;gap:1.13em;padding:2.073em 0 1.91em}
+.tripGrid{justify-content:space-between;padding:.287em 0}
+.tripGrid small{font-size:.91em;color:#545f69;display:flex;align-items:center;gap:.62em}
+.tripGrid b{display:block;font-size:1.481em;font-weight:890;margin-top:.32em;line-height:1.317;letter-spacing:-.02em}
+.tripGrid>.ic{width:1.623em;height:1.623em;margin:.71em .52em 0;color:#bc4a33}
+.tripGrid button{text-align:left;background:#c6452813;border:1px dashed #cc7357;color:#aa3627;padding:.606em .971em .723em;border-radius:.51em}
+.tripGrid button:hover{background:#c6452821}
+.fareBody p{font-size:1.119em;line-height:1.809;font-weight:620;text-wrap:pretty;letter-spacing:.022em}
+.fareOptions{gap:.5em;flex-wrap:wrap;justify-content:space-between}
+.dayToggle,.farePage{border:1px solid #37475650;border-radius:.419em;gap:.591em;padding:.808em .937em}
+.dayToggle:hover,.farePage:hover,.shiftOptions button:hover{background:#14192f12}
+.fareChoices footer{border-top:2px dashed #3747565c;position:relative;padding-top:1.381em;gap:.819em}
+.fareChoices footer:before,.fareChoices footer:after{background:#102038;content:'';position:absolute;top:0;border-radius:50%;width:1.96em;height:1.96em;translate:-50% -50%;left:-1.849em}
+.fareChoices footer:after{left:calc(100% + 1.849em)}
+.fareChoices .fareGo{gap:.928em;flex:1;padding:.964em .738em;justify-content:center;background:#14253c;color:#fff6e8;font-size:1.171em;border-radius:.39em}
+.fareGo:hover{background:#a4372a}
+.fareGo .ic{color:var(--route);width:1.23em;height:1.23em}
+.fareChoices .farePage{min-height:3.47em;display:grid;place-items:center}
+.ticketHalf>small,.shiftHeading{justify-content:space-between;font-weight:740;color:#8a362d;font-size:1em;gap:.56em}
+.ticketHalf h2{line-height:1.28;font-size:1.978em;font-family:"Songti SC",serif;font-weight:950}
+.ticketHalf p{font-size:1.159em}
+.fareChoices .shiftOptions button{display:grid;justify-items:center;padding:.922em .179em;border:1px solid #14253c4d;gap:.356em;border-radius:.573em}
+.shiftOptions small{display:flex;align-items:center;gap:.243em;font-size:.883em;font-weight:670}
+.depotBottom{justify-content:space-between;color:#fff7ddbe;font-size:.923em}
+.depotBottom>div{gap:1.25em}
+.depotBottom kbd{padding:.12em .43em;border:1px solid #fff6;border-radius:.241em;background:#fff1;margin-right:.32em}
+.depotBottom>span{font-size:.935em;letter-spacing:.041em}
+.shiftReport{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.387em;margin:.551em 0 1em}
+.shiftReport>div{padding:.62em;display:flex;align-items:center;justify-content:space-between;font-size:.897em;background:#fff1;border-radius:.23em;gap:.481em}
+.shiftReport span{color:#d8d8ed;font-size:.897em}
+.shiftReport strong{color:var(--gold)}
+@media(max-width:945px){
+ .depotSign{gap:.974em;width:95vw}
+ .fareLine{flex-direction:column;gap:.063em;padding:.453em 0 .612em}
+ .fareLine .ic{display:none}
+ .depotSign .fareChoices{padding:1.04em 1.156em 1.24em}
+ .fareChoices footer:before{left:-1.269em}
+ .fareChoices footer:after{left:calc(100% + 1.269em)}
+ .dayToggle,.farePage{padding:.656em}
+ .stopList span{max-width:4.12em}
+}
+@media(max-height:560px) and (orientation:landscape){
+ #layer.depot{font-size:clamp(10px,1.323vw,12px)}
+ .depotScroll{padding-block:.751em}
+ .depotSign{gap:.739em 1em;grid-template-columns:minmax(0,1.277fr) minmax(0,1fr)}
+ .fareMain figure{min-height:11em}
+ .depotSign>header h1{font-size:1.765em}
+ .depotSign>header small,.depotBottom{display:none}
+ .depotSign>header .depotIcon{font-size:1.17em}
+ .depotSign .fareChoices{padding:.634em .987em .886em}
+ .fareBody{min-height:16em;gap:.733em;padding:.976em 0}
+ .fareBody p{font-size:1.053em;line-height:1.57}
+ .fareChoices>nav button{padding:.591em .1em}
+ .fareMain header{padding:.6em 1.08em .29em}
+ .fareLegend{margin:.23em 1.33em .71em}
+ .fareLine{min-height:3.31em;flex-direction:row;gap:.34em}
+ .stopList{padding-bottom:.99em}
+ .stopList i{margin-bottom:.14em}
+ .fareChoices footer{padding-top:.826em}
+ .fareChoices .fareGo{padding:.731em .46em}
+ .fareChoices .shiftOptions button{padding:.553em .176em}
+}
+@media(max-width:731px) and (orientation:landscape){
+ .fareLine span{font-size:.829em}
+ .fareLine b{font-size:1.26em}
+ .depotSign>header aside{font-size:.934em}
+ .fareBody p{font-size:1em}
+ .tripGrid b{font-size:1.32em}
+ .fareGo .ic:last-child,.dayToggle .ic{display:none}
+}
+@media(max-aspect-ratio:1/1),(max-width:570px){
+ #layer.depot{font-size:clamp(11.3px,2.88vw,16px)}
+ .depotSign{width:94vw;grid-template-columns:minmax(0,1fr);gap:1.058em}
+ .depotSign>header{gap:.791em}
+ .depotSign>header h1{font-size:1.675em}
+ .depotSign>header small,.depotBottom>span{display:none}
+ .depotSign>header .depotIcon{font-size:1.194em}
+ .depotSign>header aside{font-size:.921em;gap:.343em}
+ .depotSign>header aside .ic{width:1.19em;margin-left:.285em}
+ .fareLine{flex-direction:column;padding:.471em 0 .495em;gap:.318em}
+ .fareLine span{font-size:.86em;max-width:3.13em;line-height:1.16}
+ .fareLine b{font-size:1.464em}
+ .fareMain figure{min-height:15.914em}
+ .fareMain header{padding:.851em 1.012em .36em}
+ .fareLegend{margin:.32em 1.1em .85em}
+ .stopList span{font-size:.91em}
+ .fareChoices>nav button{padding:.65em 0}
+ .fareBody{min-height:15.43em;gap:1.027em;padding:1.046em 0 1.33em}
+ .fareBody p{font-size:1.062em}
+ .fareChoices footer{padding-top:1.061em}
+ .depotBottom>div{gap:.5em}
+ .shiftReport{grid-template-columns:1fr}
+}

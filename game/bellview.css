@@ -1,0 +1,68 @@
+.chasingBells #hud :is(#splash,#area,#combo,#keys,#radioCall,#strings,#way,#prizes,#interact,#destinations){display:none!important}
+#bellDial{--bInk:#98ffef;--bMetal:#ffda78;--bRim:#f7b481;position:absolute;bottom:calc(var(--homeInset) + 1.72em);left:50%;translate:-50% 0;display:flex;align-items:center;gap:1.02em;background:linear-gradient(120deg,#2b132cf7,#251a33f3 46%,#09152beb);box-shadow:0 .3em 1.73em #2d0a2461,inset 0 0 0 .3em #1813287a;border:1.3px solid #ffcb9aa8;border-radius:3.46em .61em .61em 3.46em;padding:.72em 1.39em .72em .68em;white-space:nowrap;font-size:clamp(12px,1.08vw,20px);font-variant-numeric:tabular-nums}
+#bellDial.inGold{--bInk:#ffde66;background:linear-gradient(116deg,#5e1e32fd,#512031f5 46%,#311627f2);border-color:#ffda56;box-shadow:0 0 2.23em #ffd8516b,inset 0 0 0 2px #ffc15b6e}
+#bellDial.bumped{--bInk:#ff9a91}
+.bellStar{color:var(--bMetal);display:grid;place-content:center;justify-items:center;position:relative;border-radius:50%;border:1.25px solid currentColor;width:4.98em;height:4.98em;background:radial-gradient(ellipse at 50% 67%,#9d364a77,#ee5e6411 65%,transparent 67%);box-shadow:inset 0 0 0 .22em #4d102a,inset 0 0 0 .28em #fbb27ca6}
+.bellStar::before,.bellStar::after{content:"";position:absolute;display:block;inset:48% auto auto -.177em;width:.27em;aspect-ratio:1;transform:rotate(45deg);background:currentColor}
+.bellStar::after{inset:48% -.177em auto auto}
+#brSlot{font-size:2.07em;font-weight:900;line-height:1.12;font-style:italic;margin-right:.123em;letter-spacing:-.026em}
+#brUnit{font-size:.812em;letter-spacing:.21em;font-weight:700;margin-left:.23em}
+.bellMove{width:20.3em;display:grid;gap:.64em;margin:.111em 0}
+.bellMove header,.brTips{display:flex;align-items:center;justify-content:space-between;gap:.84em}
+#brAction{font-size:1.29em;font-weight:875;color:var(--bInk);line-height:1.225}
+#brFlower{font-size:.99em;line-height:1.12;font-weight:750;color:#ffdd98}
+#bellDial.steer #brFlower{color:#ffe6ce;font-size:1.114em;letter-spacing:.076em;text-shadow:0 0 .44em #ff6f69}
+.brGroove{height:.694em;background:repeating-linear-gradient(90deg,#ffffff1f 0 2px,transparent 2px 5%),#ffffff1c;border-radius:.12em;box-shadow:0 0 0 1px #020a20;position:relative}
+.brGroove span,.brGroove em{display:block;position:absolute;border-radius:.08em}
+.brGroove span{inset:0 auto 0 0;width:var(--brTrack);background:linear-gradient(90deg,#e96076,#ffab7f 56%,#ffffffa9)}
+.brGroove em{top:-.091em;bottom:-.091em;left:var(--brLo);width:var(--brWin);background:#ffd761;box-shadow:0 0 .96em #ffbf4463}
+.brGroove em::after{display:block;content:"";margin:auto;width:1px;height:100%;background:#8c591ea8}
+.brGroove i{display:block;position:absolute;top:-.28em;bottom:-.28em;width:.26em;border-radius:1em;left:var(--brTrack);translate:-50% 0;background:#fff;box-shadow:0 0 0 1.3px #221323,0 0 .6em white}
+.brGroove i::before{position:absolute;display:block;content:"";width:.56em;height:.56em;left:50%;translate:-50% 0;top:-.09em;background:#fff;transform:rotate(45deg);box-shadow:.073em .073em #37163277}
+.inGold .brGroove em{background:#ffeb7d;box-shadow:0 0 1em #ffbf44}
+.brief .brGroove em,.brief .brGroove i{display:none}
+.brief .brGroove span{background:linear-gradient(90deg,#d4496a,#ffc172)}
+#brTip,#brBonus{font-size:.933em;line-height:1.25;color:#fff3ec;font-weight:600}
+#brBonus{color:#ffca83;letter-spacing:.017em}
+.chasingBells.hand #phone :is(#pg,#pe,#pc,#pf,#pbow,#pshift,#porbit){display:none!important}
+.chasingBells.hand #phone #pspace{bottom:calc(var(--b) + 62px);right:calc(var(--r) + 27px);width:82px;height:82px;border-radius:50%;background:#48223adf;color:#ffdee0;border:2px solid #ff9c99}
+.chasingBells.hand #phone #pspace.held{background:#cafff8;color:#14152c;border-color:#50fff1}
+.chasingBells.hand #phone #pspace.brGold{background:#ffda54;color:#321435;border-color:#ffe998;box-shadow:0 0 13px #ffbb55ad}
+.chasingBells.hand #phone #pq{bottom:calc(var(--b) + 16px);right:calc(var(--r) + 181px)}
+.chasingBells.hand #phone #pb{bottom:calc(var(--b) + 88px);right:calc(var(--r) + 128px)}
+.chasingBells.hand #phone #ps{bottom:var(--b);right:calc(var(--r) + 95px)}
+@media(max-width:1060px),(max-height:572px){
+ #bellDial{font-size:11px;bottom:calc(var(--homeInset) + 1.173em)}
+ .chasingBells.hand #bellDial,#bellDial .bellMove{font-size:10.93px}
+ .chasingBells.hand #phone #pspace{bottom:calc(var(--b) + 47px);width:73px;height:73px;right:calc(var(--r) + 19px)}
+ .chasingBells.hand #phone #pb{right:calc(var(--r) + 106px);bottom:calc(var(--b) + 60px)}
+ .chasingBells.hand #phone #pq{right:calc(var(--r) + 132px);bottom:var(--b)}
+ .chasingBells.hand #phone #ps{right:calc(var(--r) + 72px)}
+}
+@media(max-width:820px) and (orientation:landscape),(max-height:426px){
+ .chasingBells.hand #bellDial{bottom:calc(var(--homeInset) + .2em)}
+ .chasingBells.hand #phone #pv{left:calc(var(--gutter) + 62px);bottom:calc(var(--b) + 129px)}
+ .chasingBells.hand #phone #pr,.chasingBells.hand #phone #pt{left:calc(var(--gutter) + 116px)}
+ #bellDial .bellStar{display:none}
+ #bellDial{border-radius:.5em;padding:.72em 1.05em}
+ #bellDial .bellMove{width:19.2em;font-size:10.5px}
+}
+@media (orientation:portrait){
+ .chasingBells #hud :is(#mapPod,#dialPod){display:none}
+ .chasingBells.hand #hud{--u:min(.257vw,1.16px)}
+ .chasingBells.hand #bellDial{bottom:calc(var(--homeInset) + min(55vw,253px));font-size:clamp(10.5px,2.93vw,14px)}
+ #bellDial .bellMove{font-size:1em;width:min(20.4em,61vw)}
+ .chasingBells.hand #phone #pr,.chasingBells.hand #phone #pt,.chasingBells.hand #phone #pv{bottom:calc(var(--b) + 137 * var(--u))}
+ .chasingBells.hand #phone #pt{left:calc(var(--r) + 5 * var(--u))}
+ .chasingBells.hand #phone #pr{left:calc(var(--r) + 58 * var(--u))}
+ .chasingBells.hand #phone #pv{left:calc(var(--r) + 112 * var(--u))}
+ .chasingBells.hand #phone #pspace{bottom:calc(var(--b) + 63 * var(--u));width:calc(83 * var(--u));height:calc(83 * var(--u));right:calc(var(--r) + 13 * var(--u))}
+ .chasingBells.hand #phone #pb{right:calc(var(--r) + 115 * var(--u));bottom:calc(var(--b) + 85 * var(--u))}
+ .chasingBells.hand #phone #pq{right:calc(var(--r) + 137 * var(--u));bottom:calc(var(--b) + 9 * var(--u))}
+}
+@media(max-width:359px) and (orientation:portrait){
+ #bellDial .bellStar{display:none}
+ #bellDial{border-radius:.6em}
+ #bellDial .bellMove{width:21.02em}
+ .chasingBells.hand #phone #ps{right:calc(var(--r) + 61 * var(--u))}
+}

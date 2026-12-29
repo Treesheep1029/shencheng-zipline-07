@@ -1,0 +1,23 @@
+{
+  "format": "Shencheng07.Studio.1",
+  "title": "江风拂晓",
+  "subtitle": "第一班轮渡",
+  "mark": "FIRST LIGHT",
+  "ink": 1,
+  "minute": 355,
+  "weather": 11,
+  "season": 0,
+  "scene": 1,
+  "inherit": true,
+  "lead": 1,
+  "car": 9,
+  "paint": 6,
+  "fund": 380,
+  "reach": 115,
+  "pull": 90,
+  "glide": 92,
+  "motor": 98,
+  "words": {},
+  "tickets": {},
+  "voices": {}
+}

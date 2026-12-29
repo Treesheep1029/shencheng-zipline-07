@@ -1,0 +1,26 @@
+{
+  "private": true,
+  "name": "shencheng-radio-07",
+  "version": "8.2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs release",
+    "debug": "node build.mjs",
+    "verify": "node verify.mjs && npm run check:tps && npm run check:swing && npm run check:polish",
+    "check:flight": "node check-flight.mjs",
+    "build:letters": "node build.mjs letters",
+    "build:home": "node launcher/build-home.mjs",
+    "check:tps": "node checks/check_tps_controls.mjs",
+    "check:swing": "node checks/check_swing_parkour.mjs",
+    "check:polish": "node checks/check_render_polish.mjs && node checks/check_camera_motion.mjs && node checks/check_hud_polish.mjs && node checks/check_cursor.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
