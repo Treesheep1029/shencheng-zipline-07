@@ -4,3 +4,5 @@ dist/
 *.log
 *.partial
 .xai_api_key
+
+dist-web/

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs release",
+    "build:web": "node build-web.mjs",
     "debug": "node build.mjs",
     "verify": "node verify.mjs && npm run check:tps && npm run check:swing && npm run check:polish",
     "check:flight": "node check-flight.mjs",

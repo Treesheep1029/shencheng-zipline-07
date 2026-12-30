@@ -8,10 +8,17 @@ export {songs};
 const getSong=id=>songs.find(s=>s.id===id);
 const levels={master:.76,music:.61,fx:.77,env:.63,voice:.96,channel:'auto'};
 const baseVolume={pass:.48,dash:.47,hit:.68,latch:.49,door:.54,ui:.44,radioTune:.45,ding:.55,wings:.81,camera:.71,tune:.84,scan:.34,skid:.33};
+const isUrl=s=>typeof s==='string'&&(/^(?:https?:|\.{0,2}\/)/.test(s));
 const b64=name=>{
   const s=name.startsWith('data:')?name:files[name],b=atob(s.slice(s.indexOf(',')+1)),bytes=new Uint8Array(b.length);
   for(let j=0;j<b.length;j++)bytes[j]=b.charCodeAt(j);
   return bytes.buffer
+};
+const loadBytes=name=>{
+  const s=(name.startsWith('data:')||isUrl(name))?name:files[name];
+  if(!s)return Promise.reject(Error('missing audio: '+name));
+  if(s.startsWith('data:'))return Promise.resolve(b64(s));
+  return fetch(s).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.arrayBuffer()})
 };
 const cap=(x,b=1)=>Math.max(0,Math.min(b,x)),approach=(a,b,t)=>a+(b-a)*(1-Math.exp(-t));
 export function audio(on,options={},changed=()=>{}){
@@ -87,11 +94,11 @@ export function audio(on,options={},changed=()=>{}){
         master.connect(analyser);analyser.connect(ctx.destination);
         // A second playhead borrows a reel without replacing a paused call.
         const reels=new Map();
-        spoken=voiceDeck(ctx,master,b64,applyVolume,failures,reels);
-        archive=voiceDeck(ctx,master,b64,applyVolume,failures,reels);
+        spoken=voiceDeck(ctx,master,loadBytes,applyVolume,failures,reels);
+        archive=voiceDeck(ctx,master,loadBytes,applyVolume,failures,reels);
         spoken.freeze(stopRadio);
         for(let id of Object.keys(files))if(!getSong(id)&&!id.startsWith('spoken')){
-           ctx.decodeAudioData(b64(id)).then(buffer=>{
+           loadBytes(id).then(buf=>ctx.decodeAudioData(buf)).then(buffer=>{
               decoded[id]=buffer;
               if(ambient.includes(id)||engine.includes(id))launchLoop(id)
            }).catch(()=>{failures.push(id)})
@@ -126,8 +133,14 @@ export function audio(on,options={},changed=()=>{}){
     if(deck.id!==id){
        if(deck.url)URL.revokeObjectURL(deck.url);
        clip.pause();deck.power=0;deck.vol.gain.value=0;
-       deck.url=URL.createObjectURL(new Blob([b64(id)],{type:'audio/mp4'}));
-       clip.src=deck.url;deck.id=id;clip.loop=config.channel!=='auto';
+       if(files[id].startsWith('data:')){
+          deck.url=URL.createObjectURL(new Blob([b64(id)],{type:'audio/mp4'}));
+          clip.src=deck.url
+       }else{
+          deck.url='';
+          clip.src=files[id]
+       }
+       deck.id=id;clip.loop=config.channel!=='auto';
     }else if(clip.ended)clip.currentTime=0;
     for(let e of decks)e.target=e===deck?1:0;
     if(instant){deck.power=1;gain(deck.vol,.6,.13)}

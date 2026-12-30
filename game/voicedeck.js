@@ -13,7 +13,7 @@ export function voiceDeck(ctx,output,bytes,refresh,failures,chapters=new Map()){
        chapters.delete(n);chapters.set(n,cached);return cached
     }
     const id='spoken'+n;
-    let p=Promise.resolve().then(()=>ctx.decodeAudioData(bytes(id))).catch(()=>{
+    let p=Promise.resolve().then(()=>bytes(id)).then(buf=>ctx.decodeAudioData(buf)).catch(()=>{
        if(!failures.includes(id))failures.push(id);
        chapters.delete(n);return null
     });
@@ -78,7 +78,7 @@ export function voiceDeck(ctx,output,bytes,refresh,failures,chapters=new Map()){
     t.timeout=setTimeout(()=>{if(current===t&&!t.buffer)stop()},4500);
     // A corrupt or unsupported take must never leave the story waiting.
     const source=item?Promise.resolve().then(()=>audioFor(ctx,item)).catch(()=>null):
-       clip?Promise.resolve().then(()=>ctx.decodeAudioData(bytes(clip.src))).catch(()=>{
+       clip?Promise.resolve().then(()=>bytes(clip.src)).then(buf=>ctx.decodeAudioData(buf)).catch(()=>{
           if(!story||current!==t)return null;
           t.take=null;t.start=point;t.duration=length;
           return chapter(a)

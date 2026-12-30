@@ -4,7 +4,15 @@
 
 ---
 
-## 直接下载开玩（推荐）
+## 直接在线游玩（免下载，打开网页即玩）
+
+- **在线网址（GitHub Pages）**：https://treesheep1029.github.io/shencheng-zipline-07/
+- 推荐使用 **Chrome / Edge** 打开，资源按需加载（首屏约 2 秒进入），支持 HTTPS 指针锁定与完整 171 句中文配音 + 9 组真实音效。
+- 托管选型记录见 [docs/decisions-web-hosting.md](docs/decisions-web-hosting.md)；本地生成网页拆包版可运行 `npm run build:web`。
+
+---
+
+## 离线单文件下载（可选）
 
 前往本仓库的 **[Releases · v8.2](https://github.com/Treesheep1029/shencheng-zipline-07/releases/tag/v8.2)** 下载任意版本，**无需安装任何软件或联网**，直接用 **Chrome / Edge** 浏览器双击打开即可游玩：
 
